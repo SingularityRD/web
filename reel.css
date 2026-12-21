@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Statement, reel and product heroes: full-bleed scenes
+   Each scene is a finished painting that lives (art.js) and a camera that
+   moves with the scroll (home.js sets --z and --py on [data-cam]).
+   Loaded after home.css on the homepage and the product pages.
+   ========================================================================== */
+[data-cam] { transform: scale(var(--z, 1.1)) translate3d(0, var(--py, 0%), 0); transform-origin: 50% 50%; }
+.p-next { padding-top: 0; }
+.st-art::after, .sp-art::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+
+/* ── Hero: the category, set as one giant word on the hero's bottom edge ── */
+.hero-word { position: relative; z-index: 9; margin: 0 0 -0.135em; overflow: hidden; pointer-events: none; font-family: var(--display); font-size: 24.2vw; font-weight: 600; line-height: 0.86; letter-spacing: -0.06em; text-transform: uppercase; white-space: nowrap; text-align: center; color: #f2f2f0; }
+.hero-word span { display: block; animation: word-up 1.4s var(--ease) 0.35s both; }
+@keyframes word-up { from { transform: translateY(70%); opacity: 0; } }
+.home .hero-inner { padding-bottom: 36px; }
+/* The strip below is solid, so the word is cut cleanly along its top edge. */
+.home .hero-strip { position: relative; z-index: 10; background: var(--bg); }
+@media (prefers-reduced-motion: reduce) { .hero-word span { animation: none; } }
+
+/* ── Header: product names, small capitals, an outlined call to action ── */
+.home .home-nav .nav-link { font-size: 12px; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; }
+.home .home-nav .btn-solid { height: 34px; border: 1px solid var(--a); border-radius: 2px; background: transparent; box-shadow: none; font-size: 12px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--a); }
+.home .home-nav .btn-solid:hover { background: var(--a); color: #070707; }
+
+/* ── Reel into paper: near the end of the reel the ground turns light and
+   the scenes settle into framed prints (home.js toggles .warm). ────────── */
+.reel { transition: background-color 0.9s ease; }
+.reel .sp { transition: margin 0.9s var(--ease), border-radius 0.9s var(--ease); }
+.reel.warm { background-color: #dcd6cb; }
+.reel.warm .sp { margin-inline: clamp(12px, 2vw, 28px); border-radius: 2px; }
+.reel.warm .reel-head { color: #0c0c0d; }
+.paper { margin-top: 0; }
+
+/* ── Statement ─────────────────────────────────────────────────────────── */
+.statement { position: relative; display: flex; align-items: flex-end; min-height: clamp(700px, 104svh, 1000px); padding: 180px 0 72px; overflow: hidden; isolation: isolate; }
+.st-art { position: absolute; inset: 0; z-index: -1; --place: 0.8; }
+.st-art::after { background: linear-gradient(180deg, var(--bg) 0%, rgba(7, 7, 7, 0.2) 22%, rgba(7, 7, 7, 0.15) 42%, rgba(7, 7, 7, 0.82) 72%, var(--bg) 100%); }
+.st-inner { position: relative; }
+.st-title { margin: 0 0 40px; max-width: 980px; font-family: var(--display); font-size: clamp(40px, 5vw, 80px); font-weight: 500; line-height: 0.98; letter-spacing: -0.045em; text-wrap: balance; }
+.st-title span { display: block; }
+.st-title span:first-child { padding-left: 1.6em; }
+.st-title span + span { color: rgba(242, 242, 240, 0.58); }
+.st-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; max-width: 760px; margin: 0 0 64px 9.5%; }
+.st-cols p { margin: 0; font-size: 15.5px; line-height: 1.6; color: rgba(242, 242, 240, 0.74); text-wrap: pretty; }
+.st-creds { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-top: 1px solid rgba(255, 255, 255, 0.16); }
+.st-creds li, .st-creds li:nth-child(even) { padding: 26px 26px 4px 0; border: 0; }
+.st-creds li + li { padding-left: 26px; border-left: 1px solid rgba(255, 255, 255, 0.12); }
+.st-creds li:nth-last-child(-n+2) { padding-bottom: 4px; }
+.st-creds b { font-size: clamp(36px, 3.4vw, 54px); }
+
+/* ── Reel ──────────────────────────────────────────────────────────────── */
+.reel { padding-top: 150px; }
+.reel-head { padding-bottom: 72px; }
+.reel-head .sec-sub { margin-bottom: 0; }
+.sp { position: relative; display: flex; align-items: flex-end; height: clamp(600px, 100svh, 940px); overflow: hidden; isolation: isolate; color: var(--text); text-decoration: none; }
+.sp + .sp { margin-top: 2px; }
+.sp:focus-visible { outline: 2px solid var(--ok); outline-offset: -6px; }
+.sp-art { position: absolute; inset: 0; z-index: -1; --place: 0.68; transition: filter 0.6s ease; }
+.sp-art::after { background: linear-gradient(90deg, rgba(5, 5, 7, 0.8) 0%, rgba(5, 5, 7, 0.42) 36%, rgba(5, 5, 7, 0) 60%), linear-gradient(0deg, rgba(5, 5, 7, 0.78) 0%, rgba(5, 5, 7, 0.2) 24%, rgba(5, 5, 7, 0) 40%), linear-gradient(180deg, rgba(5, 5, 7, 0.5) 0%, rgba(5, 5, 7, 0) 14%); }
+.paint[data-flip] .stage { transform: scaleX(-1); }
+.sp:hover .sp-art { filter: brightness(1.12) saturate(1.05); }
+.sp-copy { position: relative; width: 100%; padding-bottom: clamp(48px, 9vh, 104px); }
+.sp-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 0 0 22px; font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(242, 242, 240, 0.66); }
+.sp-n { display: inline-flex; align-items: center; gap: 12px; color: var(--text); }
+.sp-n::after { content: ""; width: 40px; height: 1px; background: rgba(242, 242, 240, 0.5); }
+.sp-on { display: inline-flex; align-items: center; gap: 8px; padding: 5px 10px; border: 1px solid rgba(110, 231, 168, 0.32); border-radius: 999px; background: rgba(5, 12, 9, 0.4); letter-spacing: 0.08em; color: var(--ok); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.sp-on::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; box-shadow: 0 0 10px currentColor; }
+.sp-name { margin: 0 0 8px; font-family: var(--display); font-size: clamp(54px, 8.4vw, 136px); font-weight: 500; line-height: 0.9; letter-spacing: -0.055em; }
+.sp-core .sp-name { max-width: 900px; font-size: clamp(46px, 6.2vw, 100px); line-height: 0.94; text-wrap: balance; }
+.sp-cat { margin: 0 0 22px; font-family: var(--display); font-size: clamp(20px, 2vw, 28px); font-weight: 400; letter-spacing: -0.02em; color: rgba(242, 242, 240, 0.72); }
+.sp-line { margin: 0 0 30px; max-width: 560px; font-size: 16.5px; line-height: 1.6; color: rgba(242, 242, 240, 0.8); text-wrap: pretty; }
+.sp-go { display: inline-flex; align-items: center; gap: 10px; height: 40px; padding: 0 18px; border: 1px solid rgba(242, 242, 240, 0.72); border-radius: 2px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.01em; transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease; }
+.sp-go em { font-style: normal; transition: transform 0.35s var(--spring); }
+.sp:hover .sp-go, .sp:focus-visible .sp-go { background: var(--text); border-color: var(--text); color: #070707; }
+.sp:hover .sp-go em { transform: translateX(4px); }
+
+/* ── Paper: after the reel the page turns to light ground, like a print ── */
+.paper { --text: #0c0c0d; --text-muted: rgba(12, 12, 13, 0.7); --edge: rgba(12, 12, 13, 0.12); --ok: #0a7a48; position: relative; padding: 120px 0 130px; background: #dcd6cb; color: var(--text); }
+.paper::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.5; background: radial-gradient(1200px 600px at 85% 10%, rgba(255, 255, 255, 0.35), transparent 60%), radial-gradient(900px 500px at 10% 90%, rgba(160, 140, 120, 0.18), transparent 60%); }
+.paper > * { position: relative; }
+.pz-k { margin: 0 0 20px; font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(12, 12, 13, 0.62); }
+.pz-title { max-width: 1040px; margin: 0 0 48px; font-family: var(--display); font-size: clamp(28px, 3.2vw, 46px); font-weight: 500; line-height: 1.1; letter-spacing: -0.032em; text-wrap: balance; }
+.pz-team-row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+.pz-team-art { aspect-ratio: 14 / 9; border-radius: 3px; }
+.pz-team-copy p { margin: 0 0 16px; font-size: 15.5px; line-height: 1.62; color: rgba(12, 12, 13, 0.78); text-wrap: pretty; }
+.pz-link { display: inline-flex; gap: 8px; margin-top: 8px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ok); }
+.pz-link em { font-style: normal; transition: transform 0.35s var(--spring); }
+.pz-link:hover em { transform: translateX(4px); }
+.pz-news { padding-top: 120px; }
+.nws { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.nw { display: block; color: var(--text); text-decoration: none; }
+.nw:focus-visible { outline: 2px solid var(--ok); outline-offset: 6px; }
+.nw-art { aspect-ratio: 16 / 10; border-radius: 3px; transition: filter 0.5s ease; }
+.nw-art::after { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(5, 5, 9, 0.34); }
+.nw:hover .nw-art { filter: brightness(1.15); }
+.nw-word { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; font-family: var(--display); font-size: clamp(26px, 2.6vw, 40px); font-weight: 600; letter-spacing: -0.04em; color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45); }
+.nw-k { margin: 14px 0 6px; font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(12, 12, 13, 0.56); }
+.nw h3 { margin: 0; font-family: var(--display); font-size: 16.5px; font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; }
+.nw:hover h3 { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (max-width: 1100px) { .nws { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; } }
+@media (max-width: 860px) { .pz-team-row { grid-template-columns: minmax(0, 1fr); gap: 26px; } }
+@media (max-width: 640px) {
+  .paper { padding: 88px 0 96px; }
+  .pz-news { padding-top: 88px; }
+  .nws { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+}
+
+/* The copy arrives as the scene settles (home.js adds .cine, then .in). */
+.cine .sp-copy > *, .cine .st-inner > * { opacity: 0; transform: translateY(30px); transition: opacity 0.9s ease, transform 1.1s var(--ease); }
+.cine .sp.in .sp-copy > *, .cine.in .st-inner > * { opacity: 1; transform: none; }
+.cine .sp-copy > :nth-child(2), .cine .st-inner > :nth-child(2) { transition-delay: 0.08s; }
+.cine .sp-copy > :nth-child(3), .cine .st-inner > :nth-child(3) { transition-delay: 0.16s; }
+.cine .sp-copy > :nth-child(4), .cine .st-inner > :nth-child(4) { transition-delay: 0.24s; }
+.cine .sp-copy > :nth-child(5) { transition-delay: 0.32s; }
+
+@media (max-width: 980px) {
+  .st-creds { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .st-creds li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .st-cols { margin-left: 0; }
+  .sp-art, .st-art { --place: 0.5; }
+}
+@media (max-width: 640px) {
+  .statement { min-height: 0; padding: 140px 0 48px; }
+  .st-title { font-size: clamp(34px, 10vw, 46px); }
+  .st-title span:first-child { padding-left: 0; }
+  .st-cols { grid-template-columns: 1fr; gap: 14px; margin-bottom: 40px; }
+  .st-creds li, .st-creds li:nth-child(even), .st-creds li + li { padding: 20px 14px 2px 0; }
+  .st-creds li:nth-child(even) { padding-left: 14px; }
+  .reel { padding-top: 110px; }
+  .reel-head { padding-bottom: 48px; }
+  /* On a phone the picture stands above the copy, so the subject is never under the words. */
+  .sp { display: block; height: auto; background: var(--bg); }
+  .sp-art { position: relative; inset: auto; z-index: 0; aspect-ratio: 4 / 5; margin-bottom: -120px; }
+  .sp-art::after { background: linear-gradient(0deg, var(--bg) 0%, rgba(7, 7, 7, 0.7) 22%, rgba(7, 7, 7, 0) 48%), linear-gradient(180deg, rgba(5, 5, 7, 0.45) 0%, rgba(5, 5, 7, 0) 16%); }
+  .sp-copy { z-index: 1; padding-bottom: 72px; }
+  .sp-name { font-size: clamp(46px, 14vw, 66px); }
+  .sp-core .sp-name { font-size: clamp(38px, 11vw, 52px); }
+  .sp-line { font-size: 15.5px; margin-bottom: 24px; }
+  .sp-meta { gap: 10px 14px; margin-bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-cam] { transform: scale(1.02); }
+  .cine .sp-copy > *, .cine .st-inner > * { opacity: 1; transform: none; transition: none; }
+}

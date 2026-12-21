@@ -28,7 +28,8 @@ The model:
 
 ## Company
 
-- [Singularity homepage](https://www.singularityrd.com/): The lab, the model, all seven products, pricing and the FAQ. Each product also has its own page.
+- [Singularity homepage](https://www.singularityrd.com/): The lab, the model and all seven products, one scene each, then the team and the newsroom. Each product also has its own page.
+- [Why Singularity](https://www.singularityrd.com/why-singularity.html): What the lab sees from inside the networks it tests, the model's benchmarks, industries, how customers stay in control, a comparison, pricing and the FAQ.
 
 ## Products
 
@@ -55,5 +56,5 @@ The model:
 
 ## Optional
 
-- [FAQ](https://www.singularityrd.com/#faq): Short answers about the products, deployment, control and pricing.
-- [Pricing](https://www.singularityrd.com/#pricing): Every company gets its own quote. There are no public prices.
+- [FAQ](https://www.singularityrd.com/why-singularity.html#faq): Short answers about the products, deployment, control and pricing.
+- [Pricing](https://www.singularityrd.com/why-singularity.html#pricing): Every company gets its own quote. There are no public prices.

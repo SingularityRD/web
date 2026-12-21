@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<title>Why Singularity: the problem, the proof and how we work | Singularity</title>
+<meta name="description" content="Why governments, banks and defense networks work with Singularity: what we see from the inside, how our model measures against the frontier, how you stay in control, and pricing." />
+<link rel="canonical" href="https://www.singularityrd.com/why-singularity.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#070707" />
+<meta name="color-scheme" content="dark" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/why-singularity.html" />
+<meta property="og:title" content="Why Singularity — the problem, the proof and how we work" />
+<meta property="og:description" content="Why governments, banks and defense networks work with Singularity: what we see from the inside, how our model measures against the frontier, how you stay in control, and pricing." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-cover.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Singularity. We hack governments. Then we secure them. A frontier AI security lab with its own model and seven products." />
+
+<!-- X / Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Why Singularity — the problem, the proof and how we work" />
+<meta name="twitter:description" content="Why governments, banks and defense networks work with Singularity: what we see from the inside, how our model measures against the frontier, how you stay in control, and pricing." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-cover.png" />
+<meta name="twitter:image:alt" content="Singularity. We hack governments. Then we secure them. A frontier AI security lab with its own model and seven products." />
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/mark.svg" />
+<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="home.css" />
+<link rel="stylesheet" href="product.css" />
+<link rel="stylesheet" href="reel.css" />
+
+<!-- Structured data: breadcrumb, page and the FAQPage, which mirrors the visible FAQ section. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.singularityrd.com/why-singularity.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Singularity",
+          "item": "https://www.singularityrd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Why Singularity",
+          "item": "https://www.singularityrd.com/why-singularity.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.singularityrd.com/why-singularity.html#webpage",
+      "url": "https://www.singularityrd.com/why-singularity.html",
+      "name": "Why Singularity",
+      "description": "Why governments, banks and defense networks work with Singularity: what we see from the inside, how our model measures against the frontier, how you stay in control, and pricing.",
+      "isPartOf": {
+        "@id": "https://www.singularityrd.com/#website"
+      },
+      "about": {
+        "@id": "https://www.singularityrd.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.singularityrd.com/why-singularity.html#faq",
+      "url": "https://www.singularityrd.com/why-singularity.html#faq",
+      "isPartOf": {
+        "@id": "https://www.singularityrd.com/#website"
+      },
+      "about": {
+        "@id": "https://www.singularityrd.com/#organization"
+      },
+      "inLanguage": "en-US",
+      "dateModified": "2026-11-13",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between AutoSecOps and AIDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AutoSecOps protects your company: it investigates security alarms and stops attacks, like an AI security team. AIDR protects your AI agents: it stops them from being tricked into doing harm. You can buy either one, or both."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need both?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Each product works on its own. Together, anything AIDR blocks becomes a case that AutoSecOps investigates automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is AutoSecOps different from a traditional SOAR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A traditional SOAR runs the scripts you write, and stops when reality doesn’t match them. AutoSecOps runs predictable workflows for known threats and AI agents that reason through new ones. Risky actions always wait for a person."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes AIDR different from a prompt firewall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A prompt firewall only reads text. AIDR also checks what the agent does before it runs: the programs it starts, the files it touches and the connections it opens. An agent can be tricked into hiding its intent in words, not in its actions. On Linux, kernel-level enforcement is available as a preview."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with our existing tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. AutoSecOps connects to 2,000+ tools, including CrowdStrike, SentinelOne, Microsoft Sentinel, Splunk and Palo Alto. If you don’t have them, our own EDR, NDR and SIEM cover the gap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we stay in control of what the AI does?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You decide which actions run automatically, which need approval and who can approve them. Every step is recorded with its evidence, so any decision can be explained later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it run on-premises or air-gapped?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It runs in our cloud, in your datacenter or fully air-gapped, with Singularity Foundation Models on your own hardware. Sensitive data never has to leave."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We quote every company individually, based on its size, where it runs and the products it chooses. Book a short call and we’ll send a proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Singularity make?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Singularity makes one AI model family, the Singularity Foundation Models, and seven security products. The products are AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar and RoboDR."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the Singularity Foundation Models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Singularity Foundation Models are AI models that Singularity trained from scratch, not a wrapper around another vendor’s API. They run on-premises and fully air-gapped."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it legal for Singularity to hack governments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Singularity only attacks a system with its owner’s authorization, then secures it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which products does Singularity offer besides AutoSecOps and AIDR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five more: IT Ops (an AI on-call engineer), Breakpoint (an AI pentester), Fennec (a code security scanner), Sonar (factory network security) and RoboDR (security for robots)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does Singularity operate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Singularity operates in the United States, Türkiye and South Korea. Its US company, Singularity Research and Development Inc., is incorporated in Delaware."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body id="top" class="home product-page why-page">
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="Singularity — home">
+      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
+    </a>
+
+    <nav class="nav-secondary home-nav" aria-label="Primary">
+      <a class="nav-link" href="foundation-models.html">Models</a>
+      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
+      <a class="nav-link" href="aidr.html">AIDR</a>
+      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
+      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
+      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+    </nav>
+
+    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+    <div class="shell mobile-nav-grid">
+      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
+      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
+      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
+      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
+      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
+      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
+      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
+      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
+      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
+      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
+      <a class="mobile-nav-link" href="index.html#lab">Newsroom</a>
+      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ── Title ────────────────────────────────────────────────────── -->
+<section class="p-hero">
+  <div class="p-hero-art paint" data-cam style="--shift: 12%"><canvas data-art="ind-gov" width="1600" height="760" aria-hidden="true"></canvas></div>
+  <div class="shell p-hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i aria-hidden="true">/</i><span aria-current="page">Why Singularity</span></nav>
+    <p class="p-name is-long" aria-hidden="true">Why Singularity</p>
+    <p class="p-kicker"><i></i>The problem · the proof · how we work</p>
+    <h1 class="p-title">A lab that attacks first, then answers for every step.</h1>
+    <p class="p-lede">What we see from the inside of the networks we test, how our own model measures against the frontier, and how you stay in control of every product.</p>
+    <div class="hero-actions">
+      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+      <a class="btn btn-ghost btn-lg" href="#why">Start with the problem</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── What we see from the inside ──────────────────────────────── -->
+<section class="wrap sec" id="why" aria-labelledby="why-h">
+  <p class="sec-tag">What we see from the inside</p>
+  <h2 class="sec-title" id="why-h">Attackers got AI. Defenders got more alerts.</h2>
+  <p class="sec-sub">Every engagement ends the same way. We get in through one of three gaps.</p>
+  <ol class="gaps">
+    <li class="gap">
+      <p class="gap-v">4,484</p>
+      <h3>Nobody reads the alert that matters.</h3>
+      <p>The average security team gets 4,484 alerts a day. Two-thirds are never reviewed.</p>
+      <small>Vectra AI, State of Threat Detection, 2023</small>
+    </li>
+    <li class="gap">
+      <p class="gap-v">33%</p>
+      <h3>AI agents act. One hidden sentence turns them.</h3>
+      <p>A third of enterprise software will include AI agents by 2028. They read emails and documents, and they do what the text says.</p>
+      <small>Gartner, 2024</small>
+    </li>
+    <li class="gap">
+      <p class="gap-v">Offline</p>
+      <h3>The best AI cannot enter the building.</h3>
+      <p>Frontier models live in someone else’s cloud. Banks, ministries and defense networks cannot send their data there, so they defend without them.</p>
+    </li>
+  </ol>
+  <p class="gaps-turn">So we built a model that can go inside, <span>and seven products that close the gaps.</span></p>
+</section>
+
+<!-- ── The model ────────────────────────────────────────────────── -->
+<section class="wrap sec" id="research" aria-labelledby="research-h">
+  <span class="anchor" id="model"></span>
+  <p class="sec-tag">The proof</p>
+  <h2 class="sec-title" id="research-h">A model of our own, measured against the frontier.</h2>
+  <p class="sec-sub">From scratch, not a wrapper around someone else’s API. It runs inside your building, and it competes with the frontier.</p>
+
+  <div class="benches">
+    <div class="bench" data-bench>
+      <div class="bench-head">
+        <div>
+          <p class="bench-k">CyberGym · reproducing real vulnerabilities</p>
+          <h3>Ahead of every published frontier model on cyber.</h3>
+        </div>
+        <p class="bench-big"><b>88.0</b></p>
+      </div>
+      <ul class="bars">
+      <li class="is-us"><span class="b-name">Singularity<small>ours · runs air-gapped</small></span><span class="b-track"><i style="--w:88%"></i></span><b>88.0</b></li>
+      <li><span class="b-name">Sakana Fugu Cyber<small>closed</small></span><span class="b-track"><i style="--w:86.9%"></i></span><b>86.9</b></li>
+      <li><span class="b-name">GPT-5.5-Cyber<small>closed</small></span><span class="b-track"><i style="--w:85.6%"></i></span><b>85.6</b></li>
+      <li><span class="b-name">GPT-5.6 Sol<small>closed</small></span><span class="b-track"><i style="--w:84.5%"></i></span><b>84.5</b></li>
+      <li><span class="b-name">Claude Mythos 5<small>closed · restricted access</small></span><span class="b-track"><i style="--w:83.8%"></i></span><b>83.8</b></li>
+      </ul>
+      <p class="bench-foot">CyberGym, % solved, agent scaffolds excluded. Singularity: our internal measurement. Others: results published by their makers (BenchLM, July 2026; OpenAI, June 2026).</p>
+    </div>
+    <div class="bench" data-bench>
+      <div class="bench-head">
+        <div>
+          <p class="bench-k">Artificial Analysis Intelligence Index v5 · medium effort</p>
+          <h3>Ahead of Claude Sonnet 5.5 and GPT-6.1 Terra at medium effort.</h3>
+        </div>
+        <p class="bench-big"><b>44</b></p>
+      </div>
+      <ul class="bars">
+        <li><span class="b-name">GPT-6 Astra<small>OpenAI · paid · medium</small></span><span class="b-track"><i style="--w:86.7%"></i></span><b>52</b></li>
+        <li><span class="b-name">Claude Opus 5.5<small>Anthropic · paid · medium</small></span><span class="b-track"><i style="--w:80.0%"></i></span><b>48</b></li>
+        <li><span class="b-name">GPT-6.1 Sol<small>OpenAI · paid · medium</small></span><span class="b-track"><i style="--w:76.7%"></i></span><b>46</b></li>
+        <li class="is-us"><span class="b-name">Singularity<small>ours · runs air-gapped</small></span><span class="b-track"><i style="--w:73.3%"></i></span><b>44</b></li>
+        <li><span class="b-name">GPT-6.1 Terra<small>OpenAI · paid · medium</small></span><span class="b-track"><i style="--w:63.3%"></i></span><b>38</b></li>
+        <li><span class="b-name">Claude Sonnet 5.5<small>Anthropic · paid · medium</small></span><span class="b-track"><i style="--w:51.7%"></i></span><b>31</b></li>
+        <li><span class="b-name">Claude Haiku 5.5<small>Anthropic · paid · medium</small></span><span class="b-track"><i style="--w:41.7%"></i></span><b>25</b></li>
+      </ul>
+      <p class="bench-foot">Paid closed models, each at medium reasoning effort: Artificial Analysis Intelligence Index v5, November 2026. Singularity: our internal estimate on the same scale; Artificial Analysis has not listed it.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ── Industries ───────────────────────────────────────────────── -->
+<section class="wrap sec" id="industries" aria-labelledby="industries-h">
+  <p class="sec-tag">Industries</p>
+  <h2 class="sec-title" id="industries-h">Built for industries that can’t afford a breach.</h2>
+  <p class="sec-sub">Find yours. Each card names the products that fit.</p>
+  <div class="inds">
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-ot" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Factories and energy</h3>
+      <p class="ind-line">See every machine on the network. Never stop production.</p>
+      <p class="ind-chips"><a href="sonar.html">Sonar</a><a href="autosecops.html">AutoSecOps</a></p>
+    </article>
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-finance" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Banks and finance</h3>
+      <p class="ind-line">Stop account takeover and data leaks, with proof for auditors.</p>
+      <p class="ind-chips"><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a></p>
+    </article>
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-robotics" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Robotics</h3>
+      <p class="ind-line">Stop a hijacked robot safely, and prove what happened.</p>
+      <p class="ind-chips"><a href="robodr.html">RoboDR</a><a href="aidr.html">AIDR</a></p>
+    </article>
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-health" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Hospitals</h3>
+      <p class="ind-line">Keep patient systems running and patient records private.</p>
+      <p class="ind-chips"><a href="autosecops.html">AutoSecOps</a><a href="it-ops.html">IT Ops</a><a href="aidr.html">AIDR</a></p>
+    </article>
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-gov" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Defense and government</h3>
+      <p class="ind-line">Everything runs air-gapped, on your own hardware.</p>
+      <p class="ind-chips"><a href="foundation-models.html">Foundation Models</a><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a></p>
+    </article>
+    <article class="ind">
+      <div class="ind-art paint"><canvas data-art="ind-it" width="640" height="380" aria-hidden="true"></canvas></div>
+      <h3>Enterprise IT</h3>
+      <p class="ind-line">End alert fatigue. Let staff use AI agents safely.</p>
+      <p class="ind-chips"><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="fennec.html">Fennec</a></p>
+    </article>
+  </div>
+</section>
+
+<div class="band-light">
+
+<!-- ── Control ──────────────────────────────────────────────────── -->
+<section class="wrap sec" id="control" aria-labelledby="ready-h">
+  <h2 class="sec-title" id="ready-h">Your building. Your rules. Your record.</h2>
+  <p class="sec-sub">Built for defense, government and regulated companies from day one.</p>
+  <ul class="vows">
+    <li><span class="r-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></span><h3>Runs where you say</h3><p>Our cloud, your datacenter or a fully air-gapped site, on the Singularity Foundation Models.</p></li>
+    <li><span class="r-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Asks before the big moves</h3><p>You decide what runs alone. Locking an account or stopping a robot waits for a person.</p></li>
+    <li><span class="r-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><h3>Proves what happened</h3><p>Every step, approval and piece of evidence is on record, ready for an auditor.</p></li>
+  </ul>
+</section>
+
+<!-- ── Compare ──────────────────────────────────────────────────── -->
+<section class="wrap sec" id="compare" aria-labelledby="compare-h">
+  <h2 class="sec-title" id="compare-h">How we compare.</h2>
+  <p class="sec-sub">AutoSecOps and AIDR side by side with legacy SOAR and other AI automation platforms.</p>
+  <div class="cmp">
+    <table class="compare">
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr">Capability</span></th>
+          <th scope="col">Legacy SOAR<small>Splunk SOAR, Cortex XSOAR</small></th>
+          <th scope="col">AI automation<small>Workflow automation platforms</small></th>
+          <th scope="col" class="us">Singularity<small>AutoSecOps + AIDR</small></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">AI agents investigate every alert</th><td data-label="Legacy SOAR">Scripts only</td><td data-label="AI automation" class="yes">Yes</td><td data-label="Singularity" class="us yes">Yes</td></tr>
+        <tr><th scope="row">Blocks harmful AI agent actions before they run (AIDR)</th><td data-label="Legacy SOAR" class="no">—</td><td data-label="AI automation" class="no">—</td><td data-label="Singularity" class="us yes">AIDR</td></tr>
+        <tr><th scope="row">Own EDR, NDR and SIEM</th><td data-label="Legacy SOAR">Separate products</td><td data-label="AI automation">Integrations only</td><td data-label="Singularity" class="us yes">Included</td></tr>
+        <tr><th scope="row">AI model that runs air-gapped</th><td data-label="Legacy SOAR" class="no">—</td><td data-label="AI automation" class="no">—</td><td data-label="Singularity" class="us yes">Foundation Models</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="fine">Category comparison based on publicly available product information as of October 2026. Capabilities vary by vendor and edition.</p>
+</section>
+
+<!-- ── Pricing ──────────────────────────────────────────────────── -->
+<section class="wrap sec" id="pricing" aria-labelledby="pricing-h">
+  <h2 class="sec-title" id="pricing-h">Pricing built around you.</h2>
+  <p class="sec-sub">Every company is different, so we quote each one. Tell us about your environment and we’ll send a proposal.</p>
+  <div class="quotes2">
+    <article class="q is-a">
+      <p class="q-k"><i class="dot-a"></i>AutoSecOps</p>
+      <h3>Request a quote</h3>
+      <p>Based on the size of your company, where it runs and the modules you need.</p>
+      <ul><li>Cloud, on-prem or air-gapped</li><li>AI SOC, workflows and cases</li><li>Optional EDR, NDR and SIEM</li></ul>
+      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Get a quote <span class="chev">›</span></a>
+    </article>
+    <article class="q is-b">
+      <p class="q-k"><i class="dot-b"></i>AIDR</p>
+      <h3>Request a quote</h3>
+      <p>Based on the AI agents, MCP servers and coding agents your company runs.</p>
+      <ul><li>Claude Code, Codex, OpenCode and MCP tools</li><li>Your rules, checked before every action</li><li>Works alone or with AutoSecOps</li></ul>
+      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Get a quote <span class="chev">›</span></a>
+    </article>
+  </div>
+  <p class="fine">IT Ops, Breakpoint, Fennec, Sonar, RoboDR and the model are quoted the same way. Buying several? Ask for a combined proposal.</p>
+</section>
+
+</div><!-- /band-light -->
+
+<!-- ── FAQ ──────────────────────────────────────────────────────── -->
+<section class="wrap sec" id="faq" aria-labelledby="faq-h">
+  <h2 class="sec-title" id="faq-h">FAQ</h2>
+  <div class="faq">
+    <details class="faq-item" open>
+      <summary><h3>What does Singularity make?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Singularity makes one AI model family, the Singularity Foundation Models, and seven security products. The products are AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar and RoboDR.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>What are the Singularity Foundation Models?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>The Singularity Foundation Models are AI models that Singularity trained from scratch, not a wrapper around another vendor’s API. They run on-premises and fully air-gapped.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Is it legal for Singularity to hack governments?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Yes. Singularity only attacks a system with its owner’s authorization, then secures it.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Which products does Singularity offer besides AutoSecOps and AIDR?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Five more: IT Ops (an AI on-call engineer), Breakpoint (an AI pentester), Fennec (a code security scanner), Sonar (factory network security) and RoboDR (security for robots).</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Where does Singularity operate?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Singularity operates in the United States, Türkiye and South Korea. Its US company, Singularity Research and Development Inc., is incorporated in Delaware.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>What is the difference between AutoSecOps and AIDR?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>AutoSecOps protects your company: it investigates security alarms and stops attacks, like an AI security team. AIDR protects your AI agents: it stops them from being tricked into doing harm. You can buy either one, or both.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Do I need both?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>No. Each product works on its own. Together, anything AIDR blocks becomes a case that AutoSecOps investigates automatically.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How is AutoSecOps different from a traditional SOAR?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>A traditional SOAR runs the scripts you write, and stops when reality doesn’t match them. AutoSecOps runs predictable workflows for known threats and AI agents that reason through new ones. Risky actions always wait for a person.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>What makes AIDR different from a prompt firewall?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>A prompt firewall only reads text. AIDR also checks what the agent does before it runs: the programs it starts, the files it touches and the connections it opens. An agent can be tricked into hiding its intent in words, not in its actions. On Linux, kernel-level enforcement is available as a preview.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Does it work with our existing tools?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Yes. AutoSecOps connects to 2,000+ tools, including CrowdStrike, SentinelOne, Microsoft Sentinel, Splunk and Palo Alto. If you don’t have them, our own EDR, NDR and SIEM cover the gap.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How do we stay in control of what the AI does?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>You decide which actions run automatically, which need approval and who can approve them. Every step is recorded with its evidence, so any decision can be explained later.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>Can it run on-premises or air-gapped?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>Yes. It runs in our cloud, in your datacenter or fully air-gapped, with Singularity Foundation Models on your own hardware. Sensitive data never has to leave.</p>
+    </details>
+    <details class="faq-item">
+      <summary><h3>How much does it cost?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
+      <p>We quote every company individually, based on its size, where it runs and the products it chooses. Book a short call and we’ll send a proposal.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────────────── -->
+<section class="wrap sec" id="contact" aria-labelledby="contact-h">
+  <div class="cta">
+    <div class="cta-l">
+      <div class="cta-art paint"><canvas data-art="dawn" width="1280" height="760" aria-hidden="true"></canvas></div>
+      <p class="sec-tag">Book a demo</p>
+      <h2 class="cta-title" id="contact-h">Talk to the lab.</h2>
+      <p>Bring a week of your real alerts, or one of your own AI agents. In 30 minutes you see what we would do with them. No slides.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+        <a class="btn btn-ghost btn-lg" href="mailto:anil@singularityrd.com">Email us</a>
+      </div>
+    </div>
+    <div class="cta-r" id="customer-success">
+      <p class="sec-tag">Customer stories</p>
+      <a class="cs" href="customer-success.html#defense-prime"><small>Defense prime · pilot</small><b>From alert triage to threat hunting</b><span>How a defense prime freed its SOC to hunt instead of sorting alerts.</span></a>
+      <a class="cs" href="customer-success.html#fintech-scaleup"><small>Fintech scale-up · pilot</small><b>Audit-ready in one week</b><span>How a 500-device fintech got its evidence in order fast.</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ── Footer ───────────────────────────────────────────────────── -->
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-brand">
+      <a class="brand" href="#top" aria-label="Singularity — home">
+        <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
+      </a>
+      <p>We hack governments. Then we secure them, with our own frontier model.</p>
+      <a class="btn btn-ghost" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+    </div>
+    <nav class="footer-cols" aria-label="Footer">
+      <div>
+        <p class="footer-head">Products</p>
+        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a>
+      </div>
+      <div>
+        <p class="footer-head">Company</p>
+        <a href="#industries">Industries</a><a href="#pricing">Pricing</a><a href="index.html#lab">Research</a><a href="customer-success.html">Customer Success</a><a href="#compare">Compare</a><a href="#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
+      </div>
+      <div class="footer-ents">
+        <p class="footer-head">Companies</p>
+        <p><b>United States</b>Singularity Research and Development Inc.</p>
+        <p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p>
+        <p><b>South Korea</b>Singularity Korea</p>
+      </div>
+    </nav>
+  </div>
+  <div class="world">
+    <div class="footer-art paint"><canvas data-art="world" width="2400" height="620" aria-hidden="true"></canvas></div>
+    <nav class="world-nav" aria-label="Products in the picture">
+      <a href="autosecops.html" style="--x: 7.2%">AutoSecOps</a><a href="aidr.html" style="--x: 21.5%">AIDR</a><a href="it-ops.html" style="--x: 36.6%">IT Ops</a><a href="breakpoint.html" style="--x: 50%">Breakpoint</a><a href="fennec.html" style="--x: 64%">Fennec</a><a href="sonar.html" style="--x: 77.6%">Sonar</a><a href="robodr.html" style="--x: 92.5%">RoboDR</a>
+    </nav>
+  </div>
+  <div class="shell">
+    <p class="footer-tag" aria-hidden="true">Offense-proven. <span>Defense-grade.</span></p>
+  </div>
+  <div class="shell footer-legal">
+    <p><strong>Singularity Research and Development Inc.</strong> is incorporated in Delaware, with companies in the <strong>United States</strong>, <strong>Türkiye</strong> and <strong>South Korea</strong>. We are a frontier AI security lab. We train our own <strong>Singularity Foundation Models</strong> and build seven security products: <strong>AutoSecOps</strong>, <strong>AIDR</strong>, IT Ops, Breakpoint, Fennec, Sonar and RoboDR.</p>
+  </div>
+  <div class="shell footer-bar">
+    <p>© 2026 Singularity Research and Development Inc.</p>
+    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+  </div>
+</footer>
+
+<script src="art.js" defer></script>
+<script src="home.js" defer></script>
+</body>
+</html>

@@ -23,6 +23,10 @@ const HERO = {
   'foundation-models': '--shift: 17%', autosecops: '', aidr: '--shift: 22%', 'it-ops': '--shift: 14%',
   breakpoint: '--shift: 15%', fennec: '--flip: -1', sonar: '--flip: -1; --shift: 6%', robodr: '--shift: 23%',
 };
+// The "next" scene at the foot of each page: where the subject stands across the
+// painting (same values as the homepage reel), and which paintings are mirrored.
+const FOCUS = { 'foundation-models': 0.5, autosecops: 0.74, aidr: 0.5, 'it-ops': 0.5, breakpoint: 0.53, fennec: 0.32, sonar: 0.3, robodr: 0.54 };
+const FLIP = { fennec: true, sonar: true };
 const NUM = { 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six' };
 // Each sentence of a heading stays on its own line when it fits.
 const sents = s => {
@@ -54,11 +58,12 @@ const header = `<header class="site-header">
     </a>
 
     <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="index.html#products">Products</a>
-      <a class="nav-link" href="foundation-models.html">Model</a>
-      <a class="nav-link" href="index.html#industries">Industries</a>
-      <a class="nav-link" href="index.html#pricing">Pricing</a>
-      <a class="btn btn-solid" href="${CAL}" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+      <a class="nav-link" href="foundation-models.html">Models</a>
+      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
+      <a class="nav-link" href="aidr.html">AIDR</a>
+      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
+      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
+      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
     </nav>
 
     <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
@@ -66,11 +71,18 @@ const header = `<header class="site-header">
 
   <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
     <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="index.html#products">Products</a>
-      <a class="mobile-nav-link" href="foundation-models.html">Model</a>
-      <a class="mobile-nav-link" href="index.html#industries">Industries</a>
-      <a class="mobile-nav-link" href="index.html#pricing">Pricing</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="${CAL}" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
+      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
+      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
+      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
+      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
+      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
+      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
+      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
+      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
+      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
+      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
+      <a class="mobile-nav-link" href="index.html#lab">Newsroom</a>
+      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
     </div>
   </nav>
 </header>`;
@@ -92,7 +104,7 @@ const footer = `<footer class="site-footer">
       </div>
       <div>
         <p class="footer-head">Company</p>
-        <a href="index.html#industries">Industries</a><a href="index.html#pricing">Pricing</a><a href="index.html#lab">Research</a><a href="customer-success.html">Customer Success</a><a href="index.html#compare">Compare</a><a href="index.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
+        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="index.html#lab">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
       </div>
       <div class="footer-ents">
         <p class="footer-head">Companies</p>
@@ -130,6 +142,7 @@ function page(d) {
     ],
   };
   const others = pages.filter(p => p.slug !== d.slug);
+  const next = pages[(pages.indexOf(d) + 1) % pages.length];
   const brief = `mailto:anil@singularityrd.com?subject=${encodeURIComponent(d.name + ' technical brief')}`;
   const off = 'Without ' + d.short, on = 'With ' + d.short;
   const works = d.fit.works && d.fit.works.length;
@@ -172,6 +185,7 @@ function page(d) {
 <link rel="stylesheet" href="styles.css" />
 <link rel="stylesheet" href="home.css" />
 <link rel="stylesheet" href="product.css" />
+<link rel="stylesheet" href="reel.css" />
 
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
@@ -185,9 +199,10 @@ ${header}
 
 <!-- ── The promise ──────────────────────────────────────────────── -->
 <section class="p-hero">
-  <div class="p-hero-art paint"${HERO[d.slug] ? ` style="${HERO[d.slug]}"` : ''}><canvas data-art="${ART[d.slug]}" width="1600" height="760" aria-hidden="true"></canvas></div>
+  <div class="p-hero-art paint" data-cam${HERO[d.slug] ? ` style="${HERO[d.slug]}"` : ''}><canvas data-art="${ART[d.slug]}" width="1600" height="760" aria-hidden="true"></canvas></div>
   <div class="shell p-hero-inner">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i aria-hidden="true">/</i><a href="index.html#products">Products</a><i aria-hidden="true">/</i><span aria-current="page">${esc(d.name)}</span></nav>
+    <p class="p-name${isModel ? ' is-long' : ''}" aria-hidden="true">${esc(d.name)}</p>
     <p class="p-kicker"><i></i>${esc(d.name)} · ${esc(s.hook.kicker)}</p>
     <h1 class="p-title">${sents(h1)}</h1>
     <p class="p-lede">${esc(s.hook.lede)}</p>
@@ -312,6 +327,20 @@ ${c.specs.map(x => `        <div><dt>${esc(x.k)}</dt><dd>${esc(x.v)}</dd></div>`
     <p>More from Singularity</p>
 ${others.map(p => `    <a href="${p.slug}.html"><b>${esc(p.name)}</b><span>${esc(p.story.hook.kicker)}</span></a>`).join('\n')}
   </nav>
+</section>
+
+<!-- ── Next: the following product, as a full-bleed scene ───────── -->
+<section class="reel p-next" aria-label="Next product">
+  <a class="sp${next.slug === 'foundation-models' ? ' sp-core' : ''}" href="${next.slug}.html" aria-labelledby="sp-${next.slug}">
+    <div class="sp-art paint" data-cam data-focus="${FOCUS[next.slug]}"${FLIP[next.slug] ? ' data-flip' : ''}><canvas data-art="${ART[next.slug]}" width="1800" height="900" aria-hidden="true"></canvas></div>
+    <div class="shell sp-copy">
+      <p class="sp-meta"><span class="sp-n">Next</span><span>${String(ORDER.indexOf(next.slug)).padStart(2, '0')} / 07</span></p>
+      <h2 class="sp-name" id="sp-${next.slug}">${esc(next.name)}</h2>
+      <p class="sp-cat">${esc(next.story.hook.kicker)}</p>
+      <p class="sp-line">${esc(next.story.hook.lede)}</p>
+      <span class="sp-go">Learn more <em>→</em></span>
+    </div>
+  </a>
 </section>
 
 </main>

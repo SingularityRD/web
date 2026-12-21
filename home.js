@@ -162,9 +162,51 @@
 
   if (!animate) return;
 
+  /* Full-bleed scenes: a camera that moves with the scroll --------------
+     Each [data-cam] painting is held slightly larger than its frame and
+     drifts against the scroll, and it eases in from a closer shot as its
+     scene arrives, the way a film cut settles. The copy rises in once the
+     scene is mostly on screen. */
+  (function () {
+    var cams = $$('[data-cam]'), reel = $('.reel'), paper = $('.paper');
+    if (!cams.length) return;
+    var queued = false;
+    function frame() {
+      queued = false;
+      var vh = window.innerHeight || 800;
+      /* Measure every scene first, then write, so layout is worked out once a frame. */
+      var rects = cams.map(function (el) { return el.parentNode.getBoundingClientRect(); });
+      /* The reel turns to paper as the light section below comes near. */
+      if (reel && paper) reel.classList.toggle('warm', paper.getBoundingClientRect().top < vh * 1.15);
+      cams.forEach(function (el, i) {
+        var r = rects[i];
+        if (r.bottom < -40 || r.top > vh + 40) return;
+        /* t: 1 while the scene is still below, 0 when centred, -1 as it leaves. */
+        var t = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2)));
+        el.style.setProperty('--z', (1.1 + 0.09 * Math.max(t, 0)).toFixed(4));
+        el.style.setProperty('--py', (t * -4).toFixed(3) + '%');
+      });
+    }
+    function ask() { if (!queued) { queued = true; requestAnimationFrame(frame); } }
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    frame();
+
+    var acts = $$('.sp, .statement');
+    acts.forEach(function (el) { (el.classList.contains('sp') ? el.parentNode : el).classList.add('cine'); });
+    var seen = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } });
+    }, { threshold: 0.28 });
+    acts.forEach(function (el) { seen.observe(el); });
+    /* Safety net for webviews where IO is unreliable. */
+    setTimeout(function () {
+      acts.forEach(function (el) { var r = el.getBoundingClientRect(); if (r.top < (window.innerHeight || 800) && r.bottom > 0) el.classList.add('in'); });
+    }, 1800);
+  })();
+
   /* Reveal on scroll, with a small stagger between siblings ------------- */
   (function () {
-    var els = $$('.creds li, .off-art, .core, .lineup-k, .mp, .team, .pn, .bench, .post-c, .ind, .q, .prod, .how3 li, .layers, .works, .together, .sec-title, .sec-sub, .app, .uc, .card, .term, .mini > div, .canvas, .case-ui, .agents > div, .ready li, .cmp, .faq-item, .cta, .p-stat, .p-steps li, .p-fit > div, .p-cta, .p-more a, .p-cap, .p-specs, .gap, .gaps-turn, .vows li, .p-scene, .p-ch, .p-shift, .p-limit, .p-sheet');
+    var els = $$('.creds:not(.st-creds) li, .pz-title, .pz-team-row, .nw, .lineup-k, .mp, .team, .pn, .bench, .post-c, .ind, .q, .prod, .how3 li, .layers, .works, .together, .sec-title, .sec-sub, .app, .uc, .card, .term, .mini > div, .canvas, .case-ui, .agents > div, .ready li, .cmp, .faq-item, .cta, .p-stat, .p-steps li, .p-fit > div, .p-cta, .p-more a, .p-cap, .p-specs, .gap, .gaps-turn, .vows li, .p-scene, .p-ch, .p-shift, .p-limit, .p-sheet');
     /* Once shown, drop .rv so the element's own transitions and hover lift apply. */
     function show(el) {
       if (el.classList.contains('in')) return;

@@ -26,9 +26,18 @@
    the scenes settle into framed prints (home.js toggles .warm). ────────── */
 .reel { transition: background-color 0.9s ease; }
 .reel .sp { transition: margin 0.9s var(--ease), border-radius 0.9s var(--ease); }
-.reel.warm { background-color: #dcd6cb; }
+.reel.warm { background-color: #0b1733; }
 .reel.warm .sp { margin-inline: clamp(12px, 2vw, 28px); border-radius: 2px; }
-.reel.warm .reel-head { color: #0c0c0d; }
+
+/* ── The story in each scene: the attack, then what stops it ───────────── */
+.sp-beats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; max-width: 760px; margin: 0 0 30px; border-top: 1px solid rgba(242, 242, 240, 0.2); }
+.sp-beats > div { padding: 16px 24px 0 0; }
+.sp-beats > div + div { padding-left: 24px; border-left: 1px solid rgba(242, 242, 240, 0.16); }
+.sp-beats dt { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+.sp-beats dt::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; box-shadow: 0 0 10px currentColor; }
+.sp-beats .is-attack dt { color: #ff7a6b; }
+.sp-beats .is-stop dt { color: var(--ok); }
+.sp-beats dd { margin: 0; font-size: 15.5px; line-height: 1.55; color: rgba(242, 242, 240, 0.86); text-wrap: pretty; }
 .paper { margin-top: 0; }
 
 /* ── Statement ─────────────────────────────────────────────────────────── */
@@ -56,7 +65,7 @@
 .sp + .sp { margin-top: 2px; }
 .sp:focus-visible { outline: 2px solid var(--ok); outline-offset: -6px; }
 .sp-art { position: absolute; inset: 0; z-index: -1; --place: 0.68; transition: filter 0.6s ease; }
-.sp-art::after { background: linear-gradient(90deg, rgba(5, 5, 7, 0.8) 0%, rgba(5, 5, 7, 0.42) 36%, rgba(5, 5, 7, 0) 60%), linear-gradient(0deg, rgba(5, 5, 7, 0.78) 0%, rgba(5, 5, 7, 0.2) 24%, rgba(5, 5, 7, 0) 40%), linear-gradient(180deg, rgba(5, 5, 7, 0.5) 0%, rgba(5, 5, 7, 0) 14%); }
+.sp-art::after { background: linear-gradient(90deg, rgba(5, 5, 7, 0.86) 0%, rgba(5, 5, 7, 0.62) 40%, rgba(5, 5, 7, 0) 66%), linear-gradient(0deg, rgba(5, 5, 7, 0.78) 0%, rgba(5, 5, 7, 0.2) 24%, rgba(5, 5, 7, 0) 40%), linear-gradient(180deg, rgba(5, 5, 7, 0.5) 0%, rgba(5, 5, 7, 0) 14%); }
 .paint[data-flip] .stage { transform: scaleX(-1); }
 .sp:hover .sp-art { filter: brightness(1.12) saturate(1.05); }
 .sp-copy { position: relative; width: 100%; padding-bottom: clamp(48px, 9vh, 104px); }
@@ -75,14 +84,14 @@
 .sp:hover .sp-go em { transform: translateX(4px); }
 
 /* ── Paper: after the reel the page turns to light ground, like a print ── */
-.paper { --text: #0c0c0d; --text-muted: rgba(12, 12, 13, 0.7); --edge: rgba(12, 12, 13, 0.12); --ok: #0a7a48; position: relative; padding: 120px 0 130px; background: #dcd6cb; color: var(--text); }
-.paper::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.5; background: radial-gradient(1200px 600px at 85% 10%, rgba(255, 255, 255, 0.35), transparent 60%), radial-gradient(900px 500px at 10% 90%, rgba(160, 140, 120, 0.18), transparent 60%); }
+.paper { --navy: #0b1733; --edge: rgba(190, 210, 255, 0.14); position: relative; padding: 120px 0 130px; background: var(--navy); color: var(--text); }
+.paper::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(1200px 640px at 85% 0%, rgba(90, 130, 230, 0.16), transparent 62%), radial-gradient(900px 520px at 8% 100%, rgba(110, 231, 168, 0.06), transparent 60%); }
 .paper > * { position: relative; }
-.pz-k { margin: 0 0 20px; font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(12, 12, 13, 0.62); }
+.pz-k { margin: 0 0 20px; font-family: var(--mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(206, 220, 255, 0.62); }
 .pz-title { max-width: 1040px; margin: 0 0 48px; font-family: var(--display); font-size: clamp(28px, 3.2vw, 46px); font-weight: 500; line-height: 1.1; letter-spacing: -0.032em; text-wrap: balance; }
 .pz-team-row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 36px; align-items: start; }
 .pz-team-art { aspect-ratio: 14 / 9; border-radius: 3px; }
-.pz-team-copy p { margin: 0 0 16px; font-size: 15.5px; line-height: 1.62; color: rgba(12, 12, 13, 0.78); text-wrap: pretty; }
+.pz-team-copy p { margin: 0 0 16px; font-size: 15.5px; line-height: 1.62; color: rgba(226, 234, 255, 0.78); text-wrap: pretty; }
 .pz-link { display: inline-flex; gap: 8px; margin-top: 8px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ok); }
 .pz-link em { font-style: normal; transition: transform 0.35s var(--spring); }
 .pz-link:hover em { transform: translateX(4px); }
@@ -94,7 +103,7 @@
 .nw-art::after { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(5, 5, 9, 0.34); }
 .nw:hover .nw-art { filter: brightness(1.15); }
 .nw-word { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; font-family: var(--display); font-size: clamp(26px, 2.6vw, 40px); font-weight: 600; letter-spacing: -0.04em; color: #fff; text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45); }
-.nw-k { margin: 14px 0 6px; font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(12, 12, 13, 0.56); }
+.nw-k { margin: 14px 0 6px; font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(206, 220, 255, 0.56); }
 .nw h3 { margin: 0; font-family: var(--display); font-size: 16.5px; font-weight: 500; line-height: 1.3; letter-spacing: -0.01em; }
 .nw:hover h3 { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 @media (max-width: 1100px) { .nws { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 18px; } }
@@ -136,6 +145,9 @@
   .sp-name { font-size: clamp(46px, 14vw, 66px); }
   .sp-core .sp-name { font-size: clamp(38px, 11vw, 52px); }
   .sp-line { font-size: 15.5px; margin-bottom: 24px; }
+  .sp-beats { grid-template-columns: minmax(0, 1fr); margin-bottom: 24px; }
+  .sp-beats > div + div { padding-left: 0; border-left: 0; }
+  .sp-beats dd { font-size: 15px; }
   .sp-meta { gap: 10px 14px; margin-bottom: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {

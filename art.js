@@ -944,6 +944,26 @@
       p.fx('twinkle', 30, H * 0.45, 18);
       p.fx('pulse', gx + 77 * u, gy - 72 * u, 30 * u, [143, 242, 196], 2.4, 0.15, 0.9);
     },
+    /* The team: three of us on the ridge at first light, the city we watch below. */
+    team: function (p, W, H, u) {
+      p.sky([[0, '#161a44'], [0.42, '#4b3f86'], [0.72, '#d48478'], [0.9, '#f7bb8c'], [1, '#ffe2b4']], H * 0.72);
+      p.stars(46, H * 0.3);
+      p.sun(W * 0.64, H * 0.7, 38 * u, '#fff3cf', '#ff9e62');
+      var pal = { lit: '#d08a9a', shade: '#3a2c68', rim: '#ffdcb4', lx: 0.6, ly: 0.5 };
+      p.layer({ kind: 'drift', amt: '2%', dur: 62 });
+      p.cloud(W * 0.2, H * 0.3, W * 0.3, H * 0.15, pal, 14);
+      p.cloud(W * 0.84, H * 0.22, W * 0.2, H * 0.11, pal, 10);
+      p.layer({ kind: 'drift', amt: '1.4%', dur: 50, res: 0.7 });
+      p.bands(H * 0.6, 18 * u, 34, '#f3b08e', 0.45);
+      p.layer();
+      p.ridge(H * 0.73, H * 0.06, 2, 3.4, '#3d2c5c', '#86577c', { rim: '#ffc99c' });
+      p.skyline(W * 0.42, W * 0.98, H * 0.745, H * 0.02, H * 0.1, '#241a40', '#ffd58c', 0.24);
+      p.ridge(H * 0.82, H * 0.05, 2.6, 8.2, '#1c1434', '#4a3360', { rim: '#f5b48e' });
+      var g = p.ridge(H * 0.98, H * 0.22, 1.0, 5.3, '#0a0817', '#251a3a', { rim: '#f2ac84', shape: function (t) { return 1 - ease(clamp((t - 0.18) / 0.4, 0, 1)) * 0.75; } });
+      [0.17, 0.225, 0.275].forEach(function (x, i) { p.person(W * x, p.groundAt(g, W * x) + 2 * u, (1.25 + (i === 1 ? 0.1 : 0)) * u, '#05040c', '#ffd2a0'); });
+      p.fx('twinkle', 18, H * 0.3, 19);
+      p.fx('pulse', W * 0.64, H * 0.7, 220 * u, [255, 158, 98], 0.9, 0.06, 0.24);
+    },
     /* Contact: first light over the range. */
     dawn: function (p, W, H) {
       p.sky([[0, '#0e1434'], [0.38, '#383c84'], [0.68, '#c47d90'], [0.88, '#f7ba8a'], [1, '#ffe4b4']], H * 0.72);
@@ -1127,7 +1147,7 @@
       p.fx('pulse', rx + 53 * u, rb - 51 * u, 22 * u, [143, 242, 196], 2.4, 0.15, 0.9);
     }
   };
-  var SEEDS = { gate: 909, model: 88, autosecops: 101, aidr: 202, itops: 303, breakpoint: 404, fennec: 505, sonar: 606, robodr: 707, dawn: 808, 'ind-ot': 1101, 'ind-finance': 1202, 'ind-robotics': 1303, 'ind-health': 1404, 'ind-gov': 1505, 'ind-it': 1606, world: 2026 };
+  var SEEDS = { gate: 909, model: 88, autosecops: 101, aidr: 202, itops: 303, breakpoint: 404, fennec: 505, sonar: 606, robodr: 707, dawn: 808, team: 919, 'ind-ot': 1101, 'ind-finance': 1202, 'ind-robotics': 1303, 'ind-health': 1404, 'ind-gov': 1505, 'ind-it': 1606, world: 2026 };
 
   /* ── Lights that stay alive on the finished picture ───────────────────── */
   function rgba(c, al) { return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + Math.max(0, al).toFixed(3) + ')'; }
@@ -1209,9 +1229,20 @@
     var st = box.__stage, bw = box.clientWidth, bh = box.clientHeight;
     if (!st || !bw || !bh) return;
     var k = Math.max(bw / st.__w, bh / st.__h), w = st.__w * k, h = st.__h * k;
+    /* data-focus (0 to 1) is where the subject stands across the picture.
+       When the box crops the sides, that point is brought as near as the
+       picture allows to --place (0 to 1, from CSS; the middle by default),
+       so the subject can stand clear of the copy on wide screens. */
+    var f = parseFloat(box.getAttribute('data-focus')), left = (bw - w) / 2;
+    if (!isNaN(f)) {
+      /* A mirrored picture (data-flip, mirrored in CSS) has its subject on the other side. */
+      if (box.hasAttribute('data-flip')) f = 1 - f;
+      var at = parseFloat(getComputedStyle(box).getPropertyValue('--place'));
+      left = clamp((isNaN(at) ? 0.5 : at) * bw - f * w, bw - w, 0);
+    }
     st.style.width = w.toFixed(2) + 'px';
     st.style.height = h.toFixed(2) + 'px';
-    st.style.left = ((bw - w) / 2).toFixed(2) + 'px';
+    st.style.left = left.toFixed(2) + 'px';
     st.style.top = ((bh - h) / 2).toFixed(2) + 'px';
   }
   var ro = 'ResizeObserver' in window ? new ResizeObserver(function (entries) { entries.forEach(function (e) { fit(e.target); }); }) : null;

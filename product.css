@@ -13,7 +13,10 @@
 .product-page .sec-title { max-width: 1040px; }
 
 /* ── Hero ───────────────────────────────────────────────────────────────── */
-.p-hero { position: relative; display: flex; align-items: flex-end; min-height: min(80svh, 740px); padding: 150px 0 64px; overflow: hidden; }
+.p-hero { position: relative; display: flex; align-items: flex-end; min-height: clamp(680px, 100svh, 1000px); padding: 150px 0 72px; overflow: hidden; }
+/* The product's name, set huge over its painting, the way a film title card is. */
+.p-name { margin: 0 0 26px; font-family: var(--display); font-size: clamp(64px, 12.5vw, 210px); font-weight: 500; line-height: 0.84; letter-spacing: -0.06em; color: var(--text); }
+.p-name.is-long { max-width: 1100px; font-size: clamp(52px, 7.6vw, 124px); line-height: 0.9; text-wrap: balance; }
 .p-hero-art { position: absolute; inset: 0; }
 /* Scrims: a left ramp for the copy, a fade into the page, a shade under the header. */
 .p-hero-art::after {
@@ -35,6 +38,7 @@
 .p-hero-inner > *:nth-child(3) { animation-delay: 0.16s; }
 .p-hero-inner > *:nth-child(4) { animation-delay: 0.24s; }
 .p-hero-inner > *:nth-child(5) { animation-delay: 0.32s; }
+.p-hero-inner > *:nth-child(6) { animation-delay: 0.4s; }
 
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 26px; font-size: 13px; color: var(--text-faint); }
 .crumbs a { color: var(--text-muted); transition: color 0.18s ease; }
@@ -44,7 +48,7 @@
 .p-kicker { display: inline-flex; align-items: center; gap: 9px; margin: 0 0 18px; font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pa); }
 .p-kicker i { width: 7px; height: 7px; border-radius: 50%; background: var(--pa); box-shadow: 0 0 12px var(--pa); }
 .p-title .s, .product-page .sec-title .s, .p-cta .cta-title .s { display: inline-block; }
-.p-title { max-width: 840px; margin: 0 0 20px; font-family: var(--display); font-size: clamp(38px, 5vw, 72px); font-weight: 600; line-height: 1; letter-spacing: -0.042em; text-wrap: balance; }
+.p-title { max-width: 840px; margin: 0 0 20px; font-family: var(--display); font-size: clamp(30px, 3.6vw, 54px); font-weight: 600; line-height: 1; letter-spacing: -0.042em; text-wrap: balance; }
 .p-lede { max-width: 610px; margin: 0 0 30px; font-size: 19px; line-height: 1.5; color: rgba(242, 242, 240, 0.84); text-wrap: pretty; }
 .p-hero .hero-actions { margin-bottom: 0; }
 
@@ -168,6 +172,8 @@
 @media (max-width: 700px) {
   .product-page .sec { padding-top: 88px; }
   .p-hero { min-height: 0; padding: 124px 0 44px; }
+  .p-name { font-size: clamp(52px, 17vw, 84px); margin-bottom: 20px; }
+  .p-name.is-long { font-size: clamp(40px, 11vw, 56px); }
   .p-hero-art::after { background: linear-gradient(180deg, rgba(5, 5, 7, 0.78) 0%, rgba(5, 5, 7, 0.7) 50%, var(--bg) 100%); }
   .p-hero-art.paint .stage { transform: scaleX(var(--flip, 1)); }
   .crumbs a:first-child, .crumbs a:first-child + i { display: none; }

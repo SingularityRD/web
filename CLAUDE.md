@@ -19,7 +19,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   GitHub CLI may not be installed). Commit or push only when he asks.
 
 ## What the site says (rules he set)
-- Hero: "We hack governments. Then we secure them." Always say it is done with authorization.
+- Hero and share text: "We break in first. So no one else can." Always say it is done with authorization.
 - Proof numbers: software they secured runs on 5B+ devices and is used by 1B+ people (his call).
 - Portfolio: the Singularity Foundation Models (Cyber, General, Frontier Cyber) and seven
   products: AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar, RoboDR. Other products
@@ -31,7 +31,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   Astra, Terra), each at **medium** reasoning effort, Intelligence Index **v5**, Singularity
   at 44 (his internal estimate, labelled "not listed by Artificial Analysis"). Before
   changing it, re-read the live leaderboard and use the current model versions.
-- AutoSecOps: 2,000+ integrations; a workflow platform for every team (IT, finance, RevOps,
+- AutoSecOps is an **agentic SOC / agentic SecOps** platform; say so wherever it is introduced. 2,000+ integrations; a workflow platform for every team (IT, finance, RevOps,
   people, legal, engineering). Do not name competing workflow platforms in copy.
 - AIDR must match its decks: kernel-level checking is a Linux preview; named agents are
   Claude Code, Codex, OpenCode and OpenClaw plus MCP tools; Cursor and VS Code Copilot are
@@ -43,6 +43,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   Depth is offered as a technical brief under NDA.
 - Legal entities: Singularity Research and Development Inc. (Delaware, US); Singularity Arge
   Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. (Türkiye); Singularity Korea (South Korea).
+- Share image: `assets/og-v4.jpg` (every page). `<32 hex>.txt` in the root is the IndexNow key; keep it.
 - SEO/GEO: canonical host is www; JSON-LD on every page; the homepage FAQPage mirrors the
   visible FAQ; `llms.txt`, `robots.txt` and `sitemap.xml` are kept current. His SEO/GEO
   strategy doc: https://claude.ai/artifact/AfQsdqWLa2r8g7jRAvx3UM

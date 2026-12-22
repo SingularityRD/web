@@ -1,8 +1,8 @@
 {
   "slug": "autosecops",
   "name": "AutoSecOps",
-  "title": "AutoSecOps: your AI security team | Singularity",
-  "description": "AutoSecOps is an AI security team. It investigates every alert, stops real threats with your approval and logs each step. 2,000+ integrations.",
+  "title": "AutoSecOps: agentic SOC and SecOps platform | Singularity",
+  "description": "AutoSecOps is an agentic SOC. AI agents investigate every alert, stop real threats with your approval and log each step. 2,000+ integrations.",
   "kicker": "AI security operations",
   "h1": "Every alert investigated. Big decisions stay with you.",
   "lede": "AutoSecOps is an AI security team that works around the clock. It investigates every alert and stops real threats with your approval, through 2,000+ integrations with the tools you already run.",

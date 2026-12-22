@@ -1,5 +1,19 @@
 {
   "redirects": [
-    { "source": "/blog-continuous-testing.html", "destination": "/#research", "permanent": true }
+    {
+      "source": "/blog-continuous-testing.html",
+      "destination": "/why-singularity.html#research",
+      "permanent": true
+    },
+    {
+      "source": "/:soc(agentic-soc|agentic-secops)",
+      "destination": "/autosecops.html",
+      "permanent": true
+    },
+    {
+      "source": "/:page(autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|why-singularity|customer-success)",
+      "destination": "/:page.html",
+      "permanent": true
+    }
   ]
 }

@@ -1,13 +1,14 @@
 # Singularity
 
-> Singularity Research and Development Inc. is a frontier AI security lab. With the owner's authorization, it hacks government systems, then secures them. It trains its own AI models, the Singularity Foundation Models, and builds seven security products.
+> Singularity Research and Development Inc. is a sovereign cyber AI company and frontier AI security lab. With the owner's authorization, it breaks into government systems first, then secures them. It trains its own AI models, the Singularity Foundation Models, and builds seven security products.
 
 Key facts:
 
 - Legal name: Singularity Research and Development Inc. Incorporated in Delaware, USA. Founded in 2024.
 - Sister companies: Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. in Türkiye, and Singularity Korea in South Korea.
 - Founder and CEO: Muhammet Anıl Yağız.
-- Hero line: "We hack governments. Then we secure them."
+- Hero line: "We break in first. So no one else can."
+- Categories: agentic SOC and agentic SecOps (AutoSecOps), AI agent security (AIDR), AI pentesting (Breakpoint), sovereign and air-gapped AI (Singularity Foundation Models).
 - All offensive work is done with the owner's authorization.
 - Software the lab secured runs on 5B+ devices. 1B+ people use that software.
 - 70+ peer-reviewed papers at venues like NeurIPS, ICML, ICLR and CCS.
@@ -28,13 +29,13 @@ The model:
 
 ## Company
 
-- [Singularity homepage](https://www.singularityrd.com/): The lab, the model and all seven products, one scene each, then the team and the newsroom. Each product also has its own page.
+- [Singularity homepage](https://www.singularityrd.com/): What Singularity does, what it protects, AutoSecOps, AIDR and Breakpoint explained step by step, and short answers to common questions. Each product also has its own page.
 - [Why Singularity](https://www.singularityrd.com/why-singularity.html): What the lab sees from inside the networks it tests, the model's benchmarks, industries, how customers stay in control, a comparison, pricing and the FAQ.
 
 ## Products
 
 - [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html): AI models trained from scratch by Singularity. They run on-premises and fully air-gapped, and power the AI products. Key features: Runs air-gapped on your hardware; Tops published frontier results on CyberGym; Cannot be shut off remotely.
-- [AutoSecOps](https://www.singularityrd.com/autosecops.html): An AI security team. AI SOC analysts triage and investigate every alert, cases are written automatically, and AI SOAR workflows act with human approval. 2,000+ integrations and an MCP server. It also automates workflows for IT, finance, RevOps and other teams. Key features: AI analysts investigate every alert; Critical actions wait for your approval; 2,000+ integrations with your tools.
+- [AutoSecOps](https://www.singularityrd.com/autosecops.html): An agentic SOC and agentic SecOps platform. AI agents triage and investigate every alert, cases are written automatically, and AI SOAR workflows act with human approval. 2,000+ integrations and an MCP server. It also automates workflows for IT, finance, RevOps and other teams. Key features: AI analysts investigate every alert; Critical actions wait for your approval; 2,000+ integrations with your tools.
 - [AIDR](https://www.singularityrd.com/aidr.html): Security for AI agents. It checks every action an agent takes before it runs and blocks prompt injection, tool abuse and data theft. Works with Claude Code, Codex, OpenCode, OpenClaw and MCP tools; Cursor and VS Code Copilot in preview; kernel-level enforcement on Linux in preview. Key features: Blocks harmful actions before they run; Keeps customer data out of ChatGPT; Signed, audit-ready log of every decision.
 - [IT Ops](https://www.singularityrd.com/it-ops.html): An AI on-call engineer. It groups alerts into one incident, finds the cause, proposes a fix, applies it with approval and records every step. Key features: Root cause backed by evidence; Approved fixes only, with rollback; Every step on tamper-evident record.
 - [Breakpoint](https://www.singularityrd.com/breakpoint.html): An AI pentester. It attacks code, web apps, APIs and AI apps every day, proves each finding with a reproduced exploit and delivers a fix. Key features: Every finding proven by reproduction; Fix proposed, then re-tested; Code, web, APIs and AI apps.
@@ -44,7 +45,7 @@ The model:
 
 ## Research
 
-- [Research blog](https://www.singularityrd.com/blog.html): The index of research posts. It redirects to the homepage.
+- [Research blog](https://www.singularityrd.com/blog.html): The index of research posts. It redirects to the research section of Why Singularity.
 - [Small security models reach the Cybench frontier](https://www.singularityrd.com/blog-cybench.html): A 25-model Cybench evaluation. Singularity-3B scores 72, internal measurement.
 - [Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks](https://www.singularityrd.com/blog-edr-telemetry-benchmark.html): How the AutoSecOps EDR ranked #1 in Singularity's own Linux and Windows telemetry evaluation.
 - [AI agents need security controls while they run](https://www.singularityrd.com/blog-runtime-security.html): A practical guide to AI agent runtime security: visibility, prevention and human control.

@@ -44,7 +44,7 @@ const pages = ORDER.map(slug => {
   d.story = read(slug + '.story.json');
   d.caps = read(slug + '.caps.json');
   const s = d.story;
-  must(s.slug === slug && s.scene.without.length === s.scene.with.length && s.chapters.length >= 4 && s.objections.length === 5 && s.pilot.steps.length >= 3 && s.limits.items.length >= 2 && s.shift.rows.length >= 3, 'story shape in ' + slug);
+  must(s.slug === slug && s.scene.without.length === s.scene.with.length && s.chapters.length >= 4 && s.objections.length >= 5 && s.pilot.steps.length >= 3 && s.limits.items.length >= 2 && s.shift.rows.length >= 3, 'story shape in ' + slug);
   const ef = path.join(dir, slug + '.extra.html');
   d.extra = fs.existsSync(ef) ? fs.readFileSync(ef, 'utf8').replace(/\r\n/g, '\n').trim() + '\n' : '';
   d.short = slug === 'foundation-models' ? 'the models' : d.name;
@@ -81,7 +81,7 @@ const header = `<header class="site-header">
       <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
       <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
       <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="index.html#lab">Newsroom</a>
+      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
       <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
     </div>
   </nav>
@@ -94,7 +94,7 @@ const footer = `<footer class="site-footer">
       <a class="brand" href="index.html" aria-label="Singularity — home">
         <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
       </a>
-      <p>We hack governments. Then we secure them, with our own frontier model.</p>
+      <p>We break in first, with permission. So no one else can.</p>
       <a class="btn btn-ghost" href="${CAL}" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
     </div>
     <nav class="footer-cols" aria-label="Footer">
@@ -104,7 +104,7 @@ const footer = `<footer class="site-footer">
       </div>
       <div>
         <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="index.html#lab">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
+        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
       </div>
       <div class="footer-ents">
         <p class="footer-head">Companies</p>
@@ -167,13 +167,13 @@ function page(d) {
 <meta property="og:url" content="${url}" />
 <meta property="og:title" content="${esc(d.name)} — ${esc(s.hook.kicker)}" />
 <meta property="og:description" content="${esc(d.description)}" />
-<meta property="og:image" content="${SITE}/assets/og-cover.png" />
+<meta property="og:image" content="${SITE}/assets/og-v4.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="${esc(d.name)} — ${esc(s.hook.kicker)}" />
 <meta name="twitter:description" content="${esc(d.description)}" />
-<meta name="twitter:image" content="${SITE}/assets/og-cover.png" />
+<meta name="twitter:image" content="${SITE}/assets/og-v4.jpg" />
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="assets/mark.svg" />

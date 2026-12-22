@@ -25,6 +25,8 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   products: AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar, RoboDR. Other products
   exist but stay off the site until he decides.
 - Only AutoSecOps, AIDR, IT Ops and Breakpoint run on the model. Never write that all seven do.
+- The homepage has a scene for our own cyber AI model (`#model`). In benchmark copy, name the
+  compared models and the date; no undated superlatives.
 - Benchmarks are internal measurements and are labelled that way. Do not add new reference
   models or benchmarks without him.
 - Artificial Analysis card: paid closed models only (Claude Opus, Sonnet, Haiku; GPT Sol,
@@ -62,6 +64,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   `node tools/build-pages.js .`, never edit `aidr.html` etc. by hand. See `tools/README.md`.
 
 ## Checking work
+- `node tools/seo-audit.js . --list` before every merge; it should stay at 100%.
 - `node tools/check-links.js .` after any change (links, anchors, ids, JSON-LD, paintings).
 - Preview server: `.claude/launch.json` (`python -m http.server 4321`).
 - Screenshots: `tools/shot.ps1` (headless Edge) and `tools/slice.ps1`; `tools/viewer.html`

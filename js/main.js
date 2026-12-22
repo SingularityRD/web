@@ -175,6 +175,20 @@ const CONTACT_ENDPOINT = '', CONTACT_EMAIL = 'anil@singularityrd.com';
   }
   $$('[data-open]').forEach(a => a.addEventListener('click', () => pick(+a.dataset.open, true)));
 
+  /* ---------- our own model: data becomes a mind, it finds what is weak, it stays indoors ---------- */
+  later(() => {
+    const sec = $('#model'), arts = $$('#mind article'), tick = $$('#mindt i'), N = 64000, st = new Stage($('#c-model')), g = Models.brain();
+    const body = st.solid({ mesh: g.mesh(), diss: 0, panel: 0, gloss: .8, tone: [.05, .13, .27] }), c = st.add({ a: Models.scatter(N, 3.6), b: g.sample(N, .2), size: .5, swirl: 1.1 });
+    const data = dartCloud(st, 5000, () => { const a = rnd() * TAU, y = rnd() * 2 - 1, q = Math.sqrt(1 - y * y); return [Math.cos(a) * q * 4.6, y * 3.2, Math.sin(a) * q * 4.6]; }, { size: .8 }), shell = shellCloud(st, 26000, [1.75, 1.5, 1.5]), spark = [[.7, .35, .75], [-.5, .5, .7], [.2, .62, .5], [-.9, .1, .5]];
+    st.frame = (t, s) => {
+      const p = progress(sec) * 2.999, i = Math.min(2, p | 0), f = p - i, m = small(), build = reduced ? 1 : S(-.12, .3, p), M = chain(Tr(m ? 0 : 1.3, (m ? .42 : .05) + Math.sin(t * .6) * .04, m ? -9.4 : -5.9), rx(.2), ry(-.5 + Math.sin(t * .22) * .32 + p * .25));
+      for (const q of [body, c, data, shell]) q.M = M;
+      const u = t * .5 % 4, n = u | 0, hunt = S(1, 1.2, p) * (1 - S(1.9, 2.05, p)), fp = spark[n]; body.fp = c.fp = fp; body.wide = c.wide = 9; body.flaw = c.flaw = hunt * S(0, .15, u - n); body.seal = c.seal = clamp01((u - n - .5) / .5);
+      c.k = build; body.diss = S(.75, 1, build); c.alpha = lerp(1, .42 + .12 * Math.sin(t * 1.6), S(.8, 1, build)); data.fp = [0, 0, 0]; data.alpha = (1 - S(.75, 1.05, p)) * .9; shell.fp = [0, -1, 0]; shell.seal = reduced && i === 2 ? 1 : S(2.02, 2.4, p); shell.alpha = S(2, 2.1, p) * .75;
+      s.env.bright = 0; s.post.dots = .35; s.post.bloom = .6; act(arts, i, f, .8); tick.forEach((x, j) => x.style.setProperty('--p', clamp01(p - j) * 100 + '%'));
+    };
+  });
+
   /* ---------- governable ---------- */
   later(() => {
     const sec = $('#govern'), arts = $$('#gov article'), tick = $$('#govt i'), N = 64000, st = new Stage($('#c-govern'));

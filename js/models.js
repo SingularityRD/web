@@ -210,6 +210,19 @@ const Models = {
     const L = [3, 5, 6, 5, 3].map((n, i) => { const o = []; for (let a = 0; a < n; a++) for (let b = 0; b < n; b++) o.push([(i - 2) * .72, (a - (n - 1) / 2) * .34, (b - (n - 1) / 2) * .34]); return o; }), g = new Geo();
     L.forEach((A, i) => { A.forEach(p => g.ball(p, .055, 6)); if (L[i + 1]) for (let k = 0; k < 95; k++) g.line(A[rnd() * A.length | 0], L[i + 1][rnd() * L[i + 1].length | 0], .22); }); return g.sample(N, .5, { bright: .6, jitter: .006 });
   },
+  /* a brain, folds and all; the front of it points at +x */
+  brain() {
+    const g = new Geo(), U = 150, V = 76, P = [];
+    for (let j = 0; j <= V; j++) { const v = j / V * PI, row = []; for (let i = 0; i < U; i++) { const u = i / U * TAU, x = Math.sin(v) * Math.cos(u), y = Math.cos(v), z = Math.sin(v) * Math.sin(u);
+      const w = Math.sin(x * 7 + Math.sin(y * 6 + Math.abs(z) * 3) * 1.5 + 1) + Math.sin(y * 8 + Math.sin(x * 6 - Math.abs(z) * 5) * 1.6) * .9 + Math.sin(Math.abs(z) * 9 + x * 4) * .5, fold = 1 - Math.exp(-w * w * 1.7), cleft = Math.exp(-z * z * 90) * Math.max(0, y + .25), side = Math.exp(-((y + .22 - x * .28) ** 2) * 16) * Math.min(1, Math.abs(z) * 1.6) / (1 + Math.exp(-(x + .45) * 9)), q = .9 + .1 * fold - .2 * cleft - .07 * side;
+      row.push([x, y, z, q]); } P.push(row); }
+    for (let k = 0; k < 3; k++) { const Q = P.map((r, j) => r.map((p, i) => (p[3] * 2 + r[(i + 1) % U][3] + r[(i + U - 1) % U][3] + P[Math.max(0, j - 1)][i][3] + P[Math.min(V, j + 1)][i][3]) / 6)); P.forEach((r, j) => r.forEach((p, i) => { p[3] = Q[j][i]; })); }
+    P.forEach(r => r.forEach((p, i) => { const [x, y, z, q] = p; r[i] = [x * 1.28 * q, (y < 0 ? y * .66 : y * .92) * q, z * .98 * q]; }));
+    for (let j = 0; j < V; j++) for (let i = 0; i < U; i++) { const n = (i + 1) % U; g.quad(P[j][i], P[j][n], P[j + 1][n], P[j + 1][i], [0, 0, 0]); }
+    const B = []; for (let j = 0; j <= 26; j++) { const v = j / 26 * PI, k = .93 + .07 * Math.cos(j * 2.4); B.push(Array.from({ length: 40 }, (_, i) => { const u = i / 40 * TAU; return [-.78 + Math.sin(v) * Math.cos(u) * .42 * k, -.6 + Math.cos(v) * .27, Math.sin(v) * Math.sin(u) * .6 * k]; })); }
+    for (let j = 0; j < 26; j++) for (let i = 0; i < 40; i++) { const n = (i + 1) % 40; g.quad(B[j][i], B[j][n], B[j + 1][n], B[j + 1][i], [-.78, -.6, 0]); }
+    g.tube([-.36, -.45, 0], [-.5, -1.12, 0], .2, .02, 24); return g;
+  },
   lock() {
     const g = new Geo(); g.loft([-.24, -.18, .18, .24].map((z, i) => Array.from({ length: 40 }, (_, j) => { const a = j / 40 * TAU, q = i % 3 ? 1 : .94, c = Math.cos(a), s = Math.sin(a); return [Math.sign(c) * Math.abs(c) ** .4 * .78 * q, -.45 + Math.sign(s) * Math.abs(s) ** .4 * .62 * q, z]; })), { rings: 1 });
     g.torus([0, .15, 0], .47, .1, 40, 14, 0, PI, true); for (const x of [-.47, .47]) g.tube([x, .16, 0], [x, -.1, 0], .1, .1, 14); g.ring([0, -.36, .25], .13, 40, 'xy', 3); g.poly([[-.055, -.47, .25], [-.09, -.78, .25], [.09, -.78, .25], [.055, -.47, .25]], 0, 3); return g;

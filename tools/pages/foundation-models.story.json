@@ -1,9 +1,9 @@
 {
   "slug": "foundation-models",
   "hook": {
-    "kicker": "Our own AI models",
+    "kicker": "Our own cybersecurity AI model",
     "h1": "Frontier AI that runs inside your walls.",
-    "lede": "We trained the Singularity Foundation Models from scratch. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside."
+    "lede": "We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside."
   },
   "scene": {
     "title": "A critical flaw, announced on Monday",
@@ -78,7 +78,7 @@
       "h": "Find the holes in your network before attackers do",
       "p": "Attackers already use AI to find and exploit weaknesses. Singularity Cyber gives your team the same reach inside your own network. It runs internal penetration tests, authorized simulated attacks, and reproduces real vulnerabilities instead of only flagging them.",
       "points": [
-        "88.0 on CyberGym, ahead of published frontier results",
+        "88.0 on CyberGym, by our internal measurement",
         "Internal penetration tests on your own network",
         "Reproduces real vulnerabilities, not only detects them",
         "Triage of security operations center (SOC) alerts",
@@ -154,7 +154,7 @@
     "items": [
       {
         "h": "Top every general benchmark",
-        "p": "On general intelligence we estimate 44, behind GPT-6 Astra (52) and Claude Opus 5.5 (48). Our lead is in cyber."
+        "p": "On general intelligence we estimate 44, behind GPT-6 Astra (52) and Claude Opus 5.5 (48). Our strength is cyber."
       },
       {
         "h": "Claim outside verification yet",
@@ -202,7 +202,7 @@
     },
     {
       "q": "How good is it next to the big cloud models?",
-      "a": "By Singularity's internal measurement, the flagship scores 88.0 on CyberGym, ahead of published frontier results. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
+      "a": "By Singularity's internal measurement, the flagship scores 88.0 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
     },
     {
       "q": "Why not sign a contract with a cloud AI provider instead?",

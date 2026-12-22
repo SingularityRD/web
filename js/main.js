@@ -86,6 +86,25 @@ const CONTACT_ENDPOINT = '', CONTACT_EMAIL = 'anil@singularityrd.com';
     };
   });
 
+  /* ---------- proof: one device becomes five billion, then a billion people ---------- */
+  later(() => {
+    const sec = $('#proof'), box = $('#count'), num = box.querySelector('b'), lab = box.querySelector('span'), N = 90000, st = new Stage($('#c-proof'));
+    st.add({ a: Models.streaks(4000), mode: 4, size: .7, M: Tr(0, 0, 0), alpha: .3 });
+    const C = cast(st, [Models.globe(N, 0), Models.crowd()], { N, size: .5, rest: .95, share: 0, opts: [0, { panel: 0, gloss: .3, tone: [.07, .22, .56], emis: .04, mirror: .6 }] });
+    const one = st.add({ a: pts(2600, i => { const a = rnd() * TAU, q = i % 4 ? rnd() ** 2 * .05 : .075 + (i % 8 ? 0 : .03); return [Math.cos(a) * q, Math.sin(a) * q, 1.32, 0, 0, 0, 1]; }), size: .28, gain: 2.6, fixed: true });
+    /* counts by powers of ten, so every digit gets its moment */
+    const count = (v, max) => Math.round(v >= 1 ? max : max ** (v * v * (3 - 2 * v))).toLocaleString('en-US') + (v >= 1 ? '+' : '');
+    st.frame = (t, s) => {
+      const p = progress(sec), m = small(), out = S(.04, .4, p), k = S(.5, .66, p), back = S(.6, .9, p), e = 1 - (1 - out) ** 2;
+      const G = chain(Tr(0, lerp(0, m ? .5 : .5, e), -1.32 - .55 * (m ? 11 : 7.6) ** e), rx(e * .3), ry(e * -2.2 + t * .05 * e)), P = chain(Tr(0, lerp(-1.15, m ? -.35 : -.5, back), lerp(-3.6, m ? -11 : -7.8, back)), rx(lerp(.02, .2, back)), ry(Math.sin(t * .2) * .1));
+      C.set(k < 1 ? 0 : 1, 1, k < 1 ? k : 0, k < .5 ? G : P); if (k <= 0) C.set(0, 0, 0, G); C.c.gain = lerp(lerp(1.2, 1.7, e), 4.5, k); C.c.size = lerp(.5, .62, k); one.M = G; one.alpha = (1 - S(.2, .4, p)) * (.75 + .25 * Math.sin(t * 3));
+      s.dof = (1 - e) * 1.6; s.focus = .6; Object.assign(s.env, { M: P, h: .01, pl: S(.5, 1, k), wave: .04, hz: k * .7, cloud: k * .4, gi: 1 - k * .5, gp: [0, .15] }); s.post.dots = .45;
+      const people = k > .45, txt = count(clamp01((people ? (p - .58) / .26 : (p - .05) / .35)), people ? 1e9 : 5e9);
+      if (num.textContent !== txt) { num.textContent = txt; lab.textContent = people ? (txt === '1' ? 'person uses that software' : 'people use that software') : txt === '1' ? 'device runs software we helped secure' : 'devices run software we helped secure'; }
+      const o = Math.max(1 - S(.1, .4, k), S(.55, .85, k)); box.style.opacity = o; box.classList.toggle('full', txt.endsWith('+'));
+    };
+  });
+
   /* ---------- products: three cards drive one scene ---------- */
   const PRODUCTS = [
     { line: 'A tireless night shift for your security team. It opens every alarm and wakes a person only for the decision.', fact: ['2,000+', 'ready-made integrations'], steps: ['Plugs into the tools you already have', 'Opens every alarm', 'Merges duplicates, gathers evidence', 'Asks a person before it acts', 'Keeps a record no one can alter'] },

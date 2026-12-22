@@ -39,6 +39,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" /></noscript>
 <link rel="stylesheet" href="v3.css" />
 
 <!-- Structured data: the company, the site, the model and the seven products.
@@ -255,9 +256,6 @@
         "Major programming languages",
         "Code never leaves"
       ],
-      "isBasedOn": {
-        "@id": "https://www.singularityrd.com/#singularity-foundation-models"
-      },
       "publisher": {
         "@id": "https://www.singularityrd.com/#organization"
       }
@@ -275,9 +273,6 @@
         "Shows what is happening on a plant network",
         "Does not stop production"
       ],
-      "isBasedOn": {
-        "@id": "https://www.singularityrd.com/#singularity-foundation-models"
-      },
       "publisher": {
         "@id": "https://www.singularityrd.com/#organization"
       }
@@ -297,9 +292,6 @@
         "Proves what happened",
         "Supports ROS 2 robots"
       ],
-      "isBasedOn": {
-        "@id": "https://www.singularityrd.com/#singularity-foundation-models"
-      },
       "publisher": {
         "@id": "https://www.singularityrd.com/#organization"
       }
@@ -337,6 +329,7 @@
       <p class="acts"><a class="b b-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="b b-line" href="#work">See how it works</a></p>
     </div>
     <p class="cred"><span>Our security research is credited by</span> NASA, AWS, Google, Oracle and Intel</p>
+    <button class="mo" type="button" data-motion hidden>Pause motion</button>
   </section>
   <section class="three" aria-labelledby="three-h">
     <div class="three-in in">
@@ -379,7 +372,7 @@
 <div>
 <section class="sc tall pr" id="autosecops" data-scene="2" aria-labelledby="p1">
   <div class="stick"><div class="in">
-    <p class="pr-of">Product 1 of 3</p>
+    <p class="pr-of">For your security team</p>
     <h2 class="name" id="p1">AutoSecOps</h2>
     <p class="tag">The security team that never sleeps.</p>
     <div class="lens" role="group" aria-label="Explain it for"></div>
@@ -394,14 +387,14 @@
 
 <section class="sc tall pr" id="aidr" data-scene="3" aria-labelledby="p2">
   <div class="stick"><div class="in">
-    <p class="pr-of">Product 2 of 3</p>
+    <p class="pr-of">For your AI agents</p>
     <h2 class="name" id="p2">AIDR</h2>
     <p class="tag">The guard for the AI you already use.</p>
     <div class="lens" role="group" aria-label="Explain it for"></div>
     <div class="says">
       <p data-l="all">AI assistants now read your files and run commands for you. One sentence hidden in a document can turn them against you. AIDR checks each action before it happens and stops the harmful ones.</p>
       <p data-l="sec">Every command, file write, web request and MCP call is checked before it runs: allow, ask a person, or block. Works with Claude Code, Codex, OpenCode and OpenClaw, with Cursor and VS Code Copilot in preview. Customer data is masked before it reaches ChatGPT, and every decision is signed and logged.</p>
-      <p data-l="inv">Gartner expects 33% of enterprise software to include AI agents by 2028, up from under 1% in 2024. Each of those agents can act, so each one needs a guard. AIDR is that guard.</p>
+      <p data-l="inv">Gartner expects 33% of enterprise software to include AI agents by 2028, up from under 1% in 2024. Agents act on their own, so companies need a check on what they do. AIDR is that check, starting with the coding agents developers already use.</p>
     </div>
     <a class="go" href="aidr.html">See AIDR in full</a>
   </div></div>
@@ -409,7 +402,7 @@
 
 <section class="sc tall pr" id="model" data-scene="4" aria-labelledby="p3">
   <div class="stick"><div class="in">
-    <p class="pr-of">Product 3 of 3</p>
+    <p class="pr-of">The AI underneath</p>
     <h2 class="name name-l" id="p3">Singularity Foundation Models</h2>
     <p class="tag">Our own AI, inside your walls.</p>
     <div class="lens" role="group" aria-label="Explain it for"></div>
@@ -446,14 +439,14 @@
             <li><time>03:13</time><div><b>Duplicates removed, link examined</b><span>The sender’s domain is flagged by threat intelligence.</span></div></li>
             <li><time>03:14</time><div><b>Verdict: stolen password, critical</b><span>The case is written, with the evidence attached.</span></div></li>
           </ol>
-          <div class="ask" aria-live="polite">
+          <div class="ask">
             <p class="ask-q">Suspend this account until morning?</p>
             <p class="ask-b"><button class="b b-dark" type="button" data-yes>Approve</button><button class="b b-soft" type="button" data-no>Not yet</button></p>
           </div>
         </div>
       </div>
 
-      <div class="pane" id="d2" role="tabpanel" aria-labelledby="t2" hidden>
+      <div class="pane" id="d2" role="tabpanel" aria-labelledby="t2">
         <div class="side">
           <h3>You are the AI agent.</h3>
           <p>You work on a developer’s laptop and can run any command. Pick one, and see what AIDR says before it runs.</p>
@@ -468,7 +461,7 @@
         </div>
       </div>
 
-      <div class="pane" id="d3" role="tabpanel" aria-labelledby="t3" hidden>
+      <div class="pane" id="d3" role="tabpanel" aria-labelledby="t3">
         <div class="side">
           <h3>Unplug the internet.</h3>
           <p>A cloud AI stops the moment the line is cut. Ours runs on a machine in your own building.</p>
@@ -493,7 +486,7 @@
     <h2 class="big c rule-h" id="control">You stay in charge.</h2>
     <ul class="vows">
       <li><h3>It runs in your building</h3><p>Your servers, your cloud, or a site with no internet at all. Sensitive data does not have to leave.</p></li>
-      <li><h3>It asks before big moves</h3><p>You decide what runs alone. Locking an account or stopping a robot waits for a person.</p></li>
+      <li><h3>It asks before big moves</h3><p>You decide what runs alone. Locking an account waits for a person. Pausing a robot takes two.</p></li>
       <li><h3>It keeps the receipts</h3><p>Who proposed it, who approved it and when. The record is ready before the auditor asks.</p></li>
     </ul>
   </div>

@@ -24,7 +24,9 @@
 
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var phone = Math.min(innerWidth, screen.width || innerWidth) < 760;
-  var N = phone ? 34048 : 76800, Q = N / 76800, XR = phone ? 1.7 : 3.5;
+  var N = phone ? 34048 : 76800, Q = N / 76800;
+  function reach() { return !phone ? 3.5 : innerWidth > innerHeight ? 3.2 : 1.7; }
+  var XR = reach();
   var TAU = Math.PI * 2, HALF = Math.PI / 2;
 
   /* ── Shaders ─────────────────────────────────────────────────────────── */
@@ -403,9 +405,9 @@
   /* ── Scroll, camera, frame ───────────────────────────────────────────── */
   var stops = [].slice.call(document.querySelectorAll('[data-scene]')), covers = [].slice.call(document.querySelectorAll('[data-cover]'));
   var q = /[?&]still=([\d.]+)/.exec(location.search), frozen = q ? +q[1] : null;
-  var dpr = Math.min(devicePixelRatio || 1, phone ? 1.75 : 1.5), W = 0, H = 0, mx = 0, my = 0, qx = 0, qy = 0, wet = 0, px = 0, py = 0, t0 = performance.now(), last = 0, slow = 0, skip = 1, seenT = 0, seenPair = '', shown = false;
+  var dpr = Math.min(devicePixelRatio || 1, phone ? 1.75 : 1.5), W = 0, H = 0, mx = 0, my = 0, qx = 0, qy = 0, wet = 0, px = 0, py = 0, t0 = performance.now(), last = 0, slow = 0, skip = 1, level = 0, settled = false, mean = 16, before = 0, trial = 0, dead = false, held = 0, holdAt = 0, full = dpr, seenT = 0, seenPair = '', shown = false;
   function size() { W = Math.max(2, Math.round(cv.clientWidth * dpr)); H = Math.max(2, Math.round(cv.clientHeight * dpr)); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } }
-  addEventListener('resize', function () { size(); if (still) ask(); });
+  addEventListener('resize', function () { size(); if (reach() !== XR) { XR = reach(); ready.forEach(function (t) { gl.deleteTexture(t); }); ready = []; } if (still) ask(); });
   addEventListener('pointermove', function (e) { if (e.pointerType !== 'touch') { var ox = mx, oy = my; mx = e.clientX / innerWidth * 2 - 1; my = e.clientY / innerHeight * 2 - 1; wet = Math.min(1, wet + Math.hypot(mx - ox, my - oy) * 1.6); } }, { passive: true });
   function where() {
     var vh = innerHeight, k = 0, r = stops.map(function (s) { return s.getBoundingClientRect(); });
@@ -417,7 +419,7 @@
   function covered() { var vh = innerHeight; return covers.some(function (c) { var r = c.getBoundingClientRect(); return r.top <= 0 && r.bottom >= vh; }); }
   function camOf(s, p) { var wide = W / H > .9, back = wide ? 0 : .5; return [s.cam[0] + s.push[0] * p, s.cam[1] + s.push[1] * p, s.cam[2] + s.push[2] * p + back, wide ? s.at[0] : s.ph[0], wide ? s.at[1] : s.ph[1]]; }
   function draw(now) {
-    var w = where(), pair = w.a + '>' + w.b, tm = frozen != null ? frozen : still ? 9 : (now - t0) / 1000 + 6;
+    var w = where(), pair = w.a + '>' + w.b, tm = frozen != null ? frozen : still ? 9 : ((holdAt || now) - t0 - held) / 1000 + 6;
     if (still) w.t = w.t < .5 ? 0 : 1;
     if (pair !== seenPair) { seenPair = pair; seenT = w.t; } else seenT += (w.t - seenT) * (still || frozen != null ? 1 : .16);
     var t = seenT, A = SCENES[w.a], B = SCENES[w.b], ta, tb, m = t;
@@ -461,17 +463,29 @@
   }
   var asked = false;
   function ask() { if (!asked) { asked = true; requestAnimationFrame(function (n) { asked = false; draw(n); }); } }
+  /* Quality steps: fewer pixels first, then fewer and broader marks. A step is
+     kept only if it made frames faster; a screen that simply runs at 30 frames
+     a second gets its full picture back. */
+  var STEPS = [[1, 1], [.8, 1], [.62, 1], [.62, 2], [.45, 2]];
+  function step(k) { level = k; dpr = full * STEPS[k][0]; skip = STEPS[k][1]; }
+  function pace(dt) {
+    if (settled || dt > 400) return;
+    mean += (dt - mean) * .08;
+    if (trial) { if (--trial === 0 && mean > before * .88) { step(level - 1); settled = true; } return; }
+    slow = mean > 27 ? slow + 1 : 0;
+    if (slow > 30) { slow = 0; if (level === STEPS.length - 1) settled = true; else { before = mean; step(level + 1); trial = 45; } }
+  }
   function loop(now) {
+    if (dead) return;
     requestAnimationFrame(loop);
     if (document.hidden || covered()) { last = 0; return; }
-    /* If the machine cannot keep up, paint fewer pixels first, then fewer and broader strokes. */
-    if (last) { var dt = now - last; slow = dt > 27 && dt < 400 ? slow + 1 : Math.max(0, slow - .5); if (slow > 24) { if (dpr > .72) dpr = Math.max(.7, dpr * .82); else if (skip < 2) skip = 2; else if (dpr > .5) dpr = .5; slow = 0; } }
+    if (last) pace(now - last);
     last = now; draw(now);
   }
-  cv.addEventListener('webglcontextlost', function (e) { e.preventDefault(); off(); cv.classList.remove('on'); });
+  cv.addEventListener('webglcontextlost', function (e) { e.preventDefault(); dead = true; off(); cv.classList.remove('on'); });
   if (still) { addEventListener('scroll', ask, { passive: true }); ask(); } else requestAnimationFrame(loop);
   /* The other pictures are prepared in quiet moments, before they are needed. */
   var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 200); };
   (function next(k) { if (k < SCENES.length) idle(function () { build(k); next(k + 1); }, { timeout: 2500 }); })(1);
-  window.__living = { stats: function () { return { dpr: dpr, skip: skip, w: W, h: H, used: SCENES.map(function (s) { return [s.used, s.ms]; }), n: N }; } };
+  window.__living = { pause: function (p) { var n = performance.now(); if (p && !holdAt) holdAt = n; else if (!p && holdAt) { held += n - holdAt; holdAt = 0; } }, stats: function () { return { dpr: dpr, skip: skip, w: W, h: H, used: SCENES.map(function (s) { return [s.used, s.ms]; }), n: N }; } };
 })();

@@ -9,7 +9,7 @@
 
   /* Header */
   var hd = $('.hd'), menu = $('.hd-menu');
-  function openMenu(o) { hd.classList.toggle('open', o); menu.setAttribute('aria-expanded', String(o)); }
+  function openMenu(o) { hd.classList.toggle('open', o); menu.setAttribute('aria-expanded', String(o)); $('main').inert = o; $('footer').inert = o; }
   menu.addEventListener('click', function () { openMenu(!hd.classList.contains('open')); });
   $$('.hd-nav a').forEach(function (a) { a.addEventListener('click', function () { openMenu(false); }); });
   addEventListener('keydown', function (e) { if (e.key === 'Escape' && hd.classList.contains('open')) { openMenu(false); menu.focus(); } });
@@ -41,6 +41,7 @@
     if (focus) t.focus();
     if (t.id === 't1') play();
   }
+  tabs.slice(1).forEach(function (t) { $('#' + t.getAttribute('aria-controls')).hidden = true; });
   tabs.forEach(function (t, i) {
     t.addEventListener('click', function () { pick(t); });
     t.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); pick(tabs[(i + d + tabs.length) % tabs.length], true); } });
@@ -72,7 +73,7 @@
 
   /* AIDR: the check that comes before the action */
   var V = {
-    ok: ['Allowed', 'Normal work goes straight through. The agent does not slow down.'],
+    ok: ['Allowed', 'Safe work goes straight through.'],
     ask: ['Waiting for a person', 'This cannot be undone, so AIDR holds it until someone approves.'],
     no: ['Blocked', 'The keys never leave. The attempt is signed and logged.']
   }, vd = $('.verdict');
@@ -92,7 +93,22 @@
     cloud.textContent = on ? 'answering' : 'no connection'; cloud.classList.toggle('cut', !on);
   });
 
-  /* Tonight: who is next? */
-  var rot = $$('.rot span'), ri = 0;
-  if (!still) setInterval(function () { if (document.hidden) return; rot[ri].classList.remove('on'); ri = (ri + 1) % rot.length; rot[ri].classList.add('on'); }, 2100);
+  /* Anyone can hold the picture still */
+  var mo = $('[data-motion]'), paused = false;
+  if (!still && window.__living) {
+    mo.hidden = false;
+    mo.addEventListener('click', function () { paused = !paused; window.__living.pause(paused); mo.textContent = paused ? 'Resume motion' : 'Pause motion'; });
+  }
+
+  /* Tonight: who is next? One pass through the list, then it rests. */
+  var rot = $$('.rot span');
+  function turn(i) { rot.forEach(function (r, k) { r.classList.toggle('on', k === i); }); }
+  if (!still && 'IntersectionObserver' in window) {
+    var ro = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      ro.disconnect();
+      var n = 0, iv = setInterval(function () { if (paused || document.hidden) return; n++; turn(n % rot.length); if (n === rot.length) clearInterval(iv); }, 1500);
+    }, { threshold: 0.5 });
+    ro.observe($('.rot'));
+  }
 })();

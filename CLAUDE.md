@@ -43,6 +43,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   Depth is offered as a technical brief under NDA.
 - Legal entities: Singularity Research and Development Inc. (Delaware, US); Singularity Arge
   Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. (Türkiye); Singularity Korea (South Korea).
+- `agentic-soc.html` and `secure-ai-coding-agents.html` are the search guides: useful first, one product section at the end. FAQ data must match the visible text.
 - Share image: `assets/og-v4.jpg` (every page). `<32 hex>.txt` in the root is the IndexNow key; keep it.
 - SEO/GEO: canonical host is www; JSON-LD on every page; the homepage FAQPage mirrors the
   visible FAQ; `llms.txt`, `robots.txt` and `sitemap.xml` are kept current. His SEO/GEO

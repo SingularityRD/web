@@ -7,7 +7,7 @@
     },
     {
       "source": "/:soc(agentic-soc|agentic-secops)",
-      "destination": "/autosecops.html",
+      "destination": "/agentic-soc.html",
       "permanent": true
     },
     {

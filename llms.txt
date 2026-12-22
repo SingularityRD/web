@@ -43,6 +43,11 @@ The model:
 - [Sonar](https://www.singularityrd.com/sonar.html): Factory and OT network security. It shows what is happening on a plant network without stopping production. Key features: Fully passive, zero production risk; Every device and command on record; Packet-level evidence for every incident.
 - [RoboDR](https://www.singularityrd.com/robodr.html): Security for robots. It sees an attack, stops the robot safely and proves what happened. It supports ROS 2 robots. Key features: Reads every command to the motors; Safe stop without a fall; Tamper-proof black box for auditors.
 
+## Guides
+
+- [What is an agentic SOC?](https://www.singularityrd.com/agentic-soc.html): Definition, how it works, SOAR and copilots compared, running it air-gapped, and ten questions for any vendor.
+- [How to secure Claude Code, Codex and other AI coding agents](https://www.singularityrd.com/secure-ai-coding-agents.html): The real risks, five layers of control, why deny lists are not enough, and a checklist.
+
 ## Research
 
 - [Research blog](https://www.singularityrd.com/blog.html): The index of research posts. It redirects to the research section of Why Singularity.

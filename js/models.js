@@ -168,6 +168,18 @@ const Models = {
     }
     return g;
   },
+  /* people standing in rows, one in front */
+  crowd() {
+    const g = new Geo(), ring = (x, y, z, a, b) => Array.from({ length: 12 }, (_, i) => { const q = i / 12 * TAU; return [x + Math.cos(q) * a, y, z + Math.sin(q) * b]; });
+    const person = (x, z, h) => {
+      const y = v => v * h, w = .9 + rnd() * .2, P = (a, b, c) => [x + a * w, y(b), z + c];
+      g.loft([[.84, .135, .085], [1, .125, .08], [1.2, .155, .095], [1.38, .185, .09], [1.45, .13, .07], [1.49, .055, .055], [1.56, .05, .05]].map(([v, a, b]) => ring(x, y(v), z, a * w, b)));
+      for (const m of [1, -1]) { g.tube(P(.075 * m, .86, 0), P(.085 * m, .45, .01), .078, .055, 9); g.tube(P(.085 * m, .45, .01), P(.09 * m, .04, 0), .055, .038, 9); g.tube(P(.19 * m, 1.38, 0), P(.235 * m, 1.08, -.01), .05, .04, 8); g.tube(P(.235 * m, 1.08, -.01), P(.225 * m, .8, .05), .04, .028, 8); g.box(x + .09 * m * w, .03, z + .04, .075, .06, .2, false); }
+      g.ball([x, y(1.66), z], .095, 7, 1.25);
+    };
+    person(0, 0, 1); for (let j = 1; j < 9; j++) { const n = 3 + j * 2; for (let i = 0; i < n; i++) person((i - (n - 1) / 2) * .92 + (rnd() - .5) * .3, -j * 1.05 + (rnd() - .5) * .35, .93 + rnd() * .13); }
+    return g;
+  },
   dome(r = 1.42) { const g = new Geo().geodesic([0, 0, 0], r, -.04, 3); for (const q of [r, r * 1.03, r * 1.06]) g.ring([0, 0, 0], q, 120, 'xz', 3); return g; },
   ground(r = 1.5) { const g = new Geo(); g.tube([0, -.05, 0], [0, 0, 0], r, r, 72); return g; },
   /* the customer's own AI, as a face */

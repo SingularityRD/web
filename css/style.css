@@ -47,6 +47,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #nations article:first-child{left:0;right:0;width:auto;text-align:center;bottom:15vh}#nations .hint{max-width:none;font:500 clamp(21px,2.1vw,34px)/1.2 var(--sans);letter-spacing:-.035em;color:#fff}
 #nations .mid,#fleet .mid{left:0;right:0;margin-inline:auto;text-align:center;width:min(900px,100% - 2*var(--gut))}.mid p{margin-inline:auto}
 
+#count{position:absolute;left:var(--gut);right:var(--gut);bottom:9vh;text-align:center}#count b{display:block;font:500 clamp(40px,10.4vw,190px)/1 var(--sans);letter-spacing:-.065em;font-variant-numeric:tabular-nums;white-space:nowrap;transition:text-shadow .8s}#count.full b{text-shadow:0 0 60px var(--azure)}#count span{display:block;margin-top:14px;font-size:clamp(18px,1.9vw,30px);letter-spacing:-.03em;color:var(--ice)}
+#proof canvas{-webkit-mask:linear-gradient(#000 50%,rgb(0 0 0/.35) 85%);mask:linear-gradient(#000 50%,rgb(0 0 0/.35) 85%)}
 #products{background:var(--void);padding-top:clamp(90px,10vw,150px)}#products .head{margin-bottom:48px}
 .head{text-align:center}.head h2{max-width:14em;margin-inline:auto}.head p{margin:24px auto 0;max-width:580px;color:var(--soft)}
 .trio{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.trio canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:22px}

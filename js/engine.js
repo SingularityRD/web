@@ -111,7 +111,7 @@ vec3 env(vec3 R){
 void main(){
   vec3 N=normalize(vN), V=normalize(-vV); if(dot(N,V)<0.) N=-N;
   float edge=0.;
-  if(diss<1.){ float n=vn3(vP*5.)*.55+vn3(vP*15.+4.)*.2+ (vP.x+2.4)/4.8*.32; float d=diss*1.2-n; if(d<0.) discard; edge=exp(-d*26.); }
+  if(diss<1.){ float n=vn3(vP*5.)*.55+vn3(vP*15.+4.)*.2+ sat((vP.x+2.4)/4.8)*.32; float d=diss*1.2-n; if(d<0.) discard; edge=exp(-d*26.); }
   float nv=sat(dot(N,V)), F=pow(1.-nv,5.);
   vec3 am=abs(vM); vec2 q = am.y>.6 ? vP.xz : am.x>am.z ? vP.zy : vP.xy;
   vec2 gq=q*panel, id=floor(gq), f=fract(gq); float tn=h21(id+.5);

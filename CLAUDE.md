@@ -48,7 +48,10 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   strategy doc: https://claude.ai/artifact/AfQsdqWLa2r8g7jRAvx3UM
 
 ## Code map
-- `index.html`, `home.css`, `home.js`: homepage (and shared styles/scripts for product pages).
+- `index.html`, `css/style.css`, `js/`, `img/`, `fonts/`: homepage (v4). `js/engine.js` is the WebGL2 engine,
+  `js/models.js` the 3D models, `js/main.js` the scenes and product texts (`PRODUCTS`). Colours are the
+  custom properties at the top of `css/style.css`; the scenes read them too (6-digit hex only).
+- `home.css`, `home.js`, `v3.css`, `v3.js`: styles and scripts of the inner pages.
 - `product.css`: product pages. `chrome.css`: header for blog and customer pages.
 - `art.js`: generative paintings. Each scene paints back to front; `p.layer({...})` puts
   what follows on a moving sheet (drift, rise, sway, breathe, spin, flash, animated in

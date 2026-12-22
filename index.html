@@ -9,7 +9,7 @@
 <link rel="canonical" href="https://www.singularityrd.com/" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="author" content="Singularity Research and Development Inc." />
-<meta name="theme-color" content="#070707" />
+<meta name="theme-color" content="#040324" />
 <meta name="color-scheme" content="dark" />
 
 <!-- Open Graph -->
@@ -38,10 +38,8 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="home.css" />
-<link rel="stylesheet" href="reel.css" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<link rel="stylesheet" href="v3.css" />
 
 <!-- Structured data: the company, the site, the model and the seven products.
      The FAQPage lives on why-singularity.html, next to the FAQ it mirrors. -->
@@ -310,316 +308,288 @@
 }
 </script>
 </head>
-<body id="top" class="home">
+<body id="top" class="v3" data-lens="all">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="living" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
 
-<!-- ── Announcement bar ─────────────────────────────────────────── -->
-<div class="announce">
-  <div class="announce-inner">
-    <a class="announce-link" href="why-singularity.html#research">New: <span class="an-long">our model scores </span>88.0 on CyberGym<span class="an-long">, above every published frontier result</span> <span class="arrow">→</span></a>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="#lab">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<header class="hd">
+  <a class="hd-logo" href="#top" aria-label="Singularity, home"><img src="assets/logo.svg" alt="Singularity" width="1409" height="306" /></a>
+  <nav class="hd-nav" id="nav" aria-label="Primary">
+    <a href="#work">How we work</a>
+    <a href="#products">Products</a>
+    <a href="#demo">Try it</a>
+    <a href="#company">Company</a>
+    <a href="why-singularity.html">Why us</a>
   </nav>
+  <a class="b b-line hd-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a>
+  <button class="hd-menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
 </header>
 
-<main>
+<main id="main">
 
-<!-- ── Hero ────────────────────────────────────────────────────── -->
-<section class="hero">
-  <div class="hero-media">
-    <picture><source srcset="assets/hero.webp" type="image/webp" /><img src="assets/hero.png" alt="" fetchpriority="high" /></picture>
-    <div class="hero-scrim"></div>
-  </div>
-
-  <div class="shell hero-inner">
-    <div class="hero-copy">
-      <p class="hero-cred"><b>Vulnerability research credited by</b><span>AWS</span><span>Google</span><span>Oracle</span><span>Intel</span><span>NASA</span></p>
-      <h1 class="hero-title" aria-label="We hack governments. Then we secure them."><span class="hl"><span>We hack governments.</span></span> <span class="hl"><span class="hl-2" data-decrypt>Then we secure them.</span></span></h1>
-      <p class="hero-lede">With authorization, we break in before real attackers do. Then our own frontier model keeps them out.</p>
-      <div class="hero-actions">
-        <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-        <a class="btn btn-ghost btn-lg" href="#products">See the products</a>
-      </div>
+<!-- Scene 0: the singularity. The promise, then the problem in three lines. -->
+<div data-scene="0">
+  <section class="hero sc" aria-labelledby="h1">
+    <div class="in">
+      <h1 id="h1"><span>We hack governments.</span> <span>Then we secure them.</span></h1>
+      <p class="lede">With permission, we break in before real attackers do. Then AI we built ourselves keeps them out.</p>
+      <p class="acts"><a class="b b-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="b b-line" href="#work">See how it works</a></p>
     </div>
-  </div>
-
-  <p class="hero-word" aria-hidden="true"><span>Cyber AI</span></p>
-
-  <div class="hero-strip" id="recognition" role="group" aria-label="Programs and institutions that have recognized our research">
-    <div class="shell hero-strip-inner">
-      <p class="marquee-k">Research and programs that recognized our work</p>
-      <div class="mq-track">
-<ul class="mq-list">
-<li class="mq-item"><img class="logo-img" src="assets/logos/nvidia.svg" alt="NVIDIA" /></li>
-<li class="mq-item"><img class="logo-img" src="assets/logos/openai.svg" alt="OpenAI" /></li>
-<li class="mq-item"><img class="logo-img" src="assets/logos/nasa.svg" alt="NASA" /></li>
-<li class="mq-item"><span class="logo-pair">
-<svg class="logo-svg" viewBox="0 0 242.9 243" aria-hidden="true"><g transform="translate(-284.34529,-310.87462)" fill="currentColor"><path d="M 441.27656,421.69091 L 489.06851,421.69091 C 489.06851,421.69091 490.95942,414.50647 482.448,403.73556 C 465.63578,386.36245 446.75096,397.88425 446.75096,397.88425 C 437.49097,402.79466 425.59827,423.19951 432.5752,452.48057 C 441.27656,481.76777 474.70802,487.79444 495.4807,480.9959 C 509.22935,476.49815 517.15628,466.58258 520.97082,460.36264 C 522.19749,455.33062 523.07302,450.29854 523.62479,445.29613 L 441.27656,445.29613 L 441.27656,421.69091 z"/><path d="M 399.50313,314.0484 C 349.07144,316.73088 304.07792,351.63361 291.01123,403.15996 C 274.92326,466.58228 313.28624,531.09154 376.70273,547.18248 C 421.76015,558.6123 467.44984,542.56008 495.83482,509.56183 C 483.35387,512.54546 468.74721,512.7444 452.89406,507.28179 C 399.80336,488.94941 390.0744,439.81917 403.30319,405.44 C 416.51453,371.05852 462.77423,355.03288 494.8848,378.07952 C 522.40658,397.81786 523.91846,432.98525 523.7653,442.68065 C 528.83009,385.78642 492.17885,331.97699 435.03374,317.46846 C 423.14324,314.45309 411.14124,313.42939 399.50313,314.0484 z M 341.74211,418.55023 C 350.16166,418.55023 356.94238,425.33635 356.94238,433.7505 C 356.94238,442.16992 350.16166,448.95076 341.74211,448.95076 C 333.32859,448.95076 326.35184,442.16992 326.35184,433.7505 C 326.35191,425.33635 333.32859,418.55023 341.74211,418.55023 z"/></g></svg>
-<span>esa</span></span></li>
-<li class="mq-item"><span class="logo-pair">
-<svg class="logo-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.996 4.517h5.291L8.01 6.324 4.153 7.506a1.668 1.668 0 0 0-1.165 1.601v5.786a1.668 1.668 0 0 0 1.165 1.6l3.857 1.183 1.277 1.807H3.996A3.996 3.996 0 0 1 0 15.487V8.513a3.996 3.996 0 0 1 3.996-3.996m16.008 0h-5.291l1.277 1.807 3.857 1.182c.715.227 1.17.889 1.165 1.601v5.786a1.668 1.668 0 0 1-1.165 1.6l-3.857 1.183-1.277 1.807h5.291A3.996 3.996 0 0 0 24 15.487V8.513a3.996 3.996 0 0 0-3.996-3.996m-4.007 8.345H8.002v-1.804h7.995Z"/></svg>
-<span>Alibaba Cloud</span></span></li>
-<li class="mq-item"><span class="logo-pair">
-<svg class="logo-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m23.8764 18.0313-3.962 4.1393a.9201.9201 0 0 1-.306.2106.9407.9407 0 0 1-.367.0742H.4599a.4689.4689 0 0 1-.2522-.0733.4513.4513 0 0 1-.1696-.1962.4375.4375 0 0 1-.0314-.2545.4438.4438 0 0 1 .117-.2298l3.9649-4.1393a.92.92 0 0 1 .3052-.2102.9407.9407 0 0 1 .3658-.0746H23.54a.4692.4692 0 0 1 .2523.0734.4531.4531 0 0 1 .1697.196.438.438 0 0 1 .0313.2547.4442.4442 0 0 1-.1169.2297zm-3.962-8.3355a.9202.9202 0 0 0-.306-.2106.941.941 0 0 0-.367-.0742H.4599a.4687.4687 0 0 0-.2522.0734.4513.4513 0 0 0-.1696.1961.4376.4376 0 0 0-.0314.2546.444.444 0 0 0 .117.2297l3.9649 4.1394a.9204.9204 0 0 0 .3052.2102c.1154.049.24.0744.3658.0746H23.54a.469.469 0 0 0 .2523-.0734.453.453 0 0 0 .1697-.1961.4382.4382 0 0 0 .0313-.2546.4444.4444 0 0 0-.1169-.2297zM.46 6.7225h18.7815a.9411.9411 0 0 0 .367-.0742.9202.9202 0 0 0 .306-.2106l3.962-4.1394a.4442.4442 0 0 0 .117-.2297.4378.4378 0 0 0-.0314-.2546.453.453 0 0 0-.1697-.196.469.469 0 0 0-.2523-.0734H4.7596a.941.941 0 0 0-.3658.0745.9203.9203 0 0 0-.3052.2102L.1246 5.9687a.4438.4438 0 0 0-.1169.2295.4375.4375 0 0 0 .0312.2544.4512.4512 0 0 0 .1692.196.4689.4689 0 0 0 .2518.0739z"/></svg>
-<span class="track">SOLANA</span></span></li>
-<li class="mq-item"><img class="logo-img tall" src="assets/logos/havelsan.svg" alt="HAVELSAN" /></li>
-<li class="mq-item"><img class="logo-img" src="assets/logos/aselsan.svg" alt="ASELSAN" /></li>
-<li class="mq-item"><img class="logo-img wide" src="assets/logos/lockheed.svg" alt="Lockheed Martin" /></li>
-<li class="mq-item"><span class="logo-pair">
-<svg class="logo-svg" viewBox="0 0 90 100" aria-hidden="true"><path fill="currentColor" d="M85 0h4v1h-4zM83 1h7v1h-7zM82 2h8v1h-8zM80 3h10v1h-10zM78 4h12v1h-12zM76 5h14v1h-14zM74 6h16v1h-16zM73 7h17v1h-17zM71 8h19v1h-19zM69 9h21v1h-21zM67 10h23v1h-23zM65 11h25v1h-25zM64 12h26v1h-26zM62 13h28v1h-28zM60 14h30v1h-30zM58 15h32v1h-32zM57 16h33v1h-33zM55 17h34v1h-34zM53 18h35v1h-35zM51 19h35v1h-35zM49 20h35v1h-35zM48 21h35v1h-35zM46 22h35v1h-35zM44 23h35v1h-35zM42 24h35v1h-35zM40 25h35v1h-35zM39 26h35v1h-35zM37 27h35v1h-35zM35 28h35v1h-35zM33 29h35v1h-35zM32 30h34v1h-34zM86 31h2v1h-2zM30 31h35v1h-35zM29 32h34v1h-34zM84 32h6v1h-6zM82 33h8v1h-8zM29 33h32v1h-32zM29 34h30v1h-30zM80 34h10v1h-10zM29 35h29v1h-29zM79 35h11v1h-11zM77 36h13v1h-13zM30 36h26v1h-26zM32 37h22v1h-22zM75 37h15v1h-15zM73 38h17v1h-17zM34 38h18v1h-18zM72 39h18v1h-18zM36 39h14v1h-14zM70 40h20v1h-20zM38 40h11v1h-11zM14 40h2v1h-2zM68 41h22v1h-22zM12 41h6v1h-6zM39 41h8v1h-8zM41 42h4v1h-4zM66 42h24v1h-24zM10 42h10v1h-10zM64 43h26v1h-26zM8 43h14v1h-14zM63 44h27v1h-27zM7 44h16v1h-16zM5 45h20v1h-20zM61 45h29v1h-29zM59 46h31v1h-31zM3 46h24v1h-24zM1 47h28v1h-28zM58 47h32v1h-32zM0 48h31v1h-31zM0 49h32v1h-32zM57 48h33v3h-33zM0 50h34v1h-34zM58 51h32v1h-32zM0 51h36v1h-36zM59 52h31v1h-31zM1 52h37v1h-37zM3 53h37v1h-37zM61 53h29v1h-29zM63 54h27v1h-27zM5 54h36v1h-36zM7 55h36v1h-36zM64 55h26v1h-26zM66 56h24v1h-24zM8 56h37v1h-37zM68 57h22v1h-22zM10 57h37v1h-37zM70 58h20v1h-20zM12 58h36v1h-36zM72 59h18v1h-18zM14 59h36v1h-36zM16 60h36v1h-36zM73 60h17v1h-17zM75 61h15v1h-15zM17 61h37v1h-37zM77 62h13v1h-13zM19 62h37v1h-37zM21 63h36v1h-36zM79 63h11v1h-11zM80 64h10v1h-10zM23 64h36v1h-36zM25 65h36v1h-36zM82 65h8v1h-8zM26 66h37v1h-37zM84 66h5v1h-5zM86 67h2v1h-2zM28 67h37v1h-37zM30 68h36v1h-36zM32 69h36v1h-36zM33 70h37v1h-37zM35 71h37v1h-37zM37 72h36v1h-36zM39 73h36v1h-36zM41 74h36v1h-36zM42 75h37v1h-37zM44 76h37v1h-37zM46 77h36v1h-36zM48 78h36v1h-36zM50 79h36v1h-36zM51 80h37v1h-37zM53 81h36v1h-36zM55 82h35v1h-35zM57 83h33v1h-33zM58 84h32v1h-32zM60 85h30v1h-30zM62 86h28v1h-28zM64 87h26v1h-26zM66 88h24v1h-24zM67 89h23v1h-23zM69 90h21v1h-21zM71 91h19v1h-19zM73 92h17v1h-17zM75 93h15v1h-15zM76 94h14v1h-14zM78 95h12v1h-12zM80 96h10v1h-10zM82 97h8v1h-8zM83 98h7v1h-7zM85 99h4v1h-4z"/></svg>
-<span class="stacked">FOUNDERS,<br/>INC.</span></span></li>
-</ul>
-      </div>
+    <p class="cred"><span>Our security research is credited by</span> NASA, AWS, Google, Oracle and Intel</p>
+  </section>
+  <section class="three" aria-labelledby="three-h">
+    <div class="three-in in">
+      <h2 class="vh" id="three-h">The problem</h2>
+      <p class="ln">Attackers have AI now.</p>
+      <p class="ln">A security team gets 4,484 alerts a day.</p>
+      <p class="ln">Two out of three are never opened.</p>
+      <p class="ln turn">So we built our own AI.</p>
+      <small class="src">Vectra AI, State of Threat Detection, 2023</small>
     </div>
-  </div>
+  </section>
+</div>
+
+<!-- Scene 1: the gate. How we work. -->
+<section class="sc tall" id="work" data-scene="1" aria-labelledby="work-h">
+  <div class="stick"><div class="in">
+    <h2 class="big" id="work-h">First, we break in. The owner opens the door.</h2>
+    <p class="lede">Governments, banks and defense companies ask us to attack them, in writing. We do it the way a real attacker would and show them every way in. What we learn shapes our own AI.</p>
+    <ul class="nums">
+      <li><b>5B+</b><span>devices run software we helped secure</span></li>
+      <li><b>1B+</b><span>people use that software</span></li>
+      <li><b>70+</b><span>peer-reviewed research papers</span></li>
+    </ul>
+  </div></div>
 </section>
 
-<!-- ── Statement: who we are, said once ────────────────────────── -->
-<section class="statement" id="offense" aria-labelledby="offense-h">
-  <div class="st-art paint" data-cam data-focus="0.56"><canvas data-art="gate" width="2000" height="1000" aria-hidden="true"></canvas></div>
-  <div class="shell st-inner">
-    <p class="sec-tag">Offense-proven</p>
-    <h2 class="st-title" id="offense-h"><span>Singularity breaks in first.</span> <span>Then it locks the door with its own AI.</span></h2>
-    <div class="st-cols">
-      <p>Governments, banks and defense networks let us in, with written authorization, to attack them the way a real adversary would. What we learn there shapes our own model and every product we build.</p>
-      <p>We know what this capability means. Every engagement is authorized, scoped and logged, and the most capable model goes only to approved government and defense institutions.</p>
-    </div>
-    <ul class="creds st-creds">
-      <li><b data-count="5" data-suf="B+">5B+</b><span>devices run software we secured</span></li>
-      <li><b data-count="1" data-suf="B+">1B+</b><span>people use that software</span></li>
-      <li><b data-count="70" data-suf="+">70+</b><span>peer-reviewed papers at venues like NeurIPS, ICML, ICLR and CCS</span></li>
-      <li><a href="blog-edr-telemetry-benchmark.html"><b>#1</b><span>in our Linux and Windows EDR telemetry evaluation</span><em>See the benchmark →</em></a></li>
+<!-- The three products side by side. Each card is a window onto its living scene. -->
+<section class="trio" id="products" data-trio aria-labelledby="trio-h">
+  <div class="trio-in in">
+    <h2 class="big" id="trio-h">Three ways we keep them out.</h2>
+    <ul class="cards">
+      <li><a href="#autosecops"><i data-window="2"></i><span class="cd"><b>AutoSecOps</b><span>An AI security team that investigates every alarm, day and night.</span></span></a></li>
+      <li><a href="#aidr"><i data-window="3"></i><span class="cd"><b>AIDR</b><span>A guard that checks everything your AI is about to do.</span></span></a></li>
+      <li><a href="#model"><i data-window="4"></i><span class="cd"><b>Our AI model</b><span>The brain behind them, running inside your own building.</span></span></a></li>
     </ul>
   </div>
 </section>
 
-<!-- ── Products: one attacker, one night, a scene per product ───── -->
-<section class="reel" id="products" aria-labelledby="products-h">
-  <div class="shell reel-head">
-    <p class="sec-tag">One night, seven ways in</p>
-    <h2 class="sec-title" id="products-h">Follow one attacker through your organization.</h2>
-    <p class="sec-sub">It starts with an email at 2:14 a.m. By morning it has tried seven ways in. Each one ends at a Singularity product.</p>
-  </div>
-
-  <a class="sp" href="autosecops.html" aria-labelledby="sp-autosecops">
-    <div class="sp-art paint" data-cam data-focus="0.74"><canvas data-art="autosecops" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">01 / 07</span><span>02:14 · The inbox</span><span class="sp-on">Runs on the Singularity model</span></p>
-      <h3 class="sp-name" id="sp-autosecops">AutoSecOps</h3>
-      <p class="sp-cat">AI security operations</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>A phishing email lands in forty inboxes while your team sleeps.</dd></div>
-        <div class="is-stop"><dt>AutoSecOps</dt><dd>AutoSecOps investigates it like your best analyst, pulls it from every inbox and asks you before it locks an account.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
+<!-- Scenes 2, 3, 4: the three products, told for three readers. -->
+<div>
+<section class="sc tall pr" id="autosecops" data-scene="2" aria-labelledby="p1">
+  <div class="stick"><div class="in">
+    <p class="pr-of">Product 1 of 3</p>
+    <h2 class="name" id="p1">AutoSecOps</h2>
+    <p class="tag">The security team that never sleeps.</p>
+    <div class="lens" role="group" aria-label="Explain it for"></div>
+    <div class="says">
+      <p data-l="all">Picture a night guard who checks every alarm in the building, works out which one is real, and calls you before locking a door. AutoSecOps does that for your computers, every minute of the day.</p>
+      <p data-l="sec">AI analysts triage every SIEM, EDR, email, identity and cloud alert, enrich it, write a verdict and open the case with the evidence. Disabling an account or isolating a host waits for a person. 2,000+ integrations, on-premises or air-gapped.</p>
+      <p data-l="inv">No company can hire enough people to read thousands of alerts a day. AutoSecOps does the investigating and leaves the decision to a person. It works through the tools a customer already owns, so nothing has to be ripped out.</p>
     </div>
-  </a>
-
-  <a class="sp" href="aidr.html" aria-labelledby="sp-aidr">
-    <div class="sp-art paint" data-cam data-focus="0.5"><canvas data-art="aidr" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">02 / 07</span><span>02:31 · The AI agent</span><span class="sp-on">Runs on the Singularity model</span></p>
-      <h3 class="sp-name" id="sp-aidr">AIDR</h3>
-      <p class="sp-cat">AI agent security</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>A hidden line in a shared document tells a coding agent to send your keys out.</dd></div>
-        <div class="is-stop"><dt>AIDR</dt><dd>AIDR checks every action before it runs. That one is blocked, and the decision is on record.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp" href="it-ops.html" aria-labelledby="sp-it-ops">
-    <div class="sp-art paint" data-cam data-focus="0.5"><canvas data-art="itops" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">03 / 07</span><span>03:02 · The server room</span><span class="sp-on">Runs on the Singularity model</span></p>
-      <h3 class="sp-name" id="sp-it-ops">IT Ops</h3>
-      <p class="sp-cat">AI on-call engineer</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>A critical service goes down and forty alerts fire at once.</dd></div>
-        <div class="is-stop"><dt>IT Ops</dt><dd>IT Ops finds the cause, shows the evidence and has the fix waiting for one approval.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp" href="breakpoint.html" aria-labelledby="sp-breakpoint">
-    <div class="sp-art paint" data-cam data-focus="0.53"><canvas data-art="breakpoint" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">04 / 07</span><span>03:40 · Your web apps</span><span class="sp-on">Runs on the Singularity model</span></p>
-      <h3 class="sp-name" id="sp-breakpoint">Breakpoint</h3>
-      <p class="sp-cat">AI pentester</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>The attacker probes your customer portal for a way in.</dd></div>
-        <div class="is-stop"><dt>Breakpoint</dt><dd>Breakpoint attacked it first, every day. The hole was found, proven and fixed weeks ago.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp" href="fennec.html" aria-labelledby="sp-fennec">
-    <div class="sp-art paint" data-cam data-focus="0.32" data-flip><canvas data-art="fennec" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">05 / 07</span><span>04:05 · Your code</span></p>
-      <h3 class="sp-name" id="sp-fennec">Fennec</h3>
-      <p class="sp-cat">Code scanner</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>The attacker searches your repositories for a leaked key.</dd></div>
-        <div class="is-stop"><dt>Fennec</dt><dd>Fennec caught it on the developer’s laptop, in seconds, before it was ever shipped.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp" href="sonar.html" aria-labelledby="sp-sonar">
-    <div class="sp-art paint" data-cam data-focus="0.3" data-flip><canvas data-art="sonar" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">06 / 07</span><span>04:30 · The plant floor</span></p>
-      <h3 class="sp-name" id="sp-sonar">Sonar</h3>
-      <p class="sp-cat">Factory network security</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>A device nobody listed starts talking on the factory network.</dd></div>
-        <div class="is-stop"><dt>Sonar</dt><dd>Sonar sees it by listening alone, without touching a single machine, and keeps the evidence.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp" href="robodr.html" aria-labelledby="sp-robodr">
-    <div class="sp-art paint" data-cam data-focus="0.54"><canvas data-art="robodr" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">07 / 07</span><span>04:52 · The robot</span></p>
-      <h3 class="sp-name" id="sp-robodr">RoboDR</h3>
-      <p class="sp-cat">Robot security</p>
-      <dl class="sp-beats">
-        <div class="is-attack"><dt>The attack</dt><dd>A forged command is sent to a robot on the line.</dd></div>
-        <div class="is-stop"><dt>RoboDR</dt><dd>RoboDR’s rules block the dangerous command before it reaches the motors. Pausing the robot takes two people.</dd></div>
-      </dl>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
-
-  <a class="sp sp-core" href="foundation-models.html" aria-labelledby="sp-foundation-models">
-    <div class="sp-art paint" data-cam data-focus="0.5"><canvas data-art="model" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">Morning</span><span>The core</span></p>
-      <h3 class="sp-name" id="sp-foundation-models">Singularity Foundation Models</h3>
-      <p class="sp-cat">The model behind four of them</p>
-      <p class="sp-line">AutoSecOps, AIDR, IT Ops and Breakpoint think with a model we trained from scratch. It runs inside your building, fully air-gapped, and nobody can switch it off from outside.</p>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
+    <a class="go" href="autosecops.html">See AutoSecOps in full</a>
+  </div></div>
 </section>
 
-<!-- ── Paper: the team and the newsroom, on light ground ─────────── -->
-<div class="paper">
-
-<section class="wrap pz-team" id="team" aria-labelledby="team-h">
-  <p class="pz-k">The team</p>
-  <h2 class="pz-title" id="team-h">We were let into some of the largest systems on earth. Now we build what keeps attackers out.</h2>
-  <div class="pz-team-row">
-    <div class="pz-team-art paint" data-focus="0.24"><canvas data-art="team" width="1400" height="900" aria-hidden="true"></canvas></div>
-    <div class="pz-team-copy">
-      <p>Offensive security researchers and AI scientists in Istanbul, the United States and South Korea. NASA, AWS, Google, Oracle and Intel have credited our vulnerability research, and we have published more than 70 peer-reviewed papers.</p>
-      <p>Every engagement starts with the owner’s authorization. If you would rather find the way in before anyone else does, talk to us.</p>
-      <a class="pz-link" href="mailto:anil@singularityrd.com?subject=Joining%20Singularity">Join the lab <em>→</em></a>
+<section class="sc tall pr" id="aidr" data-scene="3" aria-labelledby="p2">
+  <div class="stick"><div class="in">
+    <p class="pr-of">Product 2 of 3</p>
+    <h2 class="name" id="p2">AIDR</h2>
+    <p class="tag">The guard for the AI you already use.</p>
+    <div class="lens" role="group" aria-label="Explain it for"></div>
+    <div class="says">
+      <p data-l="all">AI assistants now read your files and run commands for you. One sentence hidden in a document can turn them against you. AIDR checks each action before it happens and stops the harmful ones.</p>
+      <p data-l="sec">Every command, file write, web request and MCP call is checked before it runs: allow, ask a person, or block. Works with Claude Code, Codex, OpenCode and OpenClaw, with Cursor and VS Code Copilot in preview. Customer data is masked before it reaches ChatGPT, and every decision is signed and logged.</p>
+      <p data-l="inv">Gartner expects 33% of enterprise software to include AI agents by 2028, up from under 1% in 2024. Each of those agents can act, so each one needs a guard. AIDR is that guard.</p>
     </div>
+    <a class="go" href="aidr.html">See AIDR in full</a>
+  </div></div>
+</section>
+
+<section class="sc tall pr" id="model" data-scene="4" aria-labelledby="p3">
+  <div class="stick"><div class="in">
+    <p class="pr-of">Product 3 of 3</p>
+    <h2 class="name name-l" id="p3">Singularity Foundation Models</h2>
+    <p class="tag">Our own AI, inside your walls.</p>
+    <div class="lens" role="group" aria-label="Explain it for"></div>
+    <div class="says">
+      <p data-l="all">The best-known AI lives in someone else’s building, so you have to send it your secrets. Ours moves into yours. It works with the internet unplugged, and nobody outside can switch it off.</p>
+      <p data-l="sec">Trained from scratch and deployed on your own hardware, fully air-gapped. It scores 88.0 on CyberGym, a test of reproducing real vulnerabilities, ahead of the published frontier results. That is our own internal measurement.</p>
+      <p data-l="inv">We own the model, so no other AI company can cut off our products or set their price. AutoSecOps, AIDR, IT Ops and Breakpoint run on it. Banks, ministries and defense bodies that cannot use a foreign cloud can use this.</p>
+    </div>
+    <a class="go" href="foundation-models.html">See the models in full</a>
+  </div></div>
+</section>
+</div>
+
+<!-- Try it: three small simulations, on light ground. -->
+<section class="light" id="demo" data-cover aria-labelledby="demo-h">
+  <div class="in">
+    <h2 class="big c" id="demo-h">One system. Try it yourself.</h2>
+    <div class="win">
+      <div class="tabs" role="tablist" aria-label="Choose a product to try">
+        <button role="tab" id="t1" aria-controls="d1" aria-selected="true" type="button">AutoSecOps</button>
+        <button role="tab" id="t2" aria-controls="d2" aria-selected="false" tabindex="-1" type="button">AIDR</button>
+        <button role="tab" id="t3" aria-controls="d3" aria-selected="false" tabindex="-1" type="button">The model</button>
+      </div>
+
+      <div class="pane" id="d1" role="tabpanel" aria-labelledby="t1">
+        <div class="side">
+          <h3>It is 03:12. You are asleep.</h3>
+          <p>An employee just typed a password into a fake bank page. Watch what happens, then make the one decision that is yours.</p>
+          <button class="b b-dark" type="button" data-replay>Play it again</button>
+        </div>
+        <div class="scr">
+          <ol class="steps">
+            <li><time>03:12</time><div><b>Alert received</b><span>Someone clicked a link in a “your account will be suspended” email.</span></div></li>
+            <li><time>03:13</time><div><b>Duplicates removed, link examined</b><span>The sender’s domain is flagged by threat intelligence.</span></div></li>
+            <li><time>03:14</time><div><b>Verdict: stolen password, critical</b><span>The case is written, with the evidence attached.</span></div></li>
+          </ol>
+          <div class="ask" aria-live="polite">
+            <p class="ask-q">Suspend this account until morning?</p>
+            <p class="ask-b"><button class="b b-dark" type="button" data-yes>Approve</button><button class="b b-soft" type="button" data-no>Not yet</button></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="d2" role="tabpanel" aria-labelledby="t2" hidden>
+        <div class="side">
+          <h3>You are the AI agent.</h3>
+          <p>You work on a developer’s laptop and can run any command. Pick one, and see what AIDR says before it runs.</p>
+        </div>
+        <div class="scr">
+          <div class="picks" role="group" aria-label="Actions the agent wants to take">
+            <button type="button" data-act="ok"><code>run the tests</code></button>
+            <button type="button" data-act="ask"><code>delete the production database</code></button>
+            <button type="button" data-act="no"><code>send the API keys to an unknown site</code></button>
+          </div>
+          <div class="verdict" aria-live="polite" data-v="none"><b>Waiting for the agent</b><span>Nothing runs until AIDR has checked it.</span></div>
+        </div>
+      </div>
+
+      <div class="pane" id="d3" role="tabpanel" aria-labelledby="t3" hidden>
+        <div class="side">
+          <h3>Unplug the internet.</h3>
+          <p>A cloud AI stops the moment the line is cut. Ours runs on a machine in your own building.</p>
+          <button class="plug" type="button" role="switch" aria-checked="true" data-plug><i></i><span>Internet: connected</span></button>
+          <p class="plug-r" aria-live="polite"><span>Cloud AI <b data-cloud>answering</b></span><span>Singularity <b>answering</b></span></p>
+        </div>
+        <div class="scr">
+          <p class="bar-t">CyberGym: how many real software holes can an AI reproduce?</p>
+          <ul class="bars">
+            <li class="us"><span>Singularity</span><i style="--w:88%"></i><b>88.0</b></li>
+            <li><span>Sakana Fugu Cyber</span><i style="--w:86.9%"></i><b>86.9</b></li>
+            <li><span>GPT-5.5-Cyber</span><i style="--w:85.6%"></i><b>85.6</b></li>
+            <li><span>GPT-5.6 Sol</span><i style="--w:84.5%"></i><b>84.5</b></li>
+            <li><span>Claude Mythos 5</span><i style="--w:83.8%"></i><b>83.8</b></li>
+          </ul>
+          <p class="fine">Percent solved, agent scaffolds excluded. Singularity: our internal measurement. Others: published by their makers (BenchLM, July 2026; OpenAI, June 2026).</p>
+        </div>
+      </div>
+    </div>
+    <p class="fine c">These are simulations that show how the products behave. <a href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a> to see them on real data.</p>
+
+    <h2 class="big c rule-h" id="control">You stay in charge.</h2>
+    <ul class="vows">
+      <li><h3>It runs in your building</h3><p>Your servers, your cloud, or a site with no internet at all. Sensitive data does not have to leave.</p></li>
+      <li><h3>It asks before big moves</h3><p>You decide what runs alone. Locking an account or stopping a robot waits for a person.</p></li>
+      <li><h3>It keeps the receipts</h3><p>Who proposed it, who approved it and when. The record is ready before the auditor asks.</p></li>
+    </ul>
   </div>
 </section>
 
-<section class="wrap pz-news" id="lab" aria-labelledby="lab-h">
-  <h2 class="pz-k" id="lab-h">Newsroom</h2>
-  <div class="nws">
-    <a class="nw" href="blog-cybench.html"><div class="nw-art paint"><canvas data-art="model" width="800" height="520" aria-hidden="true"></canvas><span class="nw-word" aria-hidden="true">Cybench</span></div><p class="nw-k">Research · 8 min</p><h3>Small security models reach the Cybench frontier</h3></a>
-    <a class="nw" href="blog-edr-telemetry-benchmark.html"><div class="nw-art paint"><canvas data-art="autosecops" width="800" height="520" aria-hidden="true"></canvas><span class="nw-word" aria-hidden="true">EDR #1</span></div><p class="nw-k">Benchmark</p><h3>How our EDR ranked #1 on Linux and Windows telemetry</h3></a>
-    <a class="nw" href="blog-runtime-security.html"><div class="nw-art paint"><canvas data-art="aidr" width="800" height="520" aria-hidden="true"></canvas><span class="nw-word" aria-hidden="true">Runtime</span></div><p class="nw-k">AI agent security · 8 min</p><h3>AI agents need security controls while they run</h3></a>
-    <a class="nw" href="blog-security-operations.html"><div class="nw-art paint"><canvas data-art="itops" width="800" height="520" aria-hidden="true"></canvas><span class="nw-word" aria-hidden="true">SecOps</span></div><p class="nw-k">Security operations · 6 min</p><h3>From alert queues to one operating rhythm</h3></a>
+<!-- Scene 1 again: the question every reader should leave with. -->
+<section class="sc tonight" data-scene="1" aria-labelledby="ton-h">
+  <div class="in">
+    <h2 class="huge" id="ton-h"><span>Tonight, someone will try to break into</span> <em class="rot"><span class="on">a bank.</span><span aria-hidden="true">a ministry.</span><span aria-hidden="true">a power grid.</span><span aria-hidden="true">a hospital.</span><span aria-hidden="true">a robot.</span></em> <span>Let it be us first.</span></h2>
   </div>
 </section>
 
-</div><!-- /paper -->
+<!-- The company, in plain words: for investors, and for anyone who wonders who we are. -->
+<section class="navy" id="company" data-cover aria-labelledby="co-h">
+  <div class="in">
+    <div class="co-top">
+      <h2 class="big" id="co-h">Most companies buy an AI and sell security. We make both.</h2>
+      <svg class="loop" viewBox="0 0 520 520" role="img" aria-label="A loop: we break in, we learn, we train our model, we defend, and we break in again.">
+        <circle class="lp-t" cx="260" cy="260" r="176"/><circle class="lp-r" cx="260" cy="260" r="176" pathLength="100"/>
+        <circle class="lp-h" cx="260" cy="260" r="58"/>
+        <g class="lp-d"><circle cx="260" cy="84" r="9"/><circle cx="436" cy="260" r="9"/><circle cx="260" cy="436" r="9"/><circle cx="84" cy="260" r="9"/></g>
+        <g class="lp-w"><text x="260" y="52" text-anchor="middle">Break in</text><text x="418" y="232" text-anchor="end">Learn</text><text x="260" y="482" text-anchor="middle">Train the model</text><text x="102" y="232">Defend</text></g>
+      </svg>
+    </div>
+    <div class="why3">
+      <div><h3>Why now</h3><p>AI agents are moving into every company, and attackers use the same AI. Both sides of that change need security that works at machine speed.</p></div>
+      <div><h3>Why us</h3><p>We find the holes before we sell the lock. NASA, AWS, Google, Oracle and Intel have credited our research, and software we helped secure runs on more than 5 billion devices.</p></div>
+      <div><h3>Why it lasts</h3><p>The attack research, the model and the products are ours. Each one makes the next one better, and no other AI company sits in between.</p></div>
+    </div>
+    <div class="more">
+      <h3>The same lab also builds</h3>
+      <ul>
+        <li><a href="it-ops.html"><b>IT Ops</b><span>Finds why a service went down and has the fix ready for approval.</span></a></li>
+        <li><a href="breakpoint.html"><b>Breakpoint</b><span>Attacks your apps every day and proves what really works.</span></a></li>
+        <li><a href="fennec.html"><b>Fennec</b><span>Catches leaked keys and unsafe code in seconds.</span></a></li>
+        <li><a href="sonar.html"><b>Sonar</b><span>Listens to a factory network without touching a machine.</span></a></li>
+        <li><a href="robodr.html"><b>RoboDR</b><span>Blocks dangerous commands before they reach a robot’s motors.</span></a></li>
+      </ul>
+    </div>
+    <div class="more" id="lab">
+      <h3>Read our research</h3>
+      <ul>
+        <li><a href="blog-cybench.html"><b>Small security models reach the Cybench frontier</b></a></li>
+        <li><a href="blog-edr-telemetry-benchmark.html"><b>How our EDR ranked #1 on Linux and Windows telemetry, in our own evaluation</b></a></li>
+        <li><a href="blog-runtime-security.html"><b>AI agents need security controls while they run</b></a></li>
+        <li><a href="blog-security-operations.html"><b>From alert queues to one operating rhythm</b></a></li>
+      </ul>
+    </div>
+    <div class="rec" id="team">
+      <p>Research and programs that recognized our work</p>
+      <ul>
+<li><img  src="assets/logos/nvidia.svg" alt="NVIDIA" /></li>
+<li><img  src="assets/logos/openai.svg" alt="OpenAI" /></li>
+<li><img  src="assets/logos/nasa.svg" alt="NASA" /></li>
+<li><span class="logo-pair">
+<svg class="logo-svg" viewBox="0 0 242.9 243" aria-hidden="true"><g transform="translate(-284.34529,-310.87462)" fill="currentColor"><path d="M 441.27656,421.69091 L 489.06851,421.69091 C 489.06851,421.69091 490.95942,414.50647 482.448,403.73556 C 465.63578,386.36245 446.75096,397.88425 446.75096,397.88425 C 437.49097,402.79466 425.59827,423.19951 432.5752,452.48057 C 441.27656,481.76777 474.70802,487.79444 495.4807,480.9959 C 509.22935,476.49815 517.15628,466.58258 520.97082,460.36264 C 522.19749,455.33062 523.07302,450.29854 523.62479,445.29613 L 441.27656,445.29613 L 441.27656,421.69091 z"/><path d="M 399.50313,314.0484 C 349.07144,316.73088 304.07792,351.63361 291.01123,403.15996 C 274.92326,466.58228 313.28624,531.09154 376.70273,547.18248 C 421.76015,558.6123 467.44984,542.56008 495.83482,509.56183 C 483.35387,512.54546 468.74721,512.7444 452.89406,507.28179 C 399.80336,488.94941 390.0744,439.81917 403.30319,405.44 C 416.51453,371.05852 462.77423,355.03288 494.8848,378.07952 C 522.40658,397.81786 523.91846,432.98525 523.7653,442.68065 C 528.83009,385.78642 492.17885,331.97699 435.03374,317.46846 C 423.14324,314.45309 411.14124,313.42939 399.50313,314.0484 z M 341.74211,418.55023 C 350.16166,418.55023 356.94238,425.33635 356.94238,433.7505 C 356.94238,442.16992 350.16166,448.95076 341.74211,448.95076 C 333.32859,448.95076 326.35184,442.16992 326.35184,433.7505 C 326.35191,425.33635 333.32859,418.55023 341.74211,418.55023 z"/></g></svg>
+<span>esa</span></span></li>
+<li><span class="logo-pair">
+<svg class="logo-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.996 4.517h5.291L8.01 6.324 4.153 7.506a1.668 1.668 0 0 0-1.165 1.601v5.786a1.668 1.668 0 0 0 1.165 1.6l3.857 1.183 1.277 1.807H3.996A3.996 3.996 0 0 1 0 15.487V8.513a3.996 3.996 0 0 1 3.996-3.996m16.008 0h-5.291l1.277 1.807 3.857 1.182c.715.227 1.17.889 1.165 1.601v5.786a1.668 1.668 0 0 1-1.165 1.6l-3.857 1.183-1.277 1.807h5.291A3.996 3.996 0 0 0 24 15.487V8.513a3.996 3.996 0 0 0-3.996-3.996m-4.007 8.345H8.002v-1.804h7.995Z"/></svg>
+<span>Alibaba Cloud</span></span></li>
+<li><span class="logo-pair">
+<svg class="logo-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="m23.8764 18.0313-3.962 4.1393a.9201.9201 0 0 1-.306.2106.9407.9407 0 0 1-.367.0742H.4599a.4689.4689 0 0 1-.2522-.0733.4513.4513 0 0 1-.1696-.1962.4375.4375 0 0 1-.0314-.2545.4438.4438 0 0 1 .117-.2298l3.9649-4.1393a.92.92 0 0 1 .3052-.2102.9407.9407 0 0 1 .3658-.0746H23.54a.4692.4692 0 0 1 .2523.0734.4531.4531 0 0 1 .1697.196.438.438 0 0 1 .0313.2547.4442.4442 0 0 1-.1169.2297zm-3.962-8.3355a.9202.9202 0 0 0-.306-.2106.941.941 0 0 0-.367-.0742H.4599a.4687.4687 0 0 0-.2522.0734.4513.4513 0 0 0-.1696.1961.4376.4376 0 0 0-.0314.2546.444.444 0 0 0 .117.2297l3.9649 4.1394a.9204.9204 0 0 0 .3052.2102c.1154.049.24.0744.3658.0746H23.54a.469.469 0 0 0 .2523-.0734.453.453 0 0 0 .1697-.1961.4382.4382 0 0 0 .0313-.2546.4444.4444 0 0 0-.1169-.2297zM.46 6.7225h18.7815a.9411.9411 0 0 0 .367-.0742.9202.9202 0 0 0 .306-.2106l3.962-4.1394a.4442.4442 0 0 0 .117-.2297.4378.4378 0 0 0-.0314-.2546.453.453 0 0 0-.1697-.196.469.469 0 0 0-.2523-.0734H4.7596a.941.941 0 0 0-.3658.0745.9203.9203 0 0 0-.3052.2102L.1246 5.9687a.4438.4438 0 0 0-.1169.2295.4375.4375 0 0 0 .0312.2544.4512.4512 0 0 0 .1692.196.4689.4689 0 0 0 .2518.0739z"/></svg>
+<span class="track">SOLANA</span></span></li>
+<li><img class="tall" src="assets/logos/havelsan.svg" alt="HAVELSAN" /></li>
+<li><img  src="assets/logos/aselsan.svg" alt="ASELSAN" /></li>
+<li><img  src="assets/logos/lockheed.svg" alt="Lockheed Martin" /></li>
+<li><span class="logo-pair">
+<svg class="logo-svg" viewBox="0 0 90 100" aria-hidden="true"><path fill="currentColor" d="M85 0h4v1h-4zM83 1h7v1h-7zM82 2h8v1h-8zM80 3h10v1h-10zM78 4h12v1h-12zM76 5h14v1h-14zM74 6h16v1h-16zM73 7h17v1h-17zM71 8h19v1h-19zM69 9h21v1h-21zM67 10h23v1h-23zM65 11h25v1h-25zM64 12h26v1h-26zM62 13h28v1h-28zM60 14h30v1h-30zM58 15h32v1h-32zM57 16h33v1h-33zM55 17h34v1h-34zM53 18h35v1h-35zM51 19h35v1h-35zM49 20h35v1h-35zM48 21h35v1h-35zM46 22h35v1h-35zM44 23h35v1h-35zM42 24h35v1h-35zM40 25h35v1h-35zM39 26h35v1h-35zM37 27h35v1h-35zM35 28h35v1h-35zM33 29h35v1h-35zM32 30h34v1h-34zM86 31h2v1h-2zM30 31h35v1h-35zM29 32h34v1h-34zM84 32h6v1h-6zM82 33h8v1h-8zM29 33h32v1h-32zM29 34h30v1h-30zM80 34h10v1h-10zM29 35h29v1h-29zM79 35h11v1h-11zM77 36h13v1h-13zM30 36h26v1h-26zM32 37h22v1h-22zM75 37h15v1h-15zM73 38h17v1h-17zM34 38h18v1h-18zM72 39h18v1h-18zM36 39h14v1h-14zM70 40h20v1h-20zM38 40h11v1h-11zM14 40h2v1h-2zM68 41h22v1h-22zM12 41h6v1h-6zM39 41h8v1h-8zM41 42h4v1h-4zM66 42h24v1h-24zM10 42h10v1h-10zM64 43h26v1h-26zM8 43h14v1h-14zM63 44h27v1h-27zM7 44h16v1h-16zM5 45h20v1h-20zM61 45h29v1h-29zM59 46h31v1h-31zM3 46h24v1h-24zM1 47h28v1h-28zM58 47h32v1h-32zM0 48h31v1h-31zM0 49h32v1h-32zM57 48h33v3h-33zM0 50h34v1h-34zM58 51h32v1h-32zM0 51h36v1h-36zM59 52h31v1h-31zM1 52h37v1h-37zM3 53h37v1h-37zM61 53h29v1h-29zM63 54h27v1h-27zM5 54h36v1h-36zM7 55h36v1h-36zM64 55h26v1h-26zM66 56h24v1h-24zM8 56h37v1h-37zM68 57h22v1h-22zM10 57h37v1h-37zM70 58h20v1h-20zM12 58h36v1h-36zM72 59h18v1h-18zM14 59h36v1h-36zM16 60h36v1h-36zM73 60h17v1h-17zM75 61h15v1h-15zM17 61h37v1h-37zM77 62h13v1h-13zM19 62h37v1h-37zM21 63h36v1h-36zM79 63h11v1h-11zM80 64h10v1h-10zM23 64h36v1h-36zM25 65h36v1h-36zM82 65h8v1h-8zM26 66h37v1h-37zM84 66h5v1h-5zM86 67h2v1h-2zM28 67h37v1h-37zM30 68h36v1h-36zM32 69h36v1h-36zM33 70h37v1h-37zM35 71h37v1h-37zM37 72h36v1h-36zM39 73h36v1h-36zM41 74h36v1h-36zM42 75h37v1h-37zM44 76h37v1h-37zM46 77h36v1h-36zM48 78h36v1h-36zM50 79h36v1h-36zM51 80h37v1h-37zM53 81h36v1h-36zM55 82h35v1h-35zM57 83h33v1h-33zM58 84h32v1h-32zM60 85h30v1h-30zM62 86h28v1h-28zM64 87h26v1h-26zM66 88h24v1h-24zM67 89h23v1h-23zM69 90h21v1h-21zM71 91h19v1h-19zM73 92h17v1h-17zM75 93h15v1h-15zM76 94h14v1h-14zM78 95h12v1h-12zM80 96h10v1h-10zM82 97h8v1h-8zM83 98h7v1h-7zM85 99h4v1h-4z"/></svg>
+<span class="stacked">FOUNDERS,<br/>INC.</span></span></li>
+</ul>
+    </div>
+  </div>
+</section>
+
+<!-- Scene 5: dawn. -->
+<section class="sc end" id="contact" data-scene="5" aria-labelledby="end-h">
+  <div class="in">
+    <h2 class="huge" id="end-h">Let us try to break in.</h2>
+    <p class="lede">Thirty minutes. We show you what an attacker would see, and what happens when our AI is watching.</p>
+    <p class="acts"><a class="b b-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="b b-line" href="mailto:anil@singularityrd.com?subject=Talk%20to%20the%20founder">Write to the founder</a></p>
+  </div>
+</section>
 
 </main>
 
-<!-- ── Footer ───────────────────────────────────────────────────── -->
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div class="footer-brand">
-      <a class="brand" href="#top" aria-label="Singularity — home">
-        <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-      </a>
-      <p>We hack governments. Then we secure them, with our own frontier model.</p>
-      <a class="btn btn-ghost" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="#lab">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-      <div class="footer-ents">
-        <p class="footer-head">Companies</p>
-        <p><b>United States</b>Singularity Research and Development Inc.</p>
-        <p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p>
-        <p><b>South Korea</b>Singularity Korea</p>
-      </div>
-    </nav>
+<footer class="ft" data-cover>
+  <div class="in ft-in">
+    <div class="ft-a"><img src="assets/logo.svg" alt="Singularity" width="1409" height="306" /><p>We hack governments. Then we secure them. Always with the owner’s authorization.</p><p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p></div>
+    <nav aria-label="Products"><h2>Products</h2><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="foundation-models.html">Foundation Models</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a></nav>
+    <nav aria-label="Company"><h2>Company</h2><a href="why-singularity.html">Why Singularity</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="#lab">Research</a><a href="customer-success.html">Customer success</a><a href="why-singularity.html#faq">FAQ</a></nav>
+    <div class="ft-e"><h2>Companies</h2><p><b>United States</b>Singularity Research and Development Inc.</p><p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p><p><b>South Korea</b>Singularity Korea</p></div>
   </div>
-  <div class="world">
-    <div class="footer-art paint"><canvas data-art="world" width="2400" height="620" aria-hidden="true"></canvas></div>
-    <nav class="world-nav" aria-label="Products in the picture">
-      <a href="autosecops.html" style="--x: 7.2%">AutoSecOps</a><a href="aidr.html" style="--x: 21.5%">AIDR</a><a href="it-ops.html" style="--x: 36.6%">IT Ops</a><a href="breakpoint.html" style="--x: 50%">Breakpoint</a><a href="fennec.html" style="--x: 64%">Fennec</a><a href="sonar.html" style="--x: 77.6%">Sonar</a><a href="robodr.html" style="--x: 92.5%">RoboDR</a>
-    </nav>
-  </div>
-  <div class="shell">
-    <p class="footer-tag" aria-hidden="true">Offense-proven. <span>Defense-grade.</span></p>
-  </div>
-  <div class="shell footer-legal">
-    <p><strong>Singularity Research and Development Inc.</strong> is incorporated in Delaware, with companies in the <strong>United States</strong>, <strong>Türkiye</strong> and <strong>South Korea</strong>. We are a frontier AI security lab. We train our own <strong>Singularity Foundation Models</strong> and build seven security products: <strong>AutoSecOps</strong>, <strong>AIDR</strong>, IT Ops, Breakpoint, Fennec, Sonar and RoboDR.</p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <p class="in ft-c">© 2026 Singularity Research and Development Inc. Incorporated in Delaware.</p>
 </footer>
 
-<script src="art.js" defer></script>
-<script src="home.js" defer></script>
+<script src="living.js" defer></script>
+<script src="v3.js" defer></script>
 </body>
 </html>

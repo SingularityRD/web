@@ -2,14 +2,14 @@
    Vehicles run along x with the nose at +x, y is up. */
 
 let seedState = 7;
-const rnd = () => { seedState = (seedState * 16807) % 2147483647; return seedState / 2147483647; };
+const rnd = () => { const q = seedState / 127773 | 0, v = 16807 * (seedState - q * 127773) - 2836 * q; seedState = v > 0 ? v : v + 2147483647; return seedState / 2147483647; };   // seed * 16807 mod 2^31-1, in integers
 const PI = Math.PI, TAU = PI * 2;
 const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 const add3 = (a, b, k = 1) => [a[0] + b[0] * k, a[1] + b[1] * k, a[2] + b[2] * k];
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
-const len3 = a => Math.hypot(...a);
-const unit = a => { const l = len3(a) || 1; return a.map(v => v / l); };
+const len3 = a => Math.sqrt(a[0] * a[0] + a[1] * a[1] + a[2] * a[2]);
+const unit = a => { const l = len3(a) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
 const mid = (...p) => p.reduce((a, b) => add3(a, b), [0, 0, 0]).map(v => v / p.length);
 
 class Geo {
@@ -43,30 +43,36 @@ class Geo {
   }
   /* triangles with normals smoothed wherever faces meet at a shallow angle */
   mesh(crease = .72) {
-    const key = p => Math.round(p[0] * 800) + ',' + Math.round(p[1] * 800) + ',' + Math.round(p[2] * 800), m = new Map(), o = new Float32Array(this.T.length * 18); let i = 0;
-    for (const t of this.T) for (const p of [t.a, t.b, t.c]) { const k = key(p); let l = m.get(k); if (!l) m.set(k, l = []); l.push(t); }
-    for (const t of this.T) for (const p of [t.a, t.b, t.c]) { let x = 0, y = 0, z = 0; for (const u of m.get(key(p))) if (dot3(u.n, t.n) > crease) { x += u.n[0] * u.A; y += u.n[1] * u.A; z += u.n[2] * u.A; } const l = Math.hypot(x, y, z) || 1; o.set([...p, x / l, y / l, z / l], i); i += 6; }
+    const T = this.T, n3 = T.length * 3, o = new Float32Array(n3 * 6), at = new Map(), id = new Int32Array(n3), next = new Int32Array(n3).fill(-1), first = [], last = [], r = v => Math.round(v * 800) + 65536;
+    for (let i = 0; i < n3; i++) { const t = T[i / 3 | 0], p = i % 3 === 0 ? t.a : i % 3 === 1 ? t.b : t.c, k = (r(p[0]) * 131072 + r(p[1])) * 131072 + r(p[2]); let g = at.get(k); if (g === undefined) { at.set(k, g = first.length); first.push(i); } else next[last[g]] = i; last[g] = i; id[i] = g; }
+    for (let i = 0; i < n3; i++) {
+      const t = T[i / 3 | 0], p = i % 3 === 0 ? t.a : i % 3 === 1 ? t.b : t.c, n = t.n; let x = 0, y = 0, z = 0;
+      for (let q = first[id[i]]; q >= 0; q = next[q]) { const u = T[q / 3 | 0], m = u.n; if (m[0] * n[0] + m[1] * n[1] + m[2] * n[2] > crease) { x += m[0] * u.A; y += m[1] * u.A; z += m[2] * u.A; } }
+      const l = Math.sqrt(x * x + y * y + z * z) || 1, w = i * 6; o[w] = p[0]; o[w + 1] = p[1]; o[w + 2] = p[2]; o[w + 3] = x / l; o[w + 4] = y / l; o[w + 5] = z / l;
+    }
     return o;
   }
   /* N points: a share on the edges (always bright), the rest over the surfaces by area */
   sample(N, share = .3, { bright = .95, even = false, jitter = .004 } = {}) {
-    const out = new Float32Array(N * 8), cum = (L, k) => { let s = 0; return L.map(x => s += x[k]); }, ct = cum(this.T, 'A'), ce = cum(this.E, 'L');
+    const out = new Float32Array(N * 8), cum = (L, k) => { const c = new Float64Array(L.length); let s = 0; for (let i = 0; i < c.length; i++) c[i] = s += L[i][k]; return c; }, ct = cum(this.T, 'A'), ce = cum(this.E, 'L'), total = ce[ce.length - 1];
     const pick = (c, r) => { let lo = 0, hi = c.length - 1; r *= c[hi]; while (lo < hi) { const m = lo + hi >> 1; if (c[m] < r) lo = m + 1; else hi = m; } return lo; };
     if (!this.T.length) share = 1; if (!this.E.length) share = 0;
-    for (let i = 0; i < N; i++) {
-      let p, n = [0, 0, 0], s;
+    for (let i = 0, w = 0; i < N; i++, w += 8) {
       if (rnd() < share) {
-        const r = even ? ((i * .61803398875) % 1) : rnd(), j = pick(ce, r), e = this.E[j], u = even ? (r * ce[ce.length - 1] - (j ? ce[j - 1] : 0)) / e.L : rnd();
-        p = add3(e.a, sub(e.b, e.a), u).map(v => v + (rnd() - .5) * jitter); s = bright;
-      } else { const q = this.T[pick(ct, rnd())]; let u = rnd(), v = rnd(); if (u + v > 1) { u = 1 - u; v = 1 - v; } p = add3(add3(q.a, sub(q.b, q.a), u), sub(q.c, q.a), v); n = q.n; s = .55 + rnd() * .45; }
-      out.set([...p, ...n, s, rnd()], i * 8);
+        const r = even ? ((i * .61803398875) % 1) : rnd(), j = pick(ce, r), { a, b, L } = this.E[j], u = even ? (r * total - (j ? ce[j - 1] : 0)) / L : rnd();
+        for (let k = 0; k < 3; k++) out[w + k] = a[k] + (b[k] - a[k]) * u + (rnd() - .5) * jitter; out[w + 6] = bright;
+      } else {
+        const { a, b, c, n } = this.T[pick(ct, rnd())]; let u = rnd(), v = rnd(); if (u + v > 1) { u = 1 - u; v = 1 - v; }
+        for (let k = 0; k < 3; k++) { out[w + k] = a[k] + (b[k] - a[k]) * u + (c[k] - a[k]) * v; out[w + 3 + k] = n[k]; } out[w + 6] = .55 + rnd() * .45;
+      }
+      out[w + 7] = rnd();
     }
     return out;
   }
 }
 /* superellipse cross-section at x */
 const sec = (x, y, rz, ry, pw = 2, n = 24) => Array.from({ length: n }, (_, i) => { const a = i / n * TAU, c = Math.cos(a), s = Math.sin(a), q = 2 / pw; return [x, y + Math.sign(s) * Math.abs(s) ** q * ry, Math.sign(c) * Math.abs(c) ** q * rz]; });
-const pts = (N, f) => { const o = new Float32Array(N * 8); for (let i = 0; i < N; i++) { const p = f(i, i / N); o.set([p[0], p[1], p[2], p[3] || 0, p[4] || 0, p[5] || 0, p[6] ?? .8, rnd()], i * 8); } return o; };
+const pts = (N, f) => { const o = new Float32Array(N * 8); for (let i = 0; i < N; i++) { const p = f(i, i / N); const w = i * 8; o[w] = p[0]; o[w + 1] = p[1]; o[w + 2] = p[2]; o[w + 3] = p[3] || 0; o[w + 4] = p[4] || 0; o[w + 5] = p[5] || 0; o[w + 6] = p[6] ?? .8; o[w + 7] = rnd(); } return o; };
 const scale = (d, k, o = [0, 0, 0]) => { for (let i = 0; i < d.length; i += 8) for (let j = 0; j < 3; j++) d[i + j] = d[i + j] * k + o[j]; return d; };
 
 const Models = {
@@ -134,9 +140,9 @@ const Models = {
     for (let i = 0; i < 16000; i++) if (bits[i >> 3] >> (i & 7) & 1) { const y = 1 - 2 * (i + .5) / 16000, r = Math.sqrt(1 - y * y), a = i * 2.399963229728653; L.push([Math.cos(a) * r, y, -Math.sin(a) * r]); }
     const sh = new Geo().geodesic([0, 0, 0], 1.62, -2, 4).sample(Math.ceil(N * shield) + 1, .96);
     return pts(N, i => {
-      if (i % 100 < shield * 100) { const j = (i % Math.ceil(N * shield)) * 8; return [...sh.subarray(j, j + 6), .5]; }
-      if (rnd() < .16) { const y = rnd() * 2 - 1, a = rnd() * TAU, r = Math.sqrt(1 - y * y); const p = [Math.cos(a) * r, y, Math.sin(a) * r]; return [...p.map(v => v * 1.3), ...p, .3]; }
-      const p = L[rnd() * L.length | 0], q = unit(p.map(v => v + (rnd() - .5) * .022)); return [...q.map(v => v * 1.31), ...q, 4];
+      if (i % 100 < shield * 100) { const j = (i % Math.ceil(N * shield)) * 8; return [sh[j], sh[j + 1], sh[j + 2], sh[j + 3], sh[j + 4], sh[j + 5], .5]; }
+      if (rnd() < .16) { const y = rnd() * 2 - 1, a = rnd() * TAU, r = Math.sqrt(1 - y * y); const p = [Math.cos(a) * r, y, Math.sin(a) * r]; return [p[0] * 1.3, p[1] * 1.3, p[2] * 1.3, p[0], p[1], p[2], .3]; }
+      const p = L[rnd() * L.length | 0], q = unit([p[0] + (rnd() - .5) * .022, p[1] + (rnd() - .5) * .022, p[2] + (rnd() - .5) * .022]); return [q[0] * 1.31, q[1] * 1.31, q[2] * 1.31, q[0], q[1], q[2], 4];
     });
   },
   /* dilution refrigerator: the gold chandelier of a quantum computer */

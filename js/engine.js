@@ -264,7 +264,10 @@ void main(){
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const stages = new Set();
-let quality = matchMedia('(max-width:760px)').matches ? .55 : 1, resScale = 1, clockFix = null;
+let quality = matchMedia('(max-width:760px)').matches ? .55 : 1, resScale = 1, samples = 4, building = false, tier = null, clockFix = null;
+const MAX_PIXELS = 3.7e6;   // about 2560 x 1440: a scene never draws more than this, whatever the screen
+/* a first guess from the graphics chip, so a weak one never has to start by struggling */
+const guess = gl => { let n = ''; try { const x = gl.getExtension('WEBGL_debug_renderer_info'); n = String(gl.getParameter(x ? x.UNMASKED_RENDERER_WEBGL : gl.RENDERER)); } catch { } tier = /swiftshader|llvmpipe|software|basic render/i.test(n) ? 0 : /intel|mali-[t4]|adreno.{0,6} [3-5]\d\d/i.test(n) && !/arc/i.test(n) ? 1 : 2; if (tier === 0) { resScale = .5; samples = 0; quality = Math.min(quality, .4); } else if (tier === 1) { resScale = .85; samples = 2; } };
 
 class Stage {
   constructor(canvas, { fov = .62, dark = true, hdr = dark, size = 1, frame, host } = {}) {
@@ -273,36 +276,43 @@ class Stage {
     this.post = { expo: 1, flash: 0, dots: .5, bloom: .85 }; this.dof = 0; this.focus = 6.5;
     const gl = this.gl = canvas.getContext('webgl2', { antialias: !hdr, alpha: !hdr, powerPreference: 'high-performance' });
     if (!gl) return;
+    if (tier === null) guess(gl);
     this.setup();
     canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); this.lost = true; });
     canvas.addEventListener('webglcontextrestored', () => { this.lost = false; this.fb = null; this.setup(); this.clouds.forEach(c => { c.vbo = new Map(); }); this.solids.forEach(c => { c.vbo = null; }); this.resize(); });
     host = host || canvas.parentElement;
     host.addEventListener('pointermove', e => { const r = canvas.getBoundingClientRect(); this.goal = [(e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2]; });
     host.addEventListener('pointerleave', () => { this.goal = [9, 9]; });
-    this.io = new IntersectionObserver(es => { this.on = es[es.length - 1].isIntersecting; if (!this.on) this.free(); }, { rootMargin: '60px' });
+    this.io = new IntersectionObserver(es => { this.on = es[es.length - 1].isIntersecting; if (this.on) this.resize(); else { this.free(); canvas.width = canvas.height = 1; } }, { rootMargin: '200px' });
     this.io.observe(canvas);
     this.ro = new ResizeObserver(() => this.resize()); this.ro.observe(canvas);
     stages.add(this);
   }
   setup() {
     const gl = this.gl;
-    const link = (v, f) => {
-      const p = gl.createProgram();
-      for (const [ty, src] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const s = gl.createShader(ty); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) console.error(gl.getShaderInfoLog(s)); gl.attachShader(p, s); }
-      gl.linkProgram(p); const u = {}, n = gl.getProgramParameter(p, gl.ACTIVE_UNIFORMS) || 0;
-      for (let i = 0; i < n; i++) { const { name, type } = gl.getActiveUniform(p, i); u[name] = [gl.getUniformLocation(p, name), type]; }
-      return { p, u };
-    };
+    /* the driver compiles in the background; nothing asks for a result until ready() says it is there */
+    this.par = gl.getExtension('KHR_parallel_shader_compile'); this.linked = false;
+    const link = (v, f) => { const p = gl.createProgram(), sh = [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]].map(([ty, src]) => { const s = gl.createShader(ty); gl.shaderSource(s, src); gl.compileShader(s); gl.attachShader(p, s); return s; }); gl.linkProgram(p); return { p, sh, u: null }; };
     this.pr = { pt: link(VERT, FRAG), so: link(SVERT, SFRAG) };
     if (this.hdr) { Object.assign(this.pr, { bg: link(QUAD, BGF), dn: link(QUAD, DOWN), up: link(QUAD, UP), bl: link(QUAD, BLIT), fi: link(QUAD, FILM) }); this.half = !!(gl.getExtension('EXT_color_buffer_float') || gl.getExtension('EXT_color_buffer_half_float')); }
     this.va = gl.createVertexArray(); this.ve = gl.createVertexArray();
+  }
+  ready() {
+    if (this.linked) return true; const gl = this.gl, all = Object.values(this.pr);
+    if (this.par && !all.every(q => gl.getProgramParameter(q.p, this.par.COMPLETION_STATUS_KHR))) return false;
+    for (const q of all) {
+      if (!gl.getProgramParameter(q.p, gl.LINK_STATUS) && !gl.isContextLost()) console.error(gl.getProgramInfoLog(q.p), ...q.sh.map(s => gl.getShaderInfoLog(s)));
+      q.u = {}; const n = gl.getProgramParameter(q.p, gl.ACTIVE_UNIFORMS) || 0; for (let i = 0; i < n; i++) { const { name, type } = gl.getActiveUniform(q.p, i); q.u[name] = [gl.getUniformLocation(q.p, name), type]; }
+    }
+    return this.linked = true;
   }
   use(name, vals) {
     const gl = this.gl, { p, u } = this.pr[name]; gl.useProgram(p); let unit = 0;
     for (const n in vals) { const q = u[n]; if (!q) continue; const [l, ty] = q, v = vals[n]; ty === gl.FLOAT ? gl.uniform1f(l, v) : ty === gl.FLOAT_VEC2 ? gl.uniform2fv(l, v) : ty === gl.FLOAT_VEC3 ? gl.uniform3fv(l, v) : ty === gl.FLOAT_MAT4 ? gl.uniformMatrix4fv(l, false, v) : ty === gl.INT ? gl.uniform1i(l, v) : (gl.activeTexture(gl.TEXTURE0 + unit), gl.bindTexture(gl.TEXTURE_2D, v), gl.uniform1i(l, unit++)); }
   }
   resize() {
-    const d = Math.min(devicePixelRatio || 1, this.hdr ? 1.75 : 2) * (this.hdr ? resScale : 1), w = this.c.clientWidth, h = this.c.clientHeight; if (!w || !h) return;
+    const w = this.c.clientWidth, h = this.c.clientHeight; if (!w || !h || !this.on) return;
+    const d = Math.min(devicePixelRatio || 1, this.hdr ? 1.75 : 2, Math.sqrt(MAX_PIXELS / (w * h))) * (this.hdr ? resScale : 1);
     const W = Math.round(w * d), H = Math.round(h * d); this.w = w; this.h = h; this.dpr = d; this.dirty = true;
     if (this.c.width !== W || this.c.height !== H) { this.c.width = W; this.c.height = H; this.free(); }
   }
@@ -311,7 +321,7 @@ class Stage {
   alloc() {
     const gl = this.gl, W = this.c.width, H = this.c.height, IF = this.half ? gl.RGBA16F : gl.RGBA8, TY = this.half ? gl.HALF_FLOAT : gl.UNSIGNED_BYTE;
     const tex = (w, h) => { w = Math.max(1, w | 0); h = Math.max(1, h | 0); const x = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, x); gl.texImage2D(gl.TEXTURE_2D, 0, IF, w, h, 0, gl.RGBA, TY, null); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v); const f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, x, 0); return { tex: x, f, w, h }; };
-    const n = Math.min(4, gl.getParameter(gl.MAX_SAMPLES)), rb = fmt => { const r = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, r); gl.renderbufferStorageMultisample(gl.RENDERBUFFER, n, fmt, W, H); return r; };
+    const n = Math.min(samples, gl.getParameter(gl.MAX_SAMPLES)), rb = fmt => { const r = gl.createRenderbuffer(); gl.bindRenderbuffer(gl.RENDERBUFFER, r); gl.renderbufferStorageMultisample(gl.RENDERBUFFER, n, fmt, W, H); return r; };
     const fb = this.fb = { scene: tex(W, H), bg: tex(W / 2, H / 2), mips: [], rc: rb(IF), rd: rb(gl.DEPTH_COMPONENT24), ms: gl.createFramebuffer() };
     for (let i = 1; i < 7; i++) fb.mips.push(tex(W >> i, H >> i));
     gl.bindFramebuffer(gl.FRAMEBUFFER, fb.ms); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.RENDERBUFFER, fb.rc); gl.framebufferRenderbuffer(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.RENDERBUFFER, fb.rd);
@@ -329,7 +339,7 @@ class Stage {
     gl.drawArrays(gl.TRIANGLES, 0, c.mesh.length / 6);
   }
   draw(t) {
-    const gl = this.gl; if (!this.w || this.lost) return;
+    const gl = this.gl; if (!this.w || this.lost || !this.ready()) { this.dirty = true; return; }
     for (let i = 0; i < 2; i++) this.mouse[i] = this.goal[0] > 5 || this.mouse[i] > 5 ? this.goal[i] : this.mouse[i] + (this.goal[i] - this.mouse[i]) * .12;
     const asp = this.asp = this.w / this.h, W = this.c.width, H = this.c.height; this.P = M4.persp(this.fov, asp);
     this.frame && this.frame(t, this);
@@ -366,14 +376,16 @@ class Stage {
   }
 }
 
-/* one clock for everything on the page */
-let last = 0, slow = 0, lastY = -1;
+/* one clock for everything on the page, at 60 to 90 frames a second however fast the screen is */
+let last = 0, slow = 0, lastY = -1, floor = false;
+/* slower device: fewer pixels first, then less smoothing, then fewer points, and last of all fewer frames */
+const ease_off = () => { if (resScale > .5) resScale = Math.max(.5, resScale * .8); else if (samples) samples = 0; else if (quality > .35) quality *= .75; else { floor = true; return; } if (resScale <= .7 && samples > 2) samples = 2; stages.forEach(s => { s.free(); s.resize(); }); };
+document.addEventListener('visibilitychange', () => { last = 0; slow = 0; });
 function loop(ms) {
   requestAnimationFrame(loop);
-  const dt = ms - last; last = ms;
-  if (dt > 26 && dt < 400) slow++; else slow = Math.max(0, slow - .5);
-  if (slow > 45) { slow = 0; if (resScale > .6) { resScale *= .82; stages.forEach(s => s.resize()); } else if (quality > .35) quality *= .8; }   // slower device: fewer pixels, then fewer points
+  const dt = ms - last; if (last && dt < (floor ? 45 : 10)) return; const first = !last; last = ms;
+  if (!first && !building && !reduced && !floor) { slow = dt > 26 ? slow + Math.min(5, dt / 26) : Math.max(0, slow - .5); if (slow > 24) { slow = 0; ease_off(); } }
   const t = clockFix ?? (reduced ? 8 : ms / 1000), moved = scrollY !== lastY; lastY = scrollY;
-  for (const s of stages) if (s.on && (!reduced || moved || s.dirty)) { s.dirty = !s.w; s.draw(t); }
+  for (const s of stages) if (s.on && s.frame && (!reduced || moved || s.dirty)) { s.dirty = !s.w; s.draw(t); }
 }
 requestAnimationFrame(loop);

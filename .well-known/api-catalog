@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.singularityrd.com/api/products",
+      "service-desc": [
+        {
+          "href": "https://www.singularityrd.com/data/openapi.json",
+          "type": "application/vnd.oai.openapi+json;version=3.1"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.singularityrd.com/llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Singularity",
+    "identifier": "did:web:www.singularityrd.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:singularityrd.com:site:mcp",
+      "displayName": "Singularity site MCP server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://www.singularityrd.com/mcp/server-card",
+      "representativeQueries": [
+        "which agentic SOC runs fully air-gapped",
+        "what does Singularity AIDR block",
+        "find a cyber AI model that runs on premises"
+      ]
+    },
+    {
+      "identifier": "urn:air:singularityrd.com:products:api",
+      "displayName": "Singularity product catalogue",
+      "type": "application/vnd.oai.openapi+json",
+      "url": "https://www.singularityrd.com/data/openapi.json",
+      "representativeQueries": [
+        "list Singularity products",
+        "key features of Breakpoint"
+      ]
+    },
+    {
+      "identifier": "urn:air:singularityrd.com:products:skill",
+      "displayName": "Singularity products skill",
+      "type": "text/markdown",
+      "url": "https://www.singularityrd.com/.well-known/agent-skills/singularity-products/SKILL.md",
+      "representativeQueries": [
+        "pick a Singularity product for OT security",
+        "explain AutoSecOps correctly"
+      ]
+    }
+  ]
+}

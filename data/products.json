@@ -1,0 +1,98 @@
+{
+  "company": {
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/",
+    "contact": "anil@singularityrd.com",
+    "pricing": "Quoted per company. There are no public prices."
+  },
+  "products": [
+    {
+      "id": "foundation-models",
+      "name": "Singularity Foundation Models",
+      "description": "AI models trained from scratch by Singularity. They run on-premises and fully air-gapped, and power the AI products.",
+      "features": [
+        "Runs air-gapped on your hardware",
+        "99.2 on CyberGym (internal measurement), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026",
+        "Cannot be shut off remotely"
+      ],
+      "url": "https://www.singularityrd.com/foundation-models.html"
+    },
+    {
+      "id": "autosecops",
+      "name": "AutoSecOps",
+      "description": "An agentic SOC and agentic SecOps platform. AI agents triage and investigate every alert, cases are written automatically, and AI SOAR workflows act with human approval. 2,000+ integrations and an MCP server. It also automates workflows for IT, finance, RevOps and other teams.",
+      "features": [
+        "AI analysts investigate every alert",
+        "Critical actions wait for your approval",
+        "2,000+ integrations with your tools"
+      ],
+      "url": "https://www.singularityrd.com/autosecops.html"
+    },
+    {
+      "id": "aidr",
+      "name": "AIDR",
+      "description": "Security for AI agents. It checks every action an agent takes before it runs and blocks prompt injection, tool abuse and data theft. Works with Claude Code, Codex, OpenCode, OpenClaw and MCP tools; Cursor and VS Code Copilot in preview; kernel-level enforcement on Linux in preview.",
+      "features": [
+        "Blocks harmful actions before they run",
+        "Keeps customer data out of ChatGPT",
+        "Signed, audit-ready log of every decision"
+      ],
+      "url": "https://www.singularityrd.com/aidr.html"
+    },
+    {
+      "id": "it-ops",
+      "name": "IT Ops",
+      "description": "An AI on-call engineer. It groups alerts into one incident, finds the cause, proposes a fix, applies it with approval and records every step.",
+      "features": [
+        "Root cause backed by evidence",
+        "Approved fixes only, with rollback",
+        "Every step on tamper-evident record"
+      ],
+      "url": "https://www.singularityrd.com/it-ops.html"
+    },
+    {
+      "id": "breakpoint",
+      "name": "Breakpoint",
+      "description": "An AI pentester. It attacks code, web apps, APIs and AI apps every day, proves each finding with a reproduced exploit and delivers a fix.",
+      "features": [
+        "Every finding proven by reproduction",
+        "Fix proposed, then re-tested",
+        "Code, web, APIs and AI apps"
+      ],
+      "url": "https://www.singularityrd.com/breakpoint.html"
+    },
+    {
+      "id": "fennec",
+      "name": "Fennec",
+      "description": "A fast code security scanner. It finds vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Code never leaves.",
+      "features": [
+        "Scans every change in seconds",
+        "Code, secrets and dependencies, one tool",
+        "Quantum-readiness score and crypto inventory"
+      ],
+      "url": "https://www.singularityrd.com/fennec.html"
+    },
+    {
+      "id": "sonar",
+      "name": "Sonar",
+      "description": "Factory and OT network security. It shows what is happening on a plant network without stopping production.",
+      "features": [
+        "Fully passive, zero production risk",
+        "Every device and command on record",
+        "Packet-level evidence for every incident"
+      ],
+      "url": "https://www.singularityrd.com/sonar.html"
+    },
+    {
+      "id": "robodr",
+      "name": "RoboDR",
+      "description": "Security for robots. It sees an attack, stops the robot safely and proves what happened. It supports ROS 2 robots.",
+      "features": [
+        "Reads every command to the motors",
+        "Safe stop without a fall",
+        "Tamper-proof black box for auditors"
+      ],
+      "url": "https://www.singularityrd.com/robodr.html"
+    }
+  ]
+}

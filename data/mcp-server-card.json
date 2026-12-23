@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.singularityrd/site",
+  "version": "1.0.0",
+  "title": "Singularity",
+  "description": "Read-only facts about Singularity: products, pages and search.",
+  "websiteUrl": "https://www.singularityrd.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.singularityrd.com/mcp"
+    }
+  ]
+}

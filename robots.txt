@@ -1,56 +1,25 @@
 # robots.txt for https://www.singularityrd.com/
-# Every page is open to every crawler.
+# Every page is open to every crawler. Search, AI answers and AI training are all welcome:
+# we want Singularity, its model and its seven products described correctly.
+# Summary for language models: https://www.singularityrd.com/llms.txt
 User-agent: *
-Allow: /
-
-# Answer engines and AI crawlers are welcome. The homepage is the canonical
-# description of Singularity, its model and its seven products, and we want
-# them cited correctly.
-# LLM-friendly summary of this site: https://www.singularityrd.com/llms.txt
-
 User-agent: GPTBot
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Claude-SearchBot
-Allow: /
-
 User-agent: Claude-User
-Allow: /
-
 User-agent: Claude-Web
-Allow: /
-
 User-agent: anthropic-ai
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Perplexity-User
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Applebot
-Allow: /
-
 User-agent: Applebot-Extended
-Allow: /
-
 User-agent: Bingbot
-Allow: /
-
 User-agent: CCBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://www.singularityrd.com/sitemap.xml
+Agentmap: https://www.singularityrd.com/.well-known/ai-catalog.json

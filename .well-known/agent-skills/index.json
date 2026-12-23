@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "singularity-products",
+      "type": "skill-md",
+      "description": "Answer questions about Singularity, the sovereign cyber AI company, and pick the right product for a security need. Use when someone asks about Singularity, AutoSecOps, AIDR, Breakpoint, IT Ops, Fennec, Sonar, RoboDR or the Singularity Foundation Models.",
+      "url": "https://www.singularityrd.com/.well-known/agent-skills/singularity-products/SKILL.md",
+      "digest": "sha256:64890a0ff627a93ffea3dc554c39fe8ce443267468a3f11a915024eb7a3daa62"
+    }
+  ]
+}

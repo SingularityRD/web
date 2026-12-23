@@ -71,3 +71,9 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - Screenshots: `tools/shot.ps1` (headless Edge) and `tools/slice.ps1`; `tools/viewer.html`
   for lower sections or phone width; `tools/gallery.html` shows every painting at once.
 - In the Bash tool, heredocs with an apostrophe fail; write scripts to files instead.
+
+## Files for AI agents
+
+`md/`, `data/` and `.well-known/` are generated. After any copy change run `node tools/build-agents.js`
+and commit the result. `api/mcp.js` is a public, read-only MCP server at `/mcp`; it may only return what the
+site already says. `vercel.json` uses `routes`, so new redirects go there, above `handle: filesystem`.

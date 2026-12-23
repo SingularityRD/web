@@ -1,19 +1,151 @@
 {
-  "redirects": [
+  "routes": [
     {
-      "source": "/blog-continuous-testing.html",
-      "destination": "/why-singularity.html#research",
-      "permanent": true
+      "src": "^/blog-continuous-testing\\.html$",
+      "status": 308,
+      "headers": {
+        "Location": "/why-singularity.html#research"
+      }
     },
     {
-      "source": "/:soc(agentic-soc|agentic-secops)",
-      "destination": "/agentic-soc.html",
-      "permanent": true
+      "src": "^/(?:agentic-soc|agentic-secops)$",
+      "status": 308,
+      "headers": {
+        "Location": "/agentic-soc.html"
+      }
     },
     {
-      "source": "/:page(autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|why-singularity|customer-success)",
-      "destination": "/:page.html",
-      "permanent": true
+      "src": "^/(autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|why-singularity|customer-success)$",
+      "status": 308,
+      "headers": {
+        "Location": "/$1.html"
+      }
+    },
+    {
+      "src": "^/(?:index\\.html)?$",
+      "headers": {
+        "Link": "</.well-known/ai-catalog.json>; rel=\"ai-catalog\", </.well-known/api-catalog>; rel=\"api-catalog\", </data/openapi.json>; rel=\"service-desc\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/(?:[\\w-]+\\.html)?$",
+      "headers": {
+        "Vary": "Accept"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      },
+      "dest": "/md/index.md"
+    },
+    {
+      "src": "^/(why-singularity|customer-success|blog-cybench|blog-runtime-security|blog-security-operations|blog-edr-telemetry-benchmark|autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|agentic-soc|secure-ai-coding-agents|yerli-agentic-soc|index)\\.html$",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      },
+      "dest": "/md/$1.md"
+    },
+    {
+      "src": "^/md/.*",
+      "headers": {
+        "X-Robots-Tag": "noindex"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/mcp/?$",
+      "dest": "/api/mcp"
+    },
+    {
+      "src": "^/mcp/server-card$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/mcp-server-card+json"
+      },
+      "dest": "/data/mcp-server-card.json"
+    },
+    {
+      "src": "^/api/products$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "dest": "/data/products.json"
+    },
+    {
+      "src": "^/data/openapi\\.json$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/vnd.oai.openapi+json;version=3.1"
+      },
+      "dest": "/data/openapi.json"
+    },
+    {
+      "src": "^/\\.well-known/ai-catalog\\.json$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/ai-catalog+json"
+      },
+      "dest": "/.well-known/ai-catalog.json"
+    },
+    {
+      "src": "^/\\.well-known/api-catalog$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/linkset+json; profile=\"https://www.rfc-editor.org/info/rfc9727\""
+      },
+      "dest": "/.well-known/api-catalog"
+    },
+    {
+      "src": "^/\\.well-known/agent-skills/index\\.json$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "dest": "/.well-known/agent-skills/index.json"
+    },
+    {
+      "src": "^/\\.well-known/agent-skills/singularity-products/SKILL\\.md$",
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Cache-Control": "public, max-age=3600",
+        "Content-Type": "text/markdown; charset=utf-8"
+      },
+      "dest": "/.well-known/agent-skills/singularity-products/SKILL.md"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/.*",
+      "status": 404,
+      "dest": "/404.html"
     }
   ]
 }

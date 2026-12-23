@@ -7,7 +7,7 @@
   "h1": "Frontier AI that runs inside your walls.",
   "lede": "The Singularity Foundation Models are trained from scratch by us. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.",
   "stat": {
-    "value": "88.0",
+    "value": "99.2",
     "label": "on CyberGym, a test of reproducing real vulnerabilities.",
     "source": "Singularity internal measurement, 2026. Other models: results published by their makers."
   },
@@ -118,7 +118,7 @@
     },
     {
       "q": "How do the Singularity Foundation Models compare with other frontier models?",
-      "a": "By Singularity’s internal measurement, our best model scores 88.0 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence, Singularity estimates 44 on the Artificial Analysis Intelligence Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38) at medium reasoning effort, and behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
+      "a": "By Singularity’s internal measurement, our best model scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence, Singularity estimates 44 on the Artificial Analysis Intelligence Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38) at medium reasoning effort, and behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
     },
     {
       "q": "Who can buy Frontier Cyber?",

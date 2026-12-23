@@ -1,501 +1,347 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sonar: security for factory and OT networks | Singularity</title>
 <meta name="description" content="Sonar shows what is happening on your factory or industrial (OT) network: every device, every suspicious move, with evidence. Production never stops." />
 <link rel="canonical" href="https://www.singularityrd.com/sonar.html" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="author" content="Singularity Research and Development Inc." />
-<meta name="theme-color" content="#070707" />
+<meta name="theme-color" content="#030b16" />
 <meta name="color-scheme" content="dark" />
-
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Singularity" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://www.singularityrd.com/sonar.html" />
-<meta property="og:title" content="Sonar — Factory network security" />
+<meta property="og:title" content="Sonar: Factory network security" />
 <meta property="og:description" content="Sonar shows what is happening on your factory or industrial (OT) network: every device, every suspicious move, with evidence. Production never stops." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Sonar — Factory network security" />
+<meta name="twitter:title" content="Sonar: Factory network security" />
 <meta name="twitter:description" content="Sonar shows what is happening on your factory or industrial (OT) network: every device, every suspicious move, with evidence. Production never stops." />
 <meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
-
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="assets/mark.svg" />
-<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="home.css" />
-<link rel="stylesheet" href="product.css" />
-<link rel="stylesheet" href="reel.css" />
-
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.singularityrd.com/sonar.html",
+   "url": "https://www.singularityrd.com/sonar.html",
+   "name": "Sonar: security for factory and OT networks | Singularity",
+   "description": "Sonar shows what is happening on your factory or industrial (OT) network: every device, every suspicious move, with evidence. Production never stops.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://www.singularityrd.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://www.singularityrd.com/sonar.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.singularityrd.com/sonar.html#product"
+   },
+   "primaryImageOfPage": "https://www.singularityrd.com/assets/og-v4.jpg"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.singularityrd.com/sonar.html#breadcrumb",
+   "itemListElement": [
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.singularityrd.com/sonar.html#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Singularity",
-          "item": "https://www.singularityrd.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Products",
-          "item": "https://www.singularityrd.com/#products"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Sonar",
-          "item": "https://www.singularityrd.com/sonar.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://www.singularityrd.com/sonar.html#product",
-      "name": "Sonar",
-      "description": "Sonar listens to how your machines talk, flags anything suspicious and keeps the evidence. It never sends a single packet to a machine, so production keeps running.",
-      "url": "https://www.singularityrd.com/sonar.html",
-      "applicationCategory": "SecurityApplication",
-      "featureList": [
-        "Devices found from traffic alone, with no active scanning",
-        "IP, MAC address, vendor and running services for each device",
-        "Each device mapped to its site, role and segment",
-        "See who talks to whom across the site",
-        "Unlisted devices and services shown in their own table",
-        "Import your existing list, or add devices manually or by CSV",
-        "Commands recorded down to function and target address",
-        "Energy and grid: DNP3, IEC 60870-5-104, IEEE C37.118, ANSI C12.22",
-        "Manufacturing and process: Modbus, S7comm, EtherNet/IP (CIP), PROFINET, OPC UA",
-        "Also EtherCAT, Omron FINS, GE SRTP and HART-IP",
-        "Oil, gas, water, building and rail: BSAP, ROC Plus, BACnet, GENISYS",
-        "Remote screen sessions (VNC) decoded and recorded",
-        "Other protocols listed separately, with a best-guess identification",
-        "Program downloads to controllers (PLCs), with who sent them and from where",
-        "Traffic crossing from the office network or internet into the site",
-        "Cleartext passwords and old, insecure protocols",
-        "Services on non-standard ports, VPNs and tunnels",
-        "Connections to sensitive countries and random-looking domain names",
-        "Large transfers and unusually long connections",
-        "Threat intelligence matches, such as Tor exit nodes",
-        "Files crossing the network extracted and scanned automatically",
-        "Every incident scored for severity from 0 to 100",
-        "Scoring and sensitive-country list tuned to your site",
-        "Learns your site’s normal in a few weeks; no labeled data needed",
-        "Protocols never seen on site before",
-        "Unusual commands, results or user names",
-        "File types that should not move across the site",
-        "Sudden traffic spikes or silence, such as a stopped device",
-        "Every session stored with its raw packets",
-        "Search back in time across all captured traffic",
-        "One incident view from entry to impact, with raw packets",
-        "Incidents classified with MITRE ATT&CK for ICS",
-        "Incident chain, packets and files exported together; PCAP for Wireshark",
-        "Dashboards as PDF and scheduled reports",
-        "Management report with risks ranked by priority",
-        "Sends incidents to your SIEM and SOC",
-        "Incidents become tracked cases in AutoSecOps",
-        "Threat intelligence from MISP and STIX/TAXII feeds",
-        "REST API for your own tools",
-        "Add your own detection rules and scripts",
-        "Upload saved traffic captures (PCAP) for analysis",
-        "Sensor listens on a mirror (SPAN) port or network TAP",
-        "Sensors from a small industrial PC to a rack server",
-        "Central hub on-premises: Docker, Kubernetes or installation image (ISO)",
-        "Sensors across multiple sites report to one hub",
-        "Air-gapped: intelligence and rules loaded from offline files",
-        "Encrypted console and sensor-to-hub traffic",
-        "Local accounts, LDAP or single sign-on (SSO)"
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.singularityrd.com/#organization",
-        "name": "Singularity Research and Development Inc.",
-        "url": "https://www.singularityrd.com/"
-      }
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.singularityrd.com/#products"
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://www.singularityrd.com/sonar.html#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What exactly is Sonar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sonar run on-premises, or on a site with no internet?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Sonar slow down or stop our production?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Sonar only listens, through a switch mirror port or a network tap. It never sends a single packet to a PLC, HMI or other machine, so it adds no device load and no risk of downtime."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will Sonar block anything or act on its own?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Sonar monitors, scores and alerts; it does not block traffic or close ports. Your people see the incident with its evidence and decide what to do. Incidents can also flow into your SIEM or become tracked cases in AutoSecOps."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "We already have a firewall. Why do we need Sonar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Sonar",
+     "item": "https://www.singularityrd.com/sonar.html"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://www.singularityrd.com/sonar.html#product",
+   "name": "Sonar",
+   "alternateName": "Singularity Sonar",
+   "description": "Sonar listens to how your machines talk, flags anything suspicious and keeps the evidence. It never sends a single packet to a machine, so production keeps running.",
+   "url": "https://www.singularityrd.com/sonar.html",
+   "applicationCategory": "SecurityApplication",
+   "featureList": [
+    "Devices found from traffic alone, with no active scanning",
+    "IP, MAC address, vendor and running services for each device",
+    "Each device mapped to its site, role and segment",
+    "See who talks to whom across the site",
+    "Unlisted devices and services shown in their own table",
+    "Import your existing list, or add devices manually or by CSV",
+    "Commands recorded down to function and target address",
+    "Energy and grid: DNP3, IEC 60870-5-104, IEEE C37.118, ANSI C12.22",
+    "Manufacturing and process: Modbus, S7comm, EtherNet/IP (CIP), PROFINET, OPC UA",
+    "Also EtherCAT, Omron FINS, GE SRTP and HART-IP",
+    "Oil, gas, water, building and rail: BSAP, ROC Plus, BACnet, GENISYS",
+    "Remote screen sessions (VNC) decoded and recorded",
+    "Other protocols listed separately, with a best-guess identification",
+    "Program downloads to controllers (PLCs), with who sent them and from where",
+    "Traffic crossing from the office network or internet into the site",
+    "Cleartext passwords and old, insecure protocols",
+    "Services on non-standard ports, VPNs and tunnels",
+    "Connections to sensitive countries and random-looking domain names",
+    "Large transfers and unusually long connections",
+    "Threat intelligence matches, such as Tor exit nodes",
+    "Files crossing the network extracted and scanned automatically",
+    "Every incident scored for severity from 0 to 100",
+    "Scoring and sensitive-country list tuned to your site",
+    "Learns your site’s normal in a few weeks; no labeled data needed",
+    "Protocols never seen on site before",
+    "Unusual commands, results or user names",
+    "File types that should not move across the site",
+    "Sudden traffic spikes or silence, such as a stopped device",
+    "Every session stored with its raw packets",
+    "Search back in time across all captured traffic",
+    "One incident view from entry to impact, with raw packets",
+    "Incidents classified with MITRE ATT&CK for ICS",
+    "Incident chain, packets and files exported together; PCAP for Wireshark",
+    "Dashboards as PDF and scheduled reports",
+    "Management report with risks ranked by priority",
+    "Sends incidents to your SIEM and SOC",
+    "Incidents become tracked cases in AutoSecOps",
+    "Threat intelligence from MISP and STIX/TAXII feeds",
+    "REST API for your own tools",
+    "Add your own detection rules and scripts",
+    "Upload saved traffic captures (PCAP) for analysis",
+    "Sensor listens on a mirror (SPAN) port or network TAP",
+    "Sensors from a small industrial PC to a rack server",
+    "Central hub on-premises: Docker, Kubernetes or installation image (ISO)",
+    "Sensors across multiple sites report to one hub",
+    "Air-gapped: intelligence and rules loaded from offline files",
+    "Encrypted console and sensor-to-hub traffic",
+    "Local accounts, LDAP or single sign-on (SSO)"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/sonar.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What exactly is Sonar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Sonar run on-premises, or on a site with no internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Sonar slow down or stop our production?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sonar only listens, through a switch mirror port or a network tap. It never sends a single packet to a PLC, HMI or other machine, so it adds no device load and no risk of downtime."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Sonar block anything or act on its own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Sonar monitors, scores and alerts; it does not block traffic or close ports. Your people see the incident with its evidence and decide what to do. Incidents can also flow into your SIEM or become tracked cases in AutoSecOps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "We already have a firewall. Why do we need Sonar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body id="top" class="home product-page">
+<body data-scene="sonar" data-next="robodr">
 
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html" aria-current="page"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
+<!-- /nav -->
 
-<main>
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas><div class="call" id="pcall" data-say="[[&quot;A stranger in the plant&quot;,&quot;Writing to a controller&quot;],[&quot;On the record&quot;,&quot;Every step, packet by packet&quot;]]" aria-hidden="true"><b></b><span></span></div></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="index.html#products">Products</a><i>/</i><span aria-current="page">Sonar</span></nav>
+    <h1><span>Sonar: Factory network security<i class="sr">.</i></span> See your plant network without stopping production.</h1>
+    <p class="lede">Sonar listens to how your machines talk, flags anything suspicious and keeps the evidence. It never sends a single packet to a machine, so production keeps running.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="pill" href="#story">Watch it happen</a></div>
+  </section>
+  <section class="wrap" id="stake" aria-label="Key fact"><b class="long">42 days</b><p>average time ransomware goes unnoticed on an industrial network. With full visibility: 5 days.<small>Dragos, OT/ICS Cybersecurity Year in Review 2026</small></p></section>
+  <section class="pin" id="story" style="--len:570" aria-labelledby="scene-h">
+    <div class="stick acts">
+      <article><div class="in"><h2 id="scene-h">An intruder walks from office to PLC</h2><p class="set">A plant on a weekday night. An attacker already inside the office network opens a remote desktop session toward the production floor.</p></div></article>
+      <article><div class="in"><time>22:10</time><dl><div class="off"><dt>Without Sonar</dt><dd>The session crosses from the office into the plant network. The firewall lets it pass.</dd></div><div class="with"><dt>With Sonar</dt><dd>Sonar flags the session crossing from the office into the plant and scores it.</dd></div></dl></div></article>
+      <article><div class="in"><time>22:25</time><dl><div class="off"><dt>Without Sonar</dt><dd>Controllers across the site are scanned one by one. Nothing records it.</dd></div><div class="with"><dt>With Sonar</dt><dd>Sonar sees a device that is not in the inventory scanning Modbus and S7 controllers.</dd></div></dl></div></article>
+      <article><div class="in"><time>22:40</time><dl><div class="off"><dt>Without Sonar</dt><dd>A program file lands on the engineering workstation. Nobody checks it.</dd></div><div class="with"><dt>With Sonar</dt><dd>Sonar pulls the file off the wire, scans it and adds it to the incident.</dd></div></dl></div></article>
+      <article><div class="in"><time>23:05</time><dl><div class="off"><dt>Without Sonar</dt><dd>A new program is written to a PLC and a line stops. Nobody knows who wrote it.</dd></div><div class="with"><dt>With Sonar</dt><dd>The program download raises a severity 85 alert. The whole chain sits on one timeline.</dd></div></dl></div></article>
+      <article class="last"><div class="in"><dl><div class="off"><dt>Without Sonar</dt><dd><h3>Unsure how far it spread, the plant stops everything.</h3></dd></div><div class="with"><dt>With Sonar</dt><dd><h3>The team knows which devices were reached, packet by packet.</h3></dd></div></dl></div></article>
+      <ol id="times" aria-hidden="true"><li>22:10</li><li>22:25</li><li>22:40</li><li>23:05</li><li>The end</li></ol>
+    </div>
+  </section>
+</div>
 
-<!-- ── The promise ──────────────────────────────────────────────── -->
-<section class="p-hero">
-  <div class="p-hero-art paint" data-cam style="--flip: -1; --shift: 6%"><canvas data-art="sonar" width="1600" height="760" aria-hidden="true"></canvas></div>
-  <div class="shell p-hero-inner">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i aria-hidden="true">/</i><a href="index.html#products">Products</a><i aria-hidden="true">/</i><span aria-current="page">Sonar</span></nav>
-    <p class="p-name" aria-hidden="true">Sonar</p>
-    <p class="p-kicker"><i></i>Sonar · Factory network security</p>
-    <h1 class="p-title">See your plant network without stopping production.</h1>
-    <p class="p-lede">Sonar listens to how your machines talk, flags anything suspicious and keeps the evidence. It never sends a single packet to a machine, so production keeps running.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="#story">See the difference</a>
+<section class="sec night" id="live" data-tone="dark" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="head"><h2 id="live-h">It listens. It never touches a machine.</h2><p>Three things a plant would never have noticed, heard from the network traffic alone.</p></div>
+    <div class="live">
+      <div class="runs" role="tablist" aria-label="Situations"><button role="tab" id="t0" aria-controls="r0" aria-selected="true"><b>Office to plant</b><span>A remote desktop session at night</span></button><button role="tab" id="t1" aria-controls="r1" aria-selected="false" tabindex="-1"><b>A device nobody listed</b><span>Something new starts to talk</span></button><button role="tab" id="t2" aria-controls="r2" aria-selected="false" tabindex="-1"><b>A silent machine</b><span>A device stops talking</span></button></div>
+      <div class="win"><p>Sonar, an example</p>
+        <div class="run" role="tabpanel" id="r0" aria-labelledby="t0"><ol><li><i>Hears</i> <span>A session crossing from the office into the plant</span> <em class="tag ask" style="font-style:normal">Scored</em></li><li><i>Hears</i> <span>An unlisted device scanning the controllers</span> <em class="tag bad" style="font-style:normal">Unknown</em></li><li><i>Pulls</i> <span>A file off the wire, and scans it</span> <em class="tag bad" style="font-style:normal">Attached</em></li><li><i>Alerts</i> <span>A new program written to a PLC</span> <em class="tag bad" style="font-style:normal">Severity 85</em></li><li><i>Joins</i> <span>All four on one timeline</span> <em class="tag ok" style="font-style:normal">One incident</em></li></ol><p class="end">You know which devices were reached. The rest can keep running.</p></div>
+        <div class="run" role="tabpanel" id="r1" aria-labelledby="t1" hidden><ol><li><i>Hears</i> <span>An address that is not in the inventory</span> <em class="tag ask" style="font-style:normal">New</em></li><li><i>Names</i> <span>Its vendor, its services and its segment</span> <em class="tag " style="font-style:normal">Identified</em></li><li><i>Maps</i> <span>Every machine it talks to</span> <em class="tag " style="font-style:normal">Mapped</em></li><li><i>Asks you</i> <span>Add it to the list, or find who plugged it in?</span> <em class="tag ask" style="font-style:normal">Your call</em></li></ol><p class="end">No more “what is that box?”</p></div>
+        <div class="run" role="tabpanel" id="r2" aria-labelledby="t2" hidden><ol><li><i>Hears</i> <span>Nothing, from a controller that always talks</span> <em class="tag ask" style="font-style:normal">Unusual</em></li><li><i>Compares</i> <span>Its traffic before the silence</span> <em class="tag " style="font-style:normal">Replayed</em></li><li><i>Shows</i> <span>The last command it received, and who sent it</span> <em class="tag " style="font-style:normal">Evidence</em></li><li><i>Sends</i> <span>The incident to your SIEM or AutoSecOps</span> <em class="tag ok" style="font-style:normal">Sent</em></li></ol><p class="end">Silence is a signal too.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="wrap p-statw" aria-label="Key fact">
-  <div class="p-stat">
-    <p class="p-stat-v">42 days</p>
-    <p class="p-stat-l">average time ransomware goes unnoticed on an industrial network. With full visibility: 5 days.<small>Dragos, OT/ICS Cybersecurity Year in Review 2026</small></p>
+<section class="sec white" data-tone="white" aria-labelledby="case-h">
+  <div class="wrap why">
+    <div><h2 id="case-h">Six reasons to choose Sonar</h2><canvas id="c-light" aria-hidden="true"></canvas></div>
+    <div>
+      <article class="rise"><h3>Know every device on your site, from traffic alone</h3><p>Most sites cannot say how many controllers they run or who each one talks to. Sonar builds the inventory by listening, with no active scanning. An unlisted device shows up the moment it talks, and every alert names the machine: “the filling PLC in cell 3”.</p><details class="more"><summary>Inventory in detail</summary><ul class="ticksl"><li>IP, MAC address, vendor and services for every device</li><li>Each device mapped to its site, role and segment</li><li>A map of who talks to whom</li><li>Unlisted devices and services in their own table</li><li>Import your list, or add devices by hand or CSV</li></ul></details></article>
+      <article class="rise"><h3>Know who wrote to the PLC, and what</h3><p>A PLC (programmable logic controller) is the small computer that runs a machine. A firewall sees traffic reach it but keeps no record of the command. Sonar reads the languages industrial machines speak and records each command down to its function and target address.</p><details class="more"><summary>Commands in detail</summary><ul class="ticksl"><li>Modbus, S7comm, EtherNet/IP, PROFINET and OPC UA</li><li>DNP3, IEC 60870-5-104 and IEEE C37.118 for energy</li><li>BACnet, BSAP, ROC Plus and GENISYS for buildings, utilities, rail</li><li>Remote screen (VNC) sessions decoded and recorded</li><li>Other protocols listed with a best-guess identification</li></ul></details></article>
+      <article class="rise"><h3>See how far an attack reached before shutting down</h3><p>In 2025 a cyberattack on Jaguar Land Rover stopped its factories for about five weeks. When nobody can see how far an attack has reached, stopping everything is the only safe choice. Sonar keeps the traffic record that answers the question.</p><details class="more"><summary>Scope in detail</summary><ul class="ticksl"><li>Traffic crossing from the office or internet into the site</li><li>Program downloads to controllers, with sender and source</li><li>Files on the wire extracted and scanned automatically</li><li>One incident view from entry to impact, with raw packets</li></ul></details></article>
+      <article class="rise"><h3>The incident to check first, not thousands of records</h3><p>Your team cannot read every connection. Sonar scores each incident from 0 to 100, tuned to your site. After a few weeks of learning your normal traffic, it also flags what departs from it, with no labeled data needed.</p><details class="more"><summary>Priorities in detail</summary><ul class="ticksl"><li>Cleartext passwords, old protocols, VPNs and tunnels</li><li>Sensitive-country connections, odd domain names, large transfers</li><li>Threat intelligence matches from MISP and STIX/TAXII feeds</li><li>New protocols, unusual commands and unexpected file types</li><li>Sudden traffic spikes, or silence from a stopped device</li></ul></details></article>
+      <article class="rise"><h3>Answer the regulator, the auditor and the insurer</h3><p>Türkiye’s Law No. 7545 (2025) requires cyber incidents to be reported to the state without delay, and withholding information can mean one to three years in prison. Sonar stores every session with its raw packets, so the record is ready when someone asks.</p><details class="more"><summary>Evidence in detail</summary><ul class="ticksl"><li>Search back in time across captured traffic</li><li>Incidents classified with MITRE ATT&amp;CK for ICS</li><li>Chain, packets and files exported together; PCAP for Wireshark</li><li>Management report with risks ranked by priority</li><li>Incidents sent to your SIEM, or as AutoSecOps cases</li></ul></details></article>
+      <article class="rise"><h3>Production never notices Sonar is there</h3><p>The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. Your data stays on site.</p><details class="more"><summary>Zero intervention in detail</summary><ul class="ticksl"><li>Sensors from a small industrial PC to a rack server</li><li>Many sites report to one hub on your premises</li><li>Air-gapped: intelligence and rules loaded from offline files</li><li>Local accounts, LDAP or single sign-on (SSO)</li><li>REST API and your own detection rules</li></ul></details></article>
+    </div>
   </div>
 </section>
 
-<!-- ── The scene: one incident, told twice ──────────────────────── -->
-<section class="wrap sec" id="story" aria-labelledby="scene-h">
-  <p class="sec-tag">The same hours, twice</p>
-  <h2 class="sec-title" id="scene-h">An intruder walks from office to PLC</h2>
-  <p class="sec-sub">A plant on a weekday night. An attacker already inside the office network opens a remote desktop session toward the production floor.</p>
-  <table class="p-scene">
-    <thead><tr><th scope="col"><span class="sr">Time</span></th><th scope="col">Without Sonar</th><th scope="col">With Sonar</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">22:10</th><td data-k="Without Sonar">The session crosses from the office into the plant network. The firewall lets it pass.</td><td data-k="With Sonar">Sonar flags the session crossing from the office into the plant and scores it.</td></tr>
-      <tr><th scope="row">22:25</th><td data-k="Without Sonar">Controllers across the site are scanned one by one. Nothing records it.</td><td data-k="With Sonar">Sonar sees a device that is not in the inventory scanning Modbus and S7 controllers.</td></tr>
-      <tr><th scope="row">22:40</th><td data-k="Without Sonar">A program file lands on the engineering workstation. Nobody checks it.</td><td data-k="With Sonar">Sonar pulls the file off the wire, scans it and adds it to the incident.</td></tr>
-      <tr><th scope="row">23:05</th><td data-k="Without Sonar">A new program is written to a PLC and a line stops. Nobody knows who wrote it.</td><td data-k="With Sonar">The program download raises a severity 85 alert. The whole chain sits on one timeline.</td></tr>
-      <tr class="ps-end"><th scope="row">How it ends</th><td data-k="Without Sonar">Unsure how far it spread, the plant stops everything.</td><td data-k="With Sonar">The team knows which devices were reached, packet by packet.</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── The case, chapter by chapter ─────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="case-h">
-  <p class="sec-tag">Why Sonar</p>
-  <h2 class="sec-title" id="case-h">Six reasons to choose Sonar</h2>
-  <div class="p-chs">
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">01 · Inventory</p>
-        <h3>Know every device on your site, from traffic alone</h3>
-        <p>Most sites cannot say how many controllers they run or who each one talks to. Sonar builds the inventory by listening, with no active scanning. An unlisted device shows up the moment it talks, and every alert names the machine: “the filling PLC in cell 3”.</p>
-      </div>
-      <ul class="p-ch-r"><li>IP, MAC address, vendor and services for every device</li><li>Each device mapped to its site, role and segment</li><li>A map of who talks to whom</li><li>Unlisted devices and services in their own table</li><li>Import your list, or add devices by hand or CSV</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">02 · Commands</p>
-        <h3>Know who wrote to the PLC, and what</h3>
-        <p>A PLC (programmable logic controller) is the small computer that runs a machine. A firewall sees traffic reach it but keeps no record of the command. Sonar reads the languages industrial machines speak and records each command down to its function and target address.</p>
-      </div>
-      <ul class="p-ch-r"><li>Modbus, S7comm, EtherNet/IP, PROFINET and OPC UA</li><li>DNP3, IEC 60870-5-104 and IEEE C37.118 for energy</li><li>BACnet, BSAP, ROC Plus and GENISYS for buildings, utilities, rail</li><li>Remote screen (VNC) sessions decoded and recorded</li><li>Other protocols listed with a best-guess identification</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">03 · Scope</p>
-        <h3>See how far an attack reached before shutting down</h3>
-        <p>In 2025 a cyberattack on Jaguar Land Rover stopped its factories for about five weeks. When nobody can see how far an attack has reached, stopping everything is the only safe choice. Sonar keeps the traffic record that answers the question.</p>
-      </div>
-      <ul class="p-ch-r"><li>Traffic crossing from the office or internet into the site</li><li>Program downloads to controllers, with sender and source</li><li>Files on the wire extracted and scanned automatically</li><li>One incident view from entry to impact, with raw packets</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">04 · Priorities</p>
-        <h3>The incident to check first, not thousands of records</h3>
-        <p>Your team cannot read every connection. Sonar scores each incident from 0 to 100, tuned to your site. After a few weeks of learning your normal traffic, it also flags what departs from it, with no labeled data needed.</p>
-      </div>
-      <ul class="p-ch-r"><li>Cleartext passwords, old protocols, VPNs and tunnels</li><li>Sensitive-country connections, odd domain names, large transfers</li><li>Threat intelligence matches from MISP and STIX/TAXII feeds</li><li>New protocols, unusual commands and unexpected file types</li><li>Sudden traffic spikes, or silence from a stopped device</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">05 · Evidence</p>
-        <h3>Answer the regulator, the auditor and the insurer</h3>
-        <p>Türkiye’s Law No. 7545 (2025) requires cyber incidents to be reported to the state without delay, and withholding information can mean one to three years in prison. Sonar stores every session with its raw packets, so the record is ready when someone asks.</p>
-      </div>
-      <ul class="p-ch-r"><li>Search back in time across captured traffic</li><li>Incidents classified with MITRE ATT&amp;CK for ICS</li><li>Chain, packets and files exported together; PCAP for Wireshark</li><li>Management report with risks ranked by priority</li><li>Incidents sent to your SIEM, or as AutoSecOps cases</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">06 · Zero intervention</p>
-        <h3>Production never notices Sonar is there</h3>
-        <p>The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. Your data stays on site.</p>
-      </div>
-      <ul class="p-ch-r"><li>Sensors from a small industrial PC to a rack server</li><li>Many sites report to one hub on your premises</li><li>Air-gapped: intelligence and rules loaded from offline files</li><li>Local accounts, LDAP or single sign-on (SSO)</li><li>REST API and your own detection rules</li></ul>
-    </article>
+<section class="sec shift" data-tone="cobalt" aria-labelledby="shift-h">
+  <div class="wrap">
+    <h2 id="shift-h">Your site, before and after Sonar</h2>
+    <table><thead><tr><th scope="col"><span class="sr">What changes</span></th><th scope="col">Before</th><th scope="col">With Sonar</th></tr></thead><tbody>
+      <tr class="rise"><th scope="row">Writes to the PLC</th><td>Firewall saw traffic but kept no record</td><td>Command, sender and target address on record</td></tr>
+      <tr class="rise"><th scope="row">Unlisted devices</th><td>Nobody can say what is on site</td><td>Flagged the moment they talk</td></tr>
+      <tr class="rise"><th scope="row">Ransomware unnoticed</th><td>42 days on average (Dragos, 2026)</td><td>5 days with full visibility (Dragos, 2026)</td></tr>
+      <tr class="rise"><th scope="row">Packet evidence</th><td>No record to show</td><td>Every session stored with its raw packets</td></tr>
+      <tr class="rise"><th scope="row">When an attack hits</th><td>Shut everything down to be safe</td><td>The traffic record shows how far it reached</td></tr>
+    </tbody></table>
   </div>
 </section>
 
-<!-- ── Before and after ─────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="shift-h">
-  <p class="sec-tag">Before and after</p>
-  <h2 class="sec-title" id="shift-h">Your site, before and after Sonar</h2>
-  <table class="p-shift">
-    <thead><tr><th scope="col"><span class="sr">What</span></th><th scope="col">Before</th><th scope="col">With Sonar</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Writes to the PLC</th><td data-k="Before">Firewall saw traffic but kept no record</td><td data-k="With Sonar">Command, sender and target address on record</td></tr>
-      <tr><th scope="row">Unlisted devices</th><td data-k="Before">Nobody can say what is on site</td><td data-k="With Sonar">Flagged the moment they talk</td></tr>
-      <tr><th scope="row">Ransomware unnoticed</th><td data-k="Before">42 days on average (Dragos, 2026)</td><td data-k="With Sonar">5 days with full visibility (Dragos, 2026)</td></tr>
-      <tr><th scope="row">Packet evidence</th><td data-k="Before">No record to show</td><td data-k="With Sonar">Every session stored with its raw packets</td></tr>
-      <tr><th scope="row">When an attack hits</th><td data-k="Before">Shut everything down to be safe</td><td data-k="With Sonar">The traffic record shows how far it reached</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── Where it stops ───────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="limits-h">
-  <p class="sec-tag">Straight talk</p>
-  <h2 class="sec-title" id="limits-h">What Sonar will not do</h2>
-  <div class="p-limits" style="--n: 4">
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Block traffic</h3><p>Sonar monitors and alerts. It does not block traffic or close ports. Your team decides what to do.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Decode serial or encrypted traffic</h3><p>Serial protocols and encrypted traffic are not decoded. Sonar sees encrypted sessions but not what is inside them.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Scan your devices</h3><p>Sonar never scans actively. Devices that never talk on the network can be added by hand or by CSV.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Know your normal on day one</h3><p>Anomaly detection needs a few weeks of your traffic. The first weeks are a learning period.</p></article>
+<section class="sec night" data-tone="dark" aria-labelledby="pilot-h">
+  <div class="wrap">
+    <h2 id="pilot-h">One site, a few weeks, a clear report</h2>
+    <ol class="steps" style="--n:4"><li class="rise"><h3>Pick listening points</h3><p>Together we choose the site, the switch and the segment, and agree what success looks like.</p></li><li class="rise"><h3>Connect the sensor</h3><p>We handle installation. All we need from your team is a mirror port and a few hours of site access.</p></li><li class="rise"><h3>Listen quietly</h3><p>A few weeks of passive monitoring brings up inventory gaps, insecure protocols and the first findings.</p></li><li class="rise"><h3>Report and go live</h3><p>Findings, a risk score and a remediation list, in a report ready for management.</p></li></ol>
+    <div class="lim"><h2 id="limits">What Sonar will not do</h2><ul><li><h3>Block traffic</h3><p>Sonar monitors and alerts. It does not block traffic or close ports. Your team decides what to do.</p></li><li><h3>Decode serial or encrypted traffic</h3><p>Serial protocols and encrypted traffic are not decoded. Sonar sees encrypted sessions but not what is inside them.</p></li><li><h3>Scan your devices</h3><p>Sonar never scans actively. Devices that never talk on the network can be added by hand or by CSV.</p></li><li><h3>Know your normal on day one</h3><p>Anomaly detection needs a few weeks of your traffic. The first weeks are a learning period.</p></li></ul></div>
   </div>
 </section>
 
-<!-- ── How you start ────────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="pilot-h">
-  <p class="sec-tag">How you start</p>
-  <h2 class="sec-title" id="pilot-h">One site, a few weeks, a clear report</h2>
-  <ol class="p-steps" style="--n: 4">
-    <li><b>1</b><h3>Pick listening points</h3><p>Together we choose the site, the switch and the segment, and agree what success looks like.</p></li>
-    <li><b>2</b><h3>Connect the sensor</h3><p>We handle installation. All we need from your team is a mirror port and a few hours of site access.</p></li>
-    <li><b>3</b><h3>Listen quietly</h3><p>A few weeks of passive monitoring brings up inventory gaps, insecure protocols and the first findings.</p></li>
-    <li><b>4</b><h3>Report and go live</h3><p>Findings, a risk score and a remediation list, in a report ready for management.</p></li>
-  </ol>
-</section>
-
-<!-- ── The questions buyers ask ─────────────────────────────────── -->
-<section class="wrap sec" id="faq" aria-labelledby="faq-h">
-  <p class="sec-tag">Questions buyers ask</p>
-  <h2 class="sec-title" id="faq-h">Questions about Sonar</h2>
-  <div class="faq">
-    <details class="faq-item" open>
-      <summary><h3>What exactly is Sonar?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Can Sonar run on-premises, or on a site with no internet?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Can Sonar slow down or stop our production?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>No. Sonar only listens, through a switch mirror port or a network tap. It never sends a single packet to a PLC, HMI or other machine, so it adds no device load and no risk of downtime.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Will Sonar block anything or act on its own?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>No. Sonar monitors, scores and alerts; it does not block traffic or close ports. Your people see the incident with its evidence and decide what to do. Incidents can also flow into your SIEM or become tracked cases in AutoSecOps.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>We already have a firewall. Why do we need Sonar?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator.</p>
-    </details>
-  </div>
-</section>
-
-<!-- ── The full list, for the evaluation team ───────────────────── -->
-<section class="wrap sec" id="features" aria-labelledby="caps-h">
-  <details class="p-sheet">
-    <summary><span><b id="caps-h">Every feature of Sonar</b><small>The full list for your evaluation team: 48 capabilities in 7 groups.</small></span><i class="p-sheet-mark" aria-hidden="true"></i></summary>
-    <div class="p-sheet-in">
-      <div class="p-caps">
-        <article class="p-cap"><h3>Asset inventory</h3><ul><li>Devices found from traffic alone, with no active scanning</li><li>IP, MAC address, vendor and running services for each device</li><li>Each device mapped to its site, role and segment</li><li>See who talks to whom across the site</li><li>Unlisted devices and services shown in their own table</li><li>Import your existing list, or add devices manually or by CSV</li></ul></article>
-        <article class="p-cap"><h3>Industrial protocols decoded</h3><ul><li>Commands recorded down to function and target address</li><li>Energy and grid: DNP3, IEC 60870-5-104, IEEE C37.118, ANSI C12.22</li><li>Manufacturing and process: Modbus, S7comm, EtherNet/IP (CIP), PROFINET, OPC UA</li><li>Also EtherCAT, Omron FINS, GE SRTP and HART-IP</li><li>Oil, gas, water, building and rail: BSAP, ROC Plus, BACnet, GENISYS</li><li>Remote screen sessions (VNC) decoded and recorded</li><li>Other protocols listed separately, with a best-guess identification</li></ul></article>
-        <article class="p-cap"><h3>Threat detection</h3><ul><li>Program downloads to controllers (PLCs), with who sent them and from where</li><li>Traffic crossing from the office network or internet into the site</li><li>Cleartext passwords and old, insecure protocols</li><li>Services on non-standard ports, VPNs and tunnels</li><li>Connections to sensitive countries and random-looking domain names</li><li>Large transfers and unusually long connections</li><li>Threat intelligence matches, such as Tor exit nodes</li><li>Files crossing the network extracted and scanned automatically</li></ul></article>
-        <article class="p-cap"><h3>Scoring and machine learning</h3><ul><li>Every incident scored for severity from 0 to 100</li><li>Scoring and sensitive-country list tuned to your site</li><li>Learns your site’s normal in a few weeks; no labeled data needed</li><li>Protocols never seen on site before</li><li>Unusual commands, results or user names</li><li>File types that should not move across the site</li><li>Sudden traffic spikes or silence, such as a stopped device</li></ul></article>
-        <article class="p-cap"><h3>Evidence and reporting</h3><ul><li>Every session stored with its raw packets</li><li>Search back in time across all captured traffic</li><li>One incident view from entry to impact, with raw packets</li><li>Incidents classified with MITRE ATT&amp;CK for ICS</li><li>Incident chain, packets and files exported together; PCAP for Wireshark</li><li>Dashboards as PDF and scheduled reports</li><li>Management report with risks ranked by priority</li></ul></article>
-        <article class="p-cap"><h3>Integrations</h3><ul><li>Sends incidents to your SIEM and SOC</li><li>Incidents become tracked cases in AutoSecOps</li><li>Threat intelligence from MISP and STIX/TAXII feeds</li><li>REST API for your own tools</li><li>Add your own detection rules and scripts</li><li>Upload saved traffic captures (PCAP) for analysis</li></ul></article>
-        <article class="p-cap"><h3>Deployment and access</h3><ul><li>Sensor listens on a mirror (SPAN) port or network TAP</li><li>Sensors from a small industrial PC to a rack server</li><li>Central hub on-premises: Docker, Kubernetes or installation image (ISO)</li><li>Sensors across multiple sites report to one hub</li><li>Air-gapped: intelligence and rules loaded from offline files</li><li>Encrypted console and sensor-to-hub traffic</li><li>Local accounts, LDAP or single sign-on (SSO)</li></ul></article>
-      </div>
-      <dl class="p-specs">
-        <div><dt>Deployment</dt><dd>Passive site sensors, on-premises hub, air-gapped option</dd></div>
-        <div><dt>Hardware</dt><dd>Sensor from 4 cores, 8 GB RAM; hub from 8 cores, 24 GB RAM</dd></div>
-        <div><dt>Works with</dt><dd>SIEM and SOC tools, AutoSecOps, MISP, STIX/TAXII, REST API</dd></div>
-        <div><dt>Evidence for</dt><dd>Incident reporting under Türkiye’s Law No. 7545, audits and insurers</dd></div>
-        <div><dt>Access control</dt><dd>Local accounts, LDAP or SSO; encrypted console and sensor traffic</dd></div>
-        <div><dt>Data</dt><dd>Packets and files stay on the sensor; nothing flows outward</dd></div>
-      </dl>
-      <div class="p-fit">
-        <div><p class="p-fit-k">Built for</p><ul class="p-chips"><li>Manufacturing plants</li><li>Energy and grid</li><li>Oil, gas and water</li><li>Building and rail</li><li>Defense and public sector</li></ul></div>
-        <div><p class="p-fit-k">Works with</p><ul class="p-chips"><li>Modbus</li><li>DNP3</li><li>S7comm</li><li>EtherNet/IP</li><li>OPC UA</li><li>IEC 104</li><li>AutoSecOps</li></ul></div>
+<section class="sec white" id="faq" data-tone="white" aria-labelledby="faq-h">
+  <div class="wrap" style="display:block">
+    <div class="faqs"><h2 id="faq-h">Straight answers about Sonar</h2>
+      <div>
+        <details open><summary><h3>What exactly is Sonar?</h3></summary><p>Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence.</p></details>
+        <details><summary><h3>Can Sonar run on-premises, or on a site with no internet?</h3></summary><p>Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward.</p></details>
+        <details><summary><h3>Can Sonar slow down or stop our production?</h3></summary><p>No. Sonar only listens, through a switch mirror port or a network tap. It never sends a single packet to a PLC, HMI or other machine, so it adds no device load and no risk of downtime.</p></details>
+        <details><summary><h3>Will Sonar block anything or act on its own?</h3></summary><p>No. Sonar monitors, scores and alerts; it does not block traffic or close ports. Your people see the incident with its evidence and decide what to do. Incidents can also flow into your SIEM or become tracked cases in AutoSecOps.</p></details>
+        <details><summary><h3>We already have a firewall. Why do we need Sonar?</h3></summary><p>A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator.</p></details>
       </div>
     </div>
-  </details>
-</section>
-
-<!-- ── The close ────────────────────────────────────────────────── -->
-<section class="wrap sec" id="contact" aria-labelledby="contact-h">
-  <div class="p-cta">
-    <p class="sec-tag">Book a demo</p>
-    <h2 class="cta-title" id="contact-h"><span class="s">See your site.</span> <span class="s">Keep production running.</span></h2>
-    <p>Pick one site. We connect, listen for a few weeks and show management what we find. Book a demo.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="mailto:anil@singularityrd.com?subject=Sonar%20technical%20brief">Request the technical brief</a>
-    </div>
-    <p class="p-nda">Architecture, deployment and integration details are shared under NDA.</p>
+    <details class="sheet" id="features">
+      <summary><div><h2>Every feature of Sonar</h2><p>For your evaluation team: 48 capabilities in 7 groups.</p></div></summary>
+      <div class="caps"><section><h3>Asset inventory</h3><ul class="ticksl"><li>Devices found from traffic alone, with no active scanning</li><li>IP, MAC address, vendor and running services for each device</li><li>Each device mapped to its site, role and segment</li><li>See who talks to whom across the site</li><li>Unlisted devices and services shown in their own table</li><li>Import your existing list, or add devices manually or by CSV</li></ul></section><section><h3>Industrial protocols decoded</h3><ul class="ticksl"><li>Commands recorded down to function and target address</li><li>Energy and grid: DNP3, IEC 60870-5-104, IEEE C37.118, ANSI C12.22</li><li>Manufacturing and process: Modbus, S7comm, EtherNet/IP (CIP), PROFINET, OPC UA</li><li>Also EtherCAT, Omron FINS, GE SRTP and HART-IP</li><li>Oil, gas, water, building and rail: BSAP, ROC Plus, BACnet, GENISYS</li><li>Remote screen sessions (VNC) decoded and recorded</li><li>Other protocols listed separately, with a best-guess identification</li></ul></section><section><h3>Threat detection</h3><ul class="ticksl"><li>Program downloads to controllers (PLCs), with who sent them and from where</li><li>Traffic crossing from the office network or internet into the site</li><li>Cleartext passwords and old, insecure protocols</li><li>Services on non-standard ports, VPNs and tunnels</li><li>Connections to sensitive countries and random-looking domain names</li><li>Large transfers and unusually long connections</li><li>Threat intelligence matches, such as Tor exit nodes</li><li>Files crossing the network extracted and scanned automatically</li></ul></section><section><h3>Scoring and machine learning</h3><ul class="ticksl"><li>Every incident scored for severity from 0 to 100</li><li>Scoring and sensitive-country list tuned to your site</li><li>Learns your site’s normal in a few weeks; no labeled data needed</li><li>Protocols never seen on site before</li><li>Unusual commands, results or user names</li><li>File types that should not move across the site</li><li>Sudden traffic spikes or silence, such as a stopped device</li></ul></section><section><h3>Evidence and reporting</h3><ul class="ticksl"><li>Every session stored with its raw packets</li><li>Search back in time across all captured traffic</li><li>One incident view from entry to impact, with raw packets</li><li>Incidents classified with MITRE ATT&amp;CK for ICS</li><li>Incident chain, packets and files exported together; PCAP for Wireshark</li><li>Dashboards as PDF and scheduled reports</li><li>Management report with risks ranked by priority</li></ul></section><section><h3>Integrations</h3><ul class="ticksl"><li>Sends incidents to your SIEM and SOC</li><li>Incidents become tracked cases in AutoSecOps</li><li>Threat intelligence from MISP and STIX/TAXII feeds</li><li>REST API for your own tools</li><li>Add your own detection rules and scripts</li><li>Upload saved traffic captures (PCAP) for analysis</li></ul></section><section><h3>Deployment and access</h3><ul class="ticksl"><li>Sensor listens on a mirror (SPAN) port or network TAP</li><li>Sensors from a small industrial PC to a rack server</li><li>Central hub on-premises: Docker, Kubernetes or installation image (ISO)</li><li>Sensors across multiple sites report to one hub</li><li>Air-gapped: intelligence and rules loaded from offline files</li><li>Encrypted console and sensor-to-hub traffic</li><li>Local accounts, LDAP or single sign-on (SSO)</li></ul></section></div>
+      <dl class="spec"><div><dt>Deployment</dt><dd>Passive site sensors, on-premises hub, air-gapped option</dd></div><div><dt>Hardware</dt><dd>Sensor from 4 cores, 8 GB RAM; hub from 8 cores, 24 GB RAM</dd></div><div><dt>Works with</dt><dd>SIEM and SOC tools, AutoSecOps, MISP, STIX/TAXII, REST API</dd></div><div><dt>Evidence for</dt><dd>Incident reporting under Türkiye’s Law No. 7545, audits and insurers</dd></div><div><dt>Access control</dt><dd>Local accounts, LDAP or SSO; encrypted console and sensor traffic</dd></div><div><dt>Data</dt><dd>Packets and files stay on the sensor; nothing flows outward</dd></div><div><dt>Built for</dt><dd>Manufacturing plants, Energy and grid, Oil, gas and water, Building and rail, Defense and public sector</dd></div><div><dt>Works with</dt><dd>Modbus, DNP3, S7comm, EtherNet/IP, OPC UA, IEC 104, AutoSecOps</dd></div></dl>
+    </details>
   </div>
-  <nav class="p-more" aria-label="More from Singularity">
-    <p>More from Singularity</p>
-    <a href="foundation-models.html"><b>Singularity Foundation Models</b><span>Our own cybersecurity AI model</span></a>
-    <a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a>
-    <a href="aidr.html"><b>AIDR</b><span>Security for AI</span></a>
-    <a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a>
-    <a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a>
-    <a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a>
-    <a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a>
-  </nav>
 </section>
 
-<!-- ── Next: the following product, as a full-bleed scene ───────── -->
-<section class="reel p-next" aria-label="Next product">
-  <a class="sp" href="robodr.html" aria-labelledby="sp-robodr">
-    <div class="sp-art paint" data-cam data-focus="0.54"><canvas data-art="robodr" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">Next</span><span>07 / 07</span></p>
-      <h2 class="sp-name" id="sp-robodr">RoboDR</h2>
-      <p class="sp-cat">Robot security</p>
-      <p class="sp-line">RoboDR sees an attack on your robot as it begins, stops the dangerous command before it reaches the motors and keeps a tamper-proof record. People approve the steps that matter.</p>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
+<section class="sec fin" id="demo" data-tone="dark" aria-labelledby="demo-h">
+  <div class="wrap"><h2 id="demo-h">See your site. Keep production running.</h2><p>Pick one site. We connect, listen for a few weeks and show management what we find. Book a demo.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><button class="pill" data-contact="brief">Request the technical brief</button></div>
+    <p class="note">Architecture, deployment and integration details are shared under NDA.</p></div>
 </section>
 
+<a class="nextp" data-tone="dark" href="robodr.html"><canvas id="c-next" aria-hidden="true"></canvas><div class="wrap"><small>Next</small><b>RoboDR</b><span>Robot security</span><i class="pill" style="font-style:normal">Meet RoboDR</i></div></a>
+<nav class="family" data-tone="dark" aria-label="All products"><ul class="wrap"><li><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a></li><li><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a></li><li><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a></li><li><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a></li><li><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a></li><li><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></li><li><a href="why-singularity.html"><b>Why Singularity</b><span>The proof and the comparison</span></a></li><li><a href="customer-success.html"><b>Customers</b><span>Two teams, before and after</span></a></li></ul></nav>
 </main>
 
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div class="footer-brand">
-      <a class="brand" href="index.html" aria-label="Singularity — home">
-        <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-      </a>
-      <p>We break in first, with permission. So no one else can.</p>
-      <a class="btn btn-ghost" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-      <div class="footer-ents">
-        <p class="footer-head">Companies</p>
-        <p><b>United States</b>Singularity Research and Development Inc.</p>
-        <p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p>
-        <p><b>South Korea</b>Singularity Korea</p>
-      </div>
-    </nav>
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="world">
-    <div class="footer-art paint"><canvas data-art="world" width="2400" height="620" aria-hidden="true"></canvas></div>
-    <nav class="world-nav" aria-label="Products in the picture">
-      <a href="autosecops.html" style="--x: 7.2%">AutoSecOps</a><a href="aidr.html" style="--x: 21.5%">AIDR</a><a href="it-ops.html" style="--x: 36.6%">IT Ops</a><a href="breakpoint.html" style="--x: 50%">Breakpoint</a><a href="fennec.html" style="--x: 64%">Fennec</a><a href="sonar.html" style="--x: 77.6%">Sonar</a><a href="robodr.html" style="--x: 92.5%">RoboDR</a>
-    </nav>
-  </div>
-  <div class="shell">
-    <p class="footer-tag" aria-hidden="true">Offense-proven. <span>Defense-grade.</span></p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
 </footer>
 
-<script src="art.js" defer></script>
-<script src="home.js" defer></script>
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
 </body>
 </html>

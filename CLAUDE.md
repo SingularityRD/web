@@ -11,8 +11,8 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - Copy is short and clear. A visitor should understand fast and want to buy.
 - Sell with story, not feature lists: scenes, before/after, outcomes. Full feature lists may
   exist, but folded away. He rejected bullet lists of features on the homepage cards.
-- Paintings (`art.js`) are never shown being drawn. They appear finished and then live
-  (drifting clouds, swaying beam, turning corona, lights).
+- Every page has the homepage's look: one 3D object on dark blue water or sky, white sections in between,
+  Inter, the same menu and footer. No second style, no Google Fonts.
 - For big passes: homepage story first, then the inner pages. He likes independent
   subagent review passes on big changes.
 - Work on a `claude/*` branch and push it. He opens and merges the PR himself (the
@@ -56,20 +56,20 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - `index.html`, `css/style.css`, `js/`, `img/`, `fonts/`: homepage (v4). `js/engine.js` is the WebGL2 engine,
   `js/models.js` the 3D models, `js/main.js` the scenes and product texts (`PRODUCTS`). Colours are the
   custom properties at the top of `css/style.css`; the scenes read them too (6-digit hex only).
-- `home.css`, `home.js`, `v3.css`, `v3.js`: styles and scripts of the inner pages.
-- `product.css`: product pages. `chrome.css`: header for blog and customer pages.
-- `art.js`: generative paintings. Each scene paints back to front; `p.layer({...})` puts
-  what follows on a moving sheet (drift, rise, sway, breathe, spin, flash, animated in
-  `home.css`); `p.fx(...)` adds live lights. `world` is the footer panorama.
+- `js/kit.js`: helpers, build queue, menu and contact form, shared by every page.
+- Inner pages: `css/page.css` on top of `css/style.css`, `js/page.js` (scenes, picked with `<body data-scene>`,
+  the pinned story, the product window) and `js/objects.js` (racks, fennec, plant, robot dog).
+- `tools/chrome.js`: menu, footer and contact form of the inner pages. After changing it run
+  `node tools/chrome.js .` (hand-written pages) and `node tools/build-pages.js .` (product pages).
 - The eight product pages are **generated**: edit `tools/pages/*` and run
   `node tools/build-pages.js .`, never edit `aidr.html` etc. by hand. See `tools/README.md`.
 
 ## Checking work
 - `node tools/seo-audit.js . --list` before every merge; it should stay at 100%.
-- `node tools/check-links.js .` after any change (links, anchors, ids, JSON-LD, paintings).
+- `node tools/check-links.js .` after any change (links, anchors, ids, JSON-LD, files).
 - Preview server: `.claude/launch.json` (`python -m http.server 4321`).
 - Screenshots: `tools/shot.ps1` (headless Edge) and `tools/slice.ps1`; `tools/viewer.html`
-  for lower sections or phone width; `tools/gallery.html` shows every painting at once.
+  for lower sections or phone width; `tools/stills.html` draws the industry pictures in `img/`.
 - In the Bash tool, heredocs with an apostrophe fail; write scripts to files instead.
 
 ## Files for AI agents

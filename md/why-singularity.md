@@ -4,15 +4,11 @@ description: "Why governments, banks and defense networks choose Singularity: wh
 url: https://www.singularityrd.com/why-singularity.html
 ---
 
-The problem · the proof · how we work
-
 # A lab that attacks first, then answers for every step.
 
-What we see from the inside of the networks we test, how our own model measures against the frontier, and how you stay in control of every product.
+What we see from inside the networks we test, how our own model measures against the frontier, and how you stay in control.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [Start with the problem](https://www.singularityrd.com/why-singularity.html#why)
-
-What we see from the inside
+[Book a demo](https://calendly.com/anill-yagiz/singularity)[See the proof](https://www.singularityrd.com/why-singularity.html#research)
 
 ## Attackers got AI. Defenders got more alerts.
 
@@ -42,17 +38,15 @@ Frontier models live in someone else’s cloud. Banks, ministries and defense ne
 
 So we built a model that can go inside, and seven products that close the gaps.
 
-The proof
-
 ## A model of our own, measured against the frontier.
 
-From scratch, not a wrapper around someone else’s API. It runs inside your building, and it competes with the frontier.
+Trained from scratch, not a wrapper around someone else’s API. It runs inside your building.
 
 CyberGym · reproducing real vulnerabilities
 
 ### It beat the leading closed models on cyber, inside your walls.
 
-**99.2**
+99.2
 
 - Singularity ours · runs air-gapped **99.2**
 - MiMo-V2.6-Flash Xiaomi **95.1**
@@ -69,7 +63,7 @@ Artificial Analysis Intelligence Index v5 · medium effort
 
 ### Ahead of Claude Sonnet 5.5 and GPT-6.1 Terra at medium effort.
 
-**44**
+44
 
 - GPT-6 Astra OpenAI · paid · medium **52**
 - Claude Opus 5.5 Anthropic · paid · medium **48**
@@ -81,47 +75,91 @@ Artificial Analysis Intelligence Index v5 · medium effort
 
 Paid closed models, each at medium reasoning effort: Artificial Analysis Intelligence Index v5, November 2026. Singularity: our internal estimate on the same scale; Artificial Analysis has not listed it.
 
-Industries
+## Read the research.
 
-## Built for industries that can’t afford a breach.
+Benchmark
 
-Find yours. Each card names the products that fit.
+### Small models reach the Cybench frontier
+
+25 models, one harness, an interactive chart.
+
+Benchmark
+
+### EDR telemetry on Linux and Windows
+
+What we measured, and how to run your own comparison.
+
+Guide
+
+### What is an agentic SOC?
+
+How agents investigate every alert, and how to run one air-gapped.
+
+Guide
+
+### How to secure AI coding agents
+
+Real risks, five layers of control and a checklist.
+
+## Built for places that cannot afford a breach.
+
+Find yours. Each one names the products that fit.
 
 ### Factories and energy
 
 See every machine on the network. Never stop production.
 
-[Sonar](https://www.singularityrd.com/sonar.html)[AutoSecOps](https://www.singularityrd.com/autosecops.html)
+[Sonar](https://www.singularityrd.com/sonar.html)
+
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
 
 ### Banks and finance
 
 Stop account takeover and data leaks, with proof for auditors.
 
-[AutoSecOps](https://www.singularityrd.com/autosecops.html)[AIDR](https://www.singularityrd.com/aidr.html)[Breakpoint](https://www.singularityrd.com/breakpoint.html)
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
+
+[AIDR](https://www.singularityrd.com/aidr.html)
+
+[Breakpoint](https://www.singularityrd.com/breakpoint.html)
 
 ### Robotics
 
 Stop a hijacked robot safely, and prove what happened.
 
-[RoboDR](https://www.singularityrd.com/robodr.html)[AIDR](https://www.singularityrd.com/aidr.html)
+[RoboDR](https://www.singularityrd.com/robodr.html)
+
+[AIDR](https://www.singularityrd.com/aidr.html)
 
 ### Hospitals
 
 Keep patient systems running and patient records private.
 
-[AutoSecOps](https://www.singularityrd.com/autosecops.html)[IT Ops](https://www.singularityrd.com/it-ops.html)[AIDR](https://www.singularityrd.com/aidr.html)
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
+
+[IT Ops](https://www.singularityrd.com/it-ops.html)
+
+[AIDR](https://www.singularityrd.com/aidr.html)
 
 ### Defense and government
 
 Everything runs air-gapped, on your own hardware.
 
-[Foundation Models](https://www.singularityrd.com/foundation-models.html)[AutoSecOps](https://www.singularityrd.com/autosecops.html)[AIDR](https://www.singularityrd.com/aidr.html)
+[Foundation Models](https://www.singularityrd.com/foundation-models.html)
+
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
+
+[AIDR](https://www.singularityrd.com/aidr.html)
 
 ### Enterprise IT
 
 End alert fatigue. Let staff use AI agents safely.
 
-[AutoSecOps](https://www.singularityrd.com/autosecops.html)[AIDR](https://www.singularityrd.com/aidr.html)[Fennec](https://www.singularityrd.com/fennec.html)
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
+
+[AIDR](https://www.singularityrd.com/aidr.html)
+
+[Fennec](https://www.singularityrd.com/fennec.html)
 
 ## Your building. Your rules. Your record.
 
@@ -141,20 +179,20 @@ Every step, approval and piece of evidence is on record, ready for an auditor.
 
 ## How we compare.
 
-AutoSecOps and AIDR side by side with legacy SOAR and other AI automation platforms.
+AutoSecOps and AIDR next to legacy SOAR and AI automation platforms.
 
 | Capability | Legacy SOAR Splunk SOAR, Cortex XSOAR | AI automation Workflow automation platforms | Singularity AutoSecOps + AIDR |
 | --- | --- | --- | --- |
 | AI agents investigate every alert | Scripts only | Yes | Yes |
-| Blocks harmful AI agent actions before they run (AIDR) | — | — | AIDR |
+| Blocks harmful AI agent actions before they run (AIDR) | No | No | AIDR |
 | Own EDR, NDR and SIEM | Separate products | Integrations only | Included |
-| AI model that runs air-gapped | — | — | Foundation Models |
+| AI model that runs air-gapped | No | No | Foundation Models |
 
 Category comparison based on publicly available product information as of October 2026. Capabilities vary by vendor and edition.
 
 ## Pricing built around you.
 
-Every company is different, so we quote each one. Tell us about your environment and we’ll send a proposal.
+Every company is different, so we quote each one. Tell us about your environment and we send a proposal.
 
 AutoSecOps
 
@@ -166,8 +204,6 @@ Based on the size of your company, where it runs and the modules you need.
 - AI SOC, workflows and cases
 - Optional EDR, NDR and SIEM
 
-[Get a quote ›](https://calendly.com/anill-yagiz/singularity)
-
 AIDR
 
 ### Request a quote
@@ -178,11 +214,9 @@ Based on the AI agents, MCP servers and coding agents your company runs.
 - Your rules, checked before every action
 - Works alone or with AutoSecOps
 
-[Get a quote ›](https://calendly.com/anill-yagiz/singularity)
-
 IT Ops, Breakpoint, Fennec, Sonar, RoboDR and the model are quoted the same way. Buying several? Ask for a combined proposal.
 
-## FAQ
+## Straight answers.
 
 ### What does Singularity make?
 
@@ -236,16 +270,20 @@ Yes. It runs in our cloud, in your datacenter or fully air-gapped, with Singular
 
 We quote every company individually, based on its size, where it runs and the products it chooses. Book a short call and we’ll send a proposal.
 
-Book a demo
-
 ## Talk to the lab.
 
 Bring a week of your real alerts, or one of your own AI agents. In 30 minutes you see what we would do with them. No slides.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [Email us](mailto:anil@singularityrd.com)
+[Book a demo](https://calendly.com/anill-yagiz/singularity)
 
-Customer stories
+Defense prime, pilot
 
-[Defense prime · pilot **From alert triage to threat hunting** How a defense prime freed its SOC to hunt instead of sorting alerts.](https://www.singularityrd.com/customer-success.html#defense-prime)
+### From alert triage to threat hunting
 
-[Fintech scale-up · pilot **Audit-ready in one week** How a 500-device fintech got its evidence in order fast.](https://www.singularityrd.com/customer-success.html#fintech-scaleup)
+How a defense prime freed its SOC to hunt.
+
+Fintech scale-up, pilot
+
+### Evidence ready every day
+
+How a 500-device fintech got its audit trail in order.

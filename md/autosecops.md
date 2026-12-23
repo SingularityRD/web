@@ -4,261 +4,158 @@ description: "AutoSecOps is an agentic SOC. AI agents investigate every alert, s
 url: https://www.singularityrd.com/autosecops.html
 ---
 
-AutoSecOps · Agentic SOC and SecOps
-
-# Every alert investigated. Big decisions stay with you.
+# AutoSecOps: Agentic SOC and SecOps. Every alert investigated. Big decisions stay with you.
 
 AutoSecOps is an agentic SOC. Its AI agents investigate every security alert around the clock, find the real threats and stop them with your approval. It works through 2,000+ integrations with the tools you already run.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [See the difference](https://www.singularityrd.com/autosecops.html#story)
+[Book a demo](https://calendly.com/anill-yagiz/singularity)[Watch it happen](https://www.singularityrd.com/autosecops.html#story)
 
 4,484
 
 alerts reach the average security team every day. Two-thirds of them are never reviewed. Vectra AI, State of Threat Detection, 2023
 
-The same hours, twice
-
 ## A link clicked at 03:12
 
 A bank, early Saturday morning. An employee clicks a link in an email warning that their account will be suspended, and types a password into the page.
 
-| Time | Without AutoSecOps | With AutoSecOps |
-| --- | --- | --- |
-| 03:12 | Email security flags the click. The alert lands in a queue that nobody watches at night. | The alert arrives. AutoSecOps removes duplicates and pulls out the link and the sender's domain. |
-| 03:14 | Thousands of alerts sit ahead of it. Most of them will never be opened. | Threat intelligence flags the domain. The AI writes its verdict: credential phishing, critical. |
-| 03:20 | The password typed into the fake page still works. Nobody knows yet. | A case opens with the evidence. Suspending the account waits for a yes in Slack. |
-| 08:30 | An analyst arrives and opens five tools to piece together what happened overnight. | The on-call analyst decided in one click. The team reads one case, start to finish. |
-| How it ends | Hours exposed. The evidence is scattered across five tools. | Decided before dawn, with every step on record. |
+03:12
 
-See it work
+- **Without AutoSecOps**: Email security flags the click. The alert lands in a queue that nobody watches at night.
+- **With AutoSecOps**: The alert arrives. AutoSecOps removes duplicates and pulls out the link and the sender's domain.
 
-## Every alarm goes in. Only real threats come out.
+03:14
 
-AutoSecOps reads from the tools you already have, investigates, and acts under your rules.
+- **Without AutoSecOps**: Thousands of alerts sit ahead of it. Most of them will never be opened.
+- **With AutoSecOps**: Threat intelligence flags the domain. The AI writes its verdict: credential phishing, critical.
 
-**Your tools** CrowdStrike, Okta, M365 + 2,000
+03:20
 
-**AI analysts** investigate every alarm
+- **Without AutoSecOps**: The password typed into the fake page still works. Nobody knows yet.
+- **With AutoSecOps**: A case opens with the evidence. Suspending the account waits for a yes in Slack.
 
-**Your rules** small fixes run · big ones ask
+08:30
 
-**Done, with proof** action + full report
+- **Without AutoSecOps**: An analyst arrives and opens five tools to piece together what happened overnight.
+- **With AutoSecOps**: The on-call analyst decided in one click. The team reads one case, start to finish.
 
-**Phishing: “Q3 invoice overdue”**
+- **Without AutoSecOps**: Hours exposed. The evidence is scattered across five tools.
+- **With AutoSecOps**: Decided before dawn, with every step on record.
 
-Investigate this phishing report. If it’s real, contain it.
+## Pick an alert. Watch it get closed.
 
-Analyzing the email
+Five ordinary alerts, and what the AI analyst does with each. Anything big waits for a person.
 
-- Sender domain was registered 2 days ago
-- The link opens a fake Microsoft login page
+AutoSecOps, an example
 
-Checking your tools
+1. Alert Someone reports the email “Q3 invoice overdue” Received
+2. Investigates The link opens a fake Microsoft login page Malicious
+3. Finds who 41 people received it. 3 typed a password At risk
+4. Acts Email removed, the 3 people signed out Done
+5. Asks you Disable a.demir@? They signed in from an unknown country Your call
 
-- Microsoft 365 — connected
-- CrowdStrike — connected
+The threat is out of every inbox. The last decision is yours.
 
-It’s real. 41 people got it and 3 entered their password. I’ll remove it from every inbox and sign those 3 people out.
-
-Running “phishing-response”
-
-- 37 emails removed
-- 3 sessions reset
-
-**One more step needs you.** Disable a.demir@? They signed in from an unknown country.
-
-ApproveDeny
-
-AI analysts
-
-## An AI analyst for every kind of alert.
-
-Agents investigate the way your best analyst would, using the tools you already have. Your team only steps in when it matters.
-
-Agent
-
-### Phishing triage
-
-Goal
-
-Check every reported email. If it’s malicious, remove it everywhere and protect anyone who clicked.
-
-Uses
-
-Microsoft 365CrowdStrikeOktaSlack
-
-Reported: “Q3 invoice overdue”
-
-- Fake Microsoft login page behind the link
-- 41 people received it, 3 entered a password
-- Email removed from 37 inboxes, 3 sessions reset
-
-Malicious · containedClosed in 3m 12s
-
-Workflows
-
-## Predictable workflows when you need them.
+## Predictable when you need it.
 
 Known threats run the same way every time. New ones go to an AI agent. Anything big waits for a person.
 
-Trigger **Phishing report received**
-
-AI analyst **Check the email** malicious · 97% sure
-
-Action **Remove email**
-
-Action **Block sender**
-
-Action **Reset sessions**
-
-Needs a person **Disable a.demir@?** ApproveDeny
-
-Done **Close case and notify**
-
-Every team
+1. Starts **A phishing report arrives** From a person or a tool
+2. AI analyst **Checks the email** Links, attachments, sender
+3. Together **Remove, block, sign out** Every affected inbox at once
+4. A person **Disable the account?** One click, in Slack or here
+5. Ends **Case closed and reported** With every step on record
 
 ## Not only security. Every team.
 
-The same workflows and AI agents automate work across the whole company.
-
-01
+The same workflows and agents take routine work off the whole company.
 
 ### IT
-
-Requests and access resolved without the ticket queue.
 
 - Triage and route helpdesk tickets
 - Provision app access on approval
 - Flag SLA breaches early
 
-02
-
 ### Finance
-
-A faster close, with every approval on record.
 
 - Match invoices and route approvals
 - Turn purchase requests into orders
 - Check expenses against policy
 
-03
-
 ### RevOps
-
-Clean pipeline data and fewer missed renewals.
 
 - Enrich and route inbound leads
 - Approve discounts through deal desk
 - Flag accounts at renewal risk
 
-04
-
 ### People
-
-Every joiner, mover and leaver handled end to end.
 
 - Onboard new hires across systems
 - Offboard leavers on schedule
 - Chase overdue training sign-offs
 
-05
-
-### Legal & Compliance
-
-Contracts, privacy requests and evidence without the chasing.
+### Legal and compliance
 
 - Generate and send NDAs
 - Fulfil data subject requests
 - Collect audit evidence continuously
 
-06
-
 ### Engineering
-
-Alerts, issues and dependency checks handled for you.
 
 - Manage issues from Slack
 - Scan dependencies for vulnerabilities
 - Restart failing services from alerts
 
-07
-
 ### Infrastructure
-
-Cloud kept tidy, healthy and under budget.
 
 - Delete idle virtual machines
 - Fix untagged cloud resources
 - Remediate high CPU alerts
 
-08
-
-### Product & Support
-
-Close the loop between customers and product.
+### Product and support
 
 - Route product feedback to Slack
 - Bridge support chat and Slack
 - Self-serve workspace access requests
 
-Cases
-
 ## Cases that write themselves.
 
-When something real happens, the agent writes up the whole story: what happened, who was affected, and what to do next.
+What happened, who was affected and what to do next, ready before you open it.
 
-Cases / **CASE-2291** High
+High
 
 ### Phishing led to a hidden email-forwarding rule
 
-In progress3 usersFinanceM365
-
 - **What**: A fake Microsoft login page stole 3 passwords.
 - **Who**: 3 people in Finance.
-- **When**: Today, 09:14 – 09:22.
-- **How**: The attacker added a rule forwarding invoices outside.
+- **When**: Today, 09:14 to 09:22.
+- **How**: The attacker added a rule that forwarded invoices outside.
+- **Now**: All 3 signed out. The rule is gone.
 
-| User | Action | Status |
-| --- | --- | --- |
-| a.demir@ | Sign out, remove rule | Done |
-| b.aksoy@ | Sign out | Done |
-| c.ilhan@ | Sign out | Done |
+#### Next steps
 
-Case copilot
-
-Suggested next steps
-
-- Remove the forwarding rule
 - Reset 3 passwords
 - Warn the Finance team
+- Check last week’s invoices
 
 Did anyone else click?
 
 Two more people opened it, but neither typed a password.
 
-Coding agents
+## Build it by describing it.
 
-## Drive AutoSecOps from your coding agent.
+Tell your coding agent what the playbook should do. It builds and runs it through AutoSecOps MCP.
 
-Describe a playbook in plain English. Your coding agent builds and runs it through AutoSecOps MCP.
-
-Claude Code
-
-Microsoft Copilot
-
-Codex
-
-AutoSecOps MCP
-
-Why AutoSecOps
+- Claude Code
+- Codex
+- Microsoft Copilot
 
 ## Six reasons to choose AutoSecOps
-
-01 · Coverage
 
 ### No alert waits until morning
 
 Your team cannot read thousands of alerts a day, and night alerts sit until someone logs in. AutoSecOps triages every alert as it arrives, gathers the evidence and writes a verdict. Your analysts start with a case, not a queue.
+
+Coverage in detail
 
 - Every alert triaged: SIEM, EDR, email, identity, cloud
 - Duplicates removed, indicators of compromise extracted and enriched
@@ -266,11 +163,11 @@ Your team cannot read thousands of alerts a day, and night alerts sit until some
 - Case copilot and workspace chat beside every case
 - Skill packs for hunting, detection rules and incident response
 
-02 · Human approval
-
 ### The AI proposes. Your people make the call.
 
 Nobody wants software disabling accounts on its own. AutoSecOps runs lookups and enrichment without waiting, and holds anything serious, such as disabling an account or isolating a laptop, until a person says yes. You set which actions need approval.
+
+Human approval in detail
 
 - Read-only lookups and enrichment run without waiting
 - See each action's arguments, then approve, edit or reject
@@ -278,22 +175,22 @@ Nobody wants software disabling accounts on its own. AutoSecOps runs lookups and
 - Recommendation-only mode before any automation goes live
 - Watchtower shows what coding agents call over MCP
 
-03 · AI safety
-
 ### A hidden instruction in an alert cannot steer it
 
 In June 2025 a single email hijacked an AI assistant (EchoLeak). Attackers now hide orders to the AI inside their emails. AutoSecOps treats those as part of the attack: its agents use only the tools you allow, and any change still goes to a person.
+
+AI safety in detail
 
 - Agents can call only the tools you allow
 - Isolated sandbox with no internet access by default
 - AI keys stay outside the sandbox; token budget per agent
 - Mapped to OWASP Top 10, LLM and Agentic Top 10
 
-04 · Speed
-
 ### New tools and playbooks in minutes, not weeks
 
 Connecting a new tool used to mean API documents, code and testing. A new playbook, a written response plan, needed a developer. With AutoSecOps you pick an integration and enter a key, then draw the playbook or describe it in plain words.
+
+Speed in detail
 
 - 2,000+ integrations across SIEM, EDR, identity, cloud and chat
 - Drag-and-drop builder, or describe the playbook in chat
@@ -301,11 +198,11 @@ Connecting a new tool used to mean API documents, code and testing. A new playbo
 - Locked versions, checks before publishing, one-step rollback
 - Your own Python actions, synced from GitHub, GitLab or Bitbucket
 
-05 · Audit
-
 ### When the auditor asks, the answer is already written
 
 KVKK (Turkish data protection law), BDDK (the Turkish banking regulator) and Cybersecurity Law No. 7545 want proof of response, and so do DORA and NIS2 in the EU. AutoSecOps records who proposed, who approved and when, in the case itself.
+
+Audit in detail
 
 - Proposing agent, approver and timestamp in every case
 - Every action in the audit log, with audit webhooks
@@ -313,11 +210,11 @@ KVKK (Turkish data protection law), BDDK (the Turkish banking regulator) and Cyb
 - Single sign-on, SCIM, custom roles and IP allowlists
 - Encrypted secrets with masking and external vaults
 
-06 · Your infrastructure
-
 ### Your alerts and prompts can stay in your building
 
 Many banks and public bodies cannot send logs to someone else's cloud. Deploy AutoSecOps on-premises with a local AI model, and no logs, events or prompts leave your network. Choose a cloud AI provider instead, and prompts go to that provider.
+
+Your infrastructure in detail
 
 - One server in minutes, or Kubernetes via Helm
 - Fully air-gapped, with the license checked offline
@@ -325,18 +222,32 @@ Many banks and public bodies cannot send logs to someone else's cloud. Deploy Au
 - Tunnels reach internal systems with short-lived access
 - First-party EDR, NDR and SIEM sensors if you have none
 
-Before and after
-
 ## From weeks to minutes
 
-| What | Before | With AutoSecOps |
+| What changes | Before | With AutoSecOps |
 | --- | --- | --- |
 | Connect a new tool | Weeks of API documents, code and testing | Minutes: pick an integration, enter your key |
 | New playbook | Weeks: a developer writes and deploys a script | Minutes: drag and drop, or describe it |
 | Night alert | Waits until morning unless someone is on call | Investigated at once, case and summary ready |
 | Audit evidence | Days, gathered from emails and tickets | Ready: who, what and when, in the case |
 
-Straight talk
+## A pilot on your own alerts
+
+### Pick the alerts
+
+Together we choose your most frequent alerts, their sources and responses, and write the success criteria.
+
+### Install and connect
+
+We install AutoSecOps on your infrastructure and connect your SIEM, EDR and identity tools.
+
+### Recommend first
+
+The first playbooks run in recommendation-only mode. We measure before and after with your own alerts.
+
+### Switch on automation
+
+We set the approval rules with you and deliver the results in a report ready for management.
 
 ## What AutoSecOps will not do
 
@@ -356,37 +267,7 @@ Your SIEM, EDR and identity tools stay in place. AutoSecOps works alongside them
 
 Data stays on your network only with on-premises deployment and a local model. A cloud AI provider receives the prompts sent to it.
 
-How you start
-
-## A pilot on your own alerts
-
-1
-
-### Pick the alerts
-
-Together we choose your most frequent alerts, their sources and responses, and write the success criteria.
-
-2
-
-### Install and connect
-
-We install AutoSecOps on your infrastructure and connect your SIEM, EDR and identity tools.
-
-3
-
-### Recommend first
-
-The first playbooks run in recommendation-only mode. We measure before and after with your own alerts.
-
-4
-
-### Switch on automation
-
-We set the approval rules with you and deliver the results in a report ready for management.
-
-Questions buyers ask
-
-## Questions about AutoSecOps
+## Straight answers about AutoSecOps
 
 ### What exactly is AutoSecOps?
 
@@ -396,7 +277,7 @@ AutoSecOps is an agentic SOC and agentic SecOps platform from Singularity. AI an
 
 An agentic SOC is a security operations center where AI agents do the investigating. They open every alert, gather the evidence and write the case, while people keep the critical decisions. Agentic SecOps is the same idea applied to all security operations work.
 
-### Can we run it on-premises, or fully air‑gapped?
+### Can we run it on-premises, or fully air-gapped?
 
 Yes. AutoSecOps runs in a managed cloud, on your own servers or fully air-gapped, with no internet connection and the license checked offline. With on-premises deployment and a local model, such as the Singularity Foundation Models, no logs, events or prompts leave your network.
 
@@ -412,7 +293,9 @@ AutoSecOps is built for that attack. Its agents can call only the tools you allo
 
 No. AutoSecOps works alongside the security tools you already own, reading from them and acting through 2,000+ integrations. Your tools keep raising alerts; AutoSecOps investigates them. If you have no tools yet, Singularity's own EDR, NDR and SIEM sensors can cover the gap.
 
-**Every feature of AutoSecOps** The full list for your evaluation team: 48 capabilities in 8 groups.
+## Every feature of AutoSecOps
+
+For your evaluation team: 48 capabilities in 8 groups.
 
 ### Alert triage
 
@@ -492,44 +375,15 @@ No. AutoSecOps works alongside the security tools you already own, reading from 
 - **Access control**: Single sign-on, SCIM, custom roles, IP allowlists and a full audit log
 - **Evidence for**: KVKK (Turkish data protection), BDDK (banking regulator) and Law No. 7545
 - **Data**: Platform and AI stay on your network with on-premises deployment and a local model
-
-Built for
-
-- Security operations teams
-- CISOs and IT managers
-- Banks and fintech
-- Defense and government
-- Factories and utilities
-- IT, finance and people teams
-
-Works with
-
-- CrowdStrike
-- SentinelOne
-- Splunk
-- Microsoft Sentinel
-- Palo Alto
-- Okta
-- Microsoft 365
-- Slack
-- 2,000+ more
-
-Book a demo
+- **Built for**: Security operations teams, CISOs and IT managers, Banks and fintech, Defense and government, Factories and utilities, IT, finance and people teams
+- **Works with**: CrowdStrike, SentinelOne, Splunk, Microsoft Sentinel, Palo Alto, Okta, Microsoft 365, Slack, 2,000+ more
 
 ## See AutoSecOps on your own alerts
 
 Start with a pilot in your environment. We measure before and after together, with your own alerts and your own approval rules.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [Request the technical brief](mailto:anil@singularityrd.com?subject=AutoSecOps%20technical%20brief)
+[Book a demo](https://calendly.com/anill-yagiz/singularity)
 
 Architecture, deployment and integration details are shared under NDA.
 
-Next02 / 07
-
-## AIDR
-
-Security for AI
-
-AIDR masks customer data before it reaches ChatGPT and stops AI agents before a harmful action runs. Every decision is made on your machines and logged.
-
-Learn more →
+Next **AIDR** AI agent securityMeet AIDR

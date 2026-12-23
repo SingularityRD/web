@@ -4,15 +4,13 @@ description: "An agentic SOC lets AI agents investigate every alert while people
 url: https://www.singularityrd.com/agentic-soc.html
 ---
 
-[← Singularity](https://www.singularityrd.com/index.html)
-
-Agentic SecOps · guide
-
 # What is an agentic SOC?
 
 An agentic SOC is a security operations center where AI agents do the investigating and people keep the critical decisions.
 
-THE SHORT VERSION
+Agentic SecOps · guide
+
+The short version
 
 Agents open every alert and write the case. People approve what is hard to undo. In a sovereign setup, the AI model runs inside your own network too.
 
@@ -88,4 +86,18 @@ It has to be designed for that. Agents should call only the tools you allow, run
 
 A sovereign SOC is one the organization fully controls: its data, its AI model and its off switch all stay under its own authority, with no foreign cloud in the loop.
 
-[See AutoSecOps ›](https://www.singularityrd.com/autosecops.html)
+[See AutoSecOps](https://www.singularityrd.com/autosecops.html)
+
+## Keep going.
+
+Product
+
+### AutoSecOps
+
+The agentic SOC that investigates every alert.
+
+Guide
+
+### How to secure AI coding agents
+
+Real risks, five layers of control and a checklist.

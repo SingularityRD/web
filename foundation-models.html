@@ -1,474 +1,327 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cybersecurity AI model, air-gapped | Singularity Models</title>
 <meta name="description" content="Singularity Cyber is an AI model for cybersecurity, trained from scratch. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities." />
 <link rel="canonical" href="https://www.singularityrd.com/foundation-models.html" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="author" content="Singularity Research and Development Inc." />
-<meta name="theme-color" content="#070707" />
+<meta name="theme-color" content="#030b16" />
 <meta name="color-scheme" content="dark" />
-
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Singularity" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://www.singularityrd.com/foundation-models.html" />
-<meta property="og:title" content="Singularity Foundation Models — Our own cybersecurity AI model" />
+<meta property="og:title" content="Singularity Foundation Models: Our own cybersecurity AI model" />
 <meta property="og:description" content="Singularity Cyber is an AI model for cybersecurity, trained from scratch. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Singularity Foundation Models — Our own cybersecurity AI model" />
+<meta name="twitter:title" content="Singularity Foundation Models: Our own cybersecurity AI model" />
 <meta name="twitter:description" content="Singularity Cyber is an AI model for cybersecurity, trained from scratch. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities." />
 <meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
-
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="assets/mark.svg" />
-<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="home.css" />
-<link rel="stylesheet" href="product.css" />
-<link rel="stylesheet" href="reel.css" />
-
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.singularityrd.com/foundation-models.html",
+   "url": "https://www.singularityrd.com/foundation-models.html",
+   "name": "Cybersecurity AI model, air-gapped | Singularity Models",
+   "description": "Singularity Cyber is an AI model for cybersecurity, trained from scratch. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://www.singularityrd.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://www.singularityrd.com/foundation-models.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.singularityrd.com/foundation-models.html#product"
+   },
+   "primaryImageOfPage": "https://www.singularityrd.com/assets/og-v4.jpg"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.singularityrd.com/foundation-models.html#breadcrumb",
+   "itemListElement": [
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.singularityrd.com/foundation-models.html#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Singularity",
-          "item": "https://www.singularityrd.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Products",
-          "item": "https://www.singularityrd.com/#products"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Singularity Foundation Models",
-          "item": "https://www.singularityrd.com/foundation-models.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://www.singularityrd.com/foundation-models.html#product",
-      "name": "Singularity Foundation Models",
-      "description": "We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.",
-      "url": "https://www.singularityrd.com/foundation-models.html",
-      "applicationCategory": "Artificial intelligence model",
-      "featureList": [
-        "Internal penetration tests on your own network",
-        "Finds vulnerabilities before attackers do",
-        "Reproduces real vulnerabilities, not only detects them",
-        "Triage of security operations center (SOC) alerts",
-        "Built for SOC teams, pentest teams and managed security providers",
-        "In-house assistant for documents and correspondence",
-        "Analysis work that stays inside your network",
-        "Software and coding work",
-        "Built for banks, holding companies and public bodies",
-        "Offense-grade, built for the hardest, most hardened targets",
-        "Only for approved government and defense institutions",
-        "Available only under contract, after an approval process",
-        "Used only with a full audit trail",
-        "AutoSecOps: AI analysts that investigate security alerts",
-        "AIDR: keeps data out of AI tools, stops risky agents",
-        "IT Ops: AI on-call with root cause, approved fix and rollback",
-        "Breakpoint: AI penetration testing that finds, proves and fixes flaws",
-        "Each product can run on the models inside your network",
-        "In your own cloud or your own datacenter",
-        "Fully air-gapped, with no internet connection",
-        "On hardware you own",
-        "Sized to fit in your own server racks",
-        "Compact versions alongside the flagship model",
-        "Hardware sized together with your team",
-        "Prompts, files and outputs never leave your network",
-        "Zero data retention",
-        "Cannot be shut off remotely by anyone",
-        "Access independent of any other vendor or government",
-        "Singularity’s own models, not another vendor’s API underneath",
-        "Weights owned by Singularity, installed and auditable on site"
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.singularityrd.com/#organization",
-        "name": "Singularity Research and Development Inc.",
-        "url": "https://www.singularityrd.com/"
-      }
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.singularityrd.com/#products"
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://www.singularityrd.com/foundation-models.html#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What are the Singularity Foundation Models, exactly?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can they really run fully air-gapped, inside our own datacenter?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The Singularity Foundation Models run on hardware you own, in your cloud, your datacenter or a fully air-gapped site with no internet connection. They are sized to fit in your own server racks, and we size the hardware with your team."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who controls the model once it is installed?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You do. The Singularity Foundation Models run in your building, retain no data, and cannot be shut off remotely by anyone. The weights are installed and auditable on site. Frontier Cyber adds a contract, an approval process and a full audit trail."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How good is it next to the big cloud models?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why not sign a contract with a cloud AI provider instead?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Singularity Foundation Models",
+     "item": "https://www.singularityrd.com/foundation-models.html"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://www.singularityrd.com/foundation-models.html#product",
+   "name": "Singularity Foundation Models",
+   "description": "We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.",
+   "url": "https://www.singularityrd.com/foundation-models.html",
+   "applicationCategory": "Artificial intelligence model",
+   "featureList": [
+    "Internal penetration tests on your own network",
+    "Finds vulnerabilities before attackers do",
+    "Reproduces real vulnerabilities, not only detects them",
+    "Triage of security operations center (SOC) alerts",
+    "Built for SOC teams, pentest teams and managed security providers",
+    "In-house assistant for documents and correspondence",
+    "Analysis work that stays inside your network",
+    "Software and coding work",
+    "Built for banks, holding companies and public bodies",
+    "Offense-grade, built for the hardest, most hardened targets",
+    "Only for approved government and defense institutions",
+    "Available only under contract, after an approval process",
+    "Used only with a full audit trail",
+    "AutoSecOps: AI analysts that investigate security alerts",
+    "AIDR: keeps data out of AI tools, stops risky agents",
+    "IT Ops: AI on-call with root cause, approved fix and rollback",
+    "Breakpoint: AI penetration testing that finds, proves and fixes flaws",
+    "Each product can run on the models inside your network",
+    "In your own cloud or your own datacenter",
+    "Fully air-gapped, with no internet connection",
+    "On hardware you own",
+    "Sized to fit in your own server racks",
+    "Compact versions alongside the flagship model",
+    "Hardware sized together with your team",
+    "Prompts, files and outputs never leave your network",
+    "Zero data retention",
+    "Cannot be shut off remotely by anyone",
+    "Access independent of any other vendor or government",
+    "Singularity’s own models, not another vendor’s API underneath",
+    "Weights owned by Singularity, installed and auditable on site"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/foundation-models.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the Singularity Foundation Models, exactly?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can they really run fully air-gapped, inside our own datacenter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Singularity Foundation Models run on hardware you own, in your cloud, your datacenter or a fully air-gapped site with no internet connection. They are sized to fit in your own server racks, and we size the hardware with your team."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who controls the model once it is installed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You do. The Singularity Foundation Models run in your building, retain no data, and cannot be shut off remotely by anyone. The weights are installed and auditable on site. Frontier Cyber adds a contract, an approval process and a full audit trail."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How good is it next to the big cloud models?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why not sign a contract with a cloud AI provider instead?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body id="top" class="home product-page" style="--pa: var(--b)">
+<body data-scene="model" data-next="soc">
 
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html" aria-current="page"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html" aria-current="page">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
+<!-- /nav -->
 
-<main>
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas><div class="call" id="pcall" data-say="[[&quot;Are we exposed?&quot;,&quot;Nobody may send this to a cloud&quot;],[&quot;Answered inside&quot;,&quot;No data left the building&quot;]]" aria-hidden="true"><b></b><span></span></div></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="index.html#products">Products</a><i>/</i><span aria-current="page">Singularity Foundation Models</span></nav>
+    <h1><span>Singularity Foundation Models: Our own cybersecurity AI model<i class="sr">.</i></span> Frontier AI that runs inside your walls.</h1>
+    <p class="lede">We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="pill" href="#story">Watch it happen</a></div>
+  </section>
+  <section class="pin" id="story" style="--len:570" aria-labelledby="scene-h">
+    <div class="stick acts">
+      <article><div class="in"><h2 id="scene-h">A critical flaw, announced on Monday</h2><p class="set">A ministry, 09:00. A critical flaw is published in software that runs across its internal network. Leadership wants to know by evening: are we exposed?</p></div></article>
+      <article><div class="in"><time>09:00</time><dl><div class="off"><dt>Without the models</dt><dd>Rules forbid sending internal code or logs to a foreign cloud. The AI tools stay closed.</dd></div><div class="with"><dt>With the models</dt><dd>Singularity Cyber, on the ministry's own servers, reads the internal code. Nothing leaves the network.</dd></div></dl></div></article>
+      <article><div class="in"><time>11:00</time><dl><div class="off"><dt>Without the models</dt><dd>Two engineers read code by hand. Meanwhile the alert queue keeps growing.</dd></div><div class="with"><dt>With the models</dt><dd>The model reproduces the flaw on internal systems and shows which ones are exposed.</dd></div></dl></div></article>
+      <article><div class="in"><time>14:00</time><dl><div class="off"><dt>Without the models</dt><dd>The strongest cyber model is open only to approved institutions in another country.</dd></div><div class="with"><dt>With the models</dt><dd>Singularity General turns the findings and internal documents into a briefing for leadership.</dd></div></dl></div></article>
+      <article><div class="in"><time>18:00</time><dl><div class="off"><dt>Without the models</dt><dd>Leadership gets a best guess. Attackers who automate exploitation do not wait.</dd></div><div class="with"><dt>With the models</dt><dd>Exposed systems are patched first. Prompts, files and outputs never left the building.</dd></div></dl></div></article>
+      <article class="last"><div class="in"><dl><div class="off"><dt>Without the models</dt><dd><h3>Exposure still unknown, and the data problem unsolved.</h3></dd></div><div class="with"><dt>With the models</dt><dd><h3>Exposure known by noon. No data left the building.</h3></dd></div></dl></div></article>
+      <ol id="times" aria-hidden="true"><li>09:00</li><li>11:00</li><li>14:00</li><li>18:00</li><li>The end</li></ol>
+    </div>
+  </section>
+</div>
 
-<!-- ── The promise ──────────────────────────────────────────────── -->
-<section class="p-hero">
-  <div class="p-hero-art paint" data-cam style="--shift: 17%"><canvas data-art="model" width="1600" height="760" aria-hidden="true"></canvas></div>
-  <div class="shell p-hero-inner">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i aria-hidden="true">/</i><a href="index.html#products">Products</a><i aria-hidden="true">/</i><span aria-current="page">Singularity Foundation Models</span></nav>
-    <p class="p-name is-long" aria-hidden="true">Singularity Foundation Models</p>
-    <p class="p-kicker"><i></i>Singularity Foundation Models · Our own cybersecurity AI model</p>
-    <h1 class="p-title">Frontier AI that runs inside your walls.</h1>
-    <p class="p-lede">We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="#story">See the difference</a>
+<section class="sec night" id="live" data-tone="dark" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="head"><h2 id="live-h">Ask it what you could never ask the cloud.</h2><p>Three jobs with data that is not allowed to leave the building.</p></div>
+    <div class="live">
+      <div class="runs" role="tablist" aria-label="Situations"><button role="tab" id="t0" aria-controls="r0" aria-selected="true"><b>Are we exposed?</b><span>A critical flaw, made public today</span></button><button role="tab" id="t1" aria-controls="r1" aria-selected="false" tabindex="-1"><b>Brief the minister</b><span>One page, from forty documents</span></button><button role="tab" id="t2" aria-controls="r2" aria-selected="false" tabindex="-1"><b>Pull the plug</b><span>What if the internet goes away?</span></button></div>
+      <div class="win"><p>Singularity Foundation Models, an example</p>
+        <div class="run" role="tabpanel" id="r0" aria-labelledby="t0"><ol><li><i>You ask</i> <span>“Does this flaw affect our internal software?”</span> <em class="tag " style="font-style:normal">Asked</em></li><li><i>Cyber reads</i> <span>The internal code, on your own servers</span> <em class="tag " style="font-style:normal">Inside</em></li><li><i>Cyber proves</i> <span>It reproduces the flaw on your test systems</span> <em class="tag bad" style="font-style:normal">Exposed</em></li><li><i>Cyber lists</i> <span>The systems to patch first</span> <em class="tag ok" style="font-style:normal">Ready</em></li></ol><p class="end">Exposure known by noon. No code left the network.</p></div>
+        <div class="run" role="tabpanel" id="r1" aria-labelledby="t1" hidden><ol><li><i>You ask</i> <span>“Turn these findings into a one-page briefing”</span> <em class="tag " style="font-style:normal">Asked</em></li><li><i>General reads</i> <span>Your internal documents, where they already are</span> <em class="tag " style="font-style:normal">Inside</em></li><li><i>General writes</i> <span>A clear page, in your own format</span> <em class="tag ok" style="font-style:normal">Drafted</em></li><li><i>You decide</i> <span>Edit it, sign it, send it</span> <em class="tag ask" style="font-style:normal">Your call</em></li></ol><p class="end">The draft was written in the room it was meant for.</p></div>
+        <div class="run" role="tabpanel" id="r2" aria-labelledby="t2" hidden><ol><li><i>Internet</i> <span>Disconnected</span> <em class="tag ask" style="font-style:normal">Offline</em></li><li><i>The model</i> <span>Still answering, on your own hardware</span> <em class="tag ok" style="font-style:normal">Running</em></li><li><i>The maker</i> <span>Cannot switch it off from outside</span> <em class="tag ok" style="font-style:normal">No switch</em></li><li><i>Your products</i> <span>AutoSecOps, AIDR, IT Ops and Breakpoint keep working on it</span> <em class="tag ok" style="font-style:normal">Running</em></li></ol><p class="end">Your AI is there on the day you need it most.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ── The scene: one incident, told twice ──────────────────────── -->
-<section class="wrap sec" id="story" aria-labelledby="scene-h">
-  <p class="sec-tag">The same hours, twice</p>
-  <h2 class="sec-title" id="scene-h">A critical flaw, announced on Monday</h2>
-  <p class="sec-sub">A ministry, 09:00. A critical flaw is published in software that runs across its internal network. Leadership wants to know by evening: are we exposed?</p>
-  <table class="p-scene">
-    <thead><tr><th scope="col"><span class="sr">Time</span></th><th scope="col">Without the models</th><th scope="col">With the models</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">09:00</th><td data-k="Without the models">Rules forbid sending internal code or logs to a foreign cloud. The AI tools stay closed.</td><td data-k="With the models">Singularity Cyber, on the ministry's own servers, reads the internal code. Nothing leaves the network.</td></tr>
-      <tr><th scope="row">11:00</th><td data-k="Without the models">Two engineers read code by hand. Meanwhile the alert queue keeps growing.</td><td data-k="With the models">The model reproduces the flaw on internal systems and shows which ones are exposed.</td></tr>
-      <tr><th scope="row">14:00</th><td data-k="Without the models">The strongest cyber model is open only to approved institutions in another country.</td><td data-k="With the models">Singularity General turns the findings and internal documents into a briefing for leadership.</td></tr>
-      <tr><th scope="row">18:00</th><td data-k="Without the models">Leadership gets a best guess. Attackers who automate exploitation do not wait.</td><td data-k="With the models">Exposed systems are patched first. Prompts, files and outputs never left the building.</td></tr>
-      <tr class="ps-end"><th scope="row">How it ends</th><td data-k="Without the models">Exposure still unknown, and the data problem unsolved.</td><td data-k="With the models">Exposure known by noon. No data left the building.</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── The case, chapter by chapter ─────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="case-h">
-  <p class="sec-tag">Why the models</p>
-  <h2 class="sec-title" id="case-h">Six reasons to choose the models</h2>
-  <div class="p-chs">
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">01 · Your data</p>
-        <h3>Use frontier AI on data that cannot leave</h3>
-        <p>Banks, ministries and defense bodies often cannot send data to a foreign cloud, and frontier models are served only from their makers' clouds. Our models install on hardware you own, so your most sensitive data finally gets frontier AI.</p>
-      </div>
-      <ul class="p-ch-r"><li>Your cloud, your datacenter or fully air-gapped</li><li>Prompts, files and outputs never leave your network</li><li>Zero data retention</li><li>Sized to fit in your own server racks</li><li>Compact versions alongside the flagship model</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">02 · Independence</p>
-        <h3>Nobody outside your building can switch it off</h3>
-        <p>A model served from abroad can be cut off by its maker or by another government's rules, and every product built on it stops the same day. Ours runs in your building. Access depends on no other vendor or government.</p>
-      </div>
-      <ul class="p-ch-r"><li>Cannot be shut off remotely by anyone</li><li>Trained from scratch, not another vendor's API underneath</li><li>Weights installed and auditable on site</li><li>Works with no internet connection at all</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">03 · Singularity Cyber</p>
-        <h3>Find the holes in your network before attackers do</h3>
-        <p>Attackers already use AI to find and exploit weaknesses. Singularity Cyber gives your team the same reach inside your own network. It runs internal penetration tests, authorized simulated attacks, and reproduces real vulnerabilities instead of only flagging them.</p>
-      </div>
-      <ul class="p-ch-r"><li>99.2 on CyberGym, by our internal measurement</li><li>Internal penetration tests on your own network</li><li>Reproduces real vulnerabilities, not only detects them</li><li>Triage of security operations center (SOC) alerts</li><li>Built for SOC teams, pentest teams and managed security providers</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">04 · Singularity General</p>
-        <h3>An in-house assistant for every desk</h3>
-        <p>Staff who cannot paste documents into a public chatbot still need help with letters, analysis and code. Singularity General does that work inside your network, at a level we estimate ahead of several paid cloud models.</p>
-      </div>
-      <ul class="p-ch-r"><li>Documents and correspondence, drafted in-house</li><li>Analysis work that stays inside your network</li><li>Software and coding work</li><li>Estimated 44 on the Artificial Analysis Index v5 scale</li><li>Built for banks, holding companies and public bodies</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">05 · Products</p>
-        <h3>Security products that run on the same model</h3>
-        <p>A model alone does not run your security operations. Singularity's AI products can run on these models on your own hardware, so the whole stack, from alert triage to penetration testing, stays inside your network.</p>
-      </div>
-      <ul class="p-ch-r"><li>AutoSecOps: AI analysts that investigate security alerts</li><li>AIDR: keeps data out of AI tools, stops risky agents</li><li>IT Ops: AI on-call with root cause, approved fix, rollback</li><li>Breakpoint: finds, proves and fixes vulnerabilities</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">06 · Frontier Cyber</p>
-        <h3>Offense-grade capability, under contract and full audit</h3>
-        <p>Some national missions need a model that can reach the hardest, most hardened targets. Frontier Cyber is built for that. It is sold only to approved government and defense institutions, after an approval process, with every use on record.</p>
-      </div>
-      <ul class="p-ch-r"><li>Only for approved government and defense institutions</li><li>Available only under contract, after an approval process</li><li>Used only with a full audit trail</li></ul>
-    </article>
+<section class="sec white" data-tone="white" aria-labelledby="case-h">
+  <div class="wrap why">
+    <div><h2 id="case-h">Six reasons to choose the models</h2><canvas id="c-light" aria-hidden="true"></canvas></div>
+    <div>
+      <article class="rise"><h3>Use frontier AI on data that cannot leave</h3><p>Banks, ministries and defense bodies often cannot send data to a foreign cloud, and frontier models are served only from their makers' clouds. Our models install on hardware you own, so your most sensitive data finally gets frontier AI.</p><details class="more"><summary>Your data in detail</summary><ul class="ticksl"><li>Your cloud, your datacenter or fully air-gapped</li><li>Prompts, files and outputs never leave your network</li><li>Zero data retention</li><li>Sized to fit in your own server racks</li><li>Compact versions alongside the flagship model</li></ul></details></article>
+      <article class="rise"><h3>Nobody outside your building can switch it off</h3><p>A model served from abroad can be cut off by its maker or by another government's rules, and every product built on it stops the same day. Ours runs in your building. Access depends on no other vendor or government.</p><details class="more"><summary>Independence in detail</summary><ul class="ticksl"><li>Cannot be shut off remotely by anyone</li><li>Trained from scratch, not another vendor's API underneath</li><li>Weights installed and auditable on site</li><li>Works with no internet connection at all</li></ul></details></article>
+      <article class="rise"><h3>Find the holes in your network before attackers do</h3><p>Attackers already use AI to find and exploit weaknesses. Singularity Cyber gives your team the same reach inside your own network. It runs internal penetration tests, authorized simulated attacks, and reproduces real vulnerabilities instead of only flagging them.</p><details class="more"><summary>Singularity Cyber in detail</summary><ul class="ticksl"><li>99.2 on CyberGym, by our internal measurement</li><li>Internal penetration tests on your own network</li><li>Reproduces real vulnerabilities, not only detects them</li><li>Triage of security operations center (SOC) alerts</li><li>Built for SOC teams, pentest teams and managed security providers</li></ul></details></article>
+      <article class="rise"><h3>An in-house assistant for every desk</h3><p>Staff who cannot paste documents into a public chatbot still need help with letters, analysis and code. Singularity General does that work inside your network, at a level we estimate ahead of several paid cloud models.</p><details class="more"><summary>Singularity General in detail</summary><ul class="ticksl"><li>Documents and correspondence, drafted in-house</li><li>Analysis work that stays inside your network</li><li>Software and coding work</li><li>Estimated 44 on the Artificial Analysis Index v5 scale</li><li>Built for banks, holding companies and public bodies</li></ul></details></article>
+      <article class="rise"><h3>Security products that run on the same model</h3><p>A model alone does not run your security operations. Singularity's AI products can run on these models on your own hardware, so the whole stack, from alert triage to penetration testing, stays inside your network.</p><details class="more"><summary>Products in detail</summary><ul class="ticksl"><li>AutoSecOps: AI analysts that investigate security alerts</li><li>AIDR: keeps data out of AI tools, stops risky agents</li><li>IT Ops: AI on-call with root cause, approved fix, rollback</li><li>Breakpoint: finds, proves and fixes vulnerabilities</li></ul></details></article>
+      <article class="rise"><h3>Offense-grade capability, under contract and full audit</h3><p>Some national missions need a model that can reach the hardest, most hardened targets. Frontier Cyber is built for that. It is sold only to approved government and defense institutions, after an approval process, with every use on record.</p><details class="more"><summary>Frontier Cyber in detail</summary><ul class="ticksl"><li>Only for approved government and defense institutions</li><li>Available only under contract, after an approval process</li><li>Used only with a full audit trail</li></ul></details></article>
+    </div>
   </div>
 </section>
 
-<!-- ── Before and after ─────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="shift-h">
-  <p class="sec-tag">Before and after</p>
-  <h2 class="sec-title" id="shift-h">Frontier AI, moved inside</h2>
-  <table class="p-shift">
-    <thead><tr><th scope="col"><span class="sr">What</span></th><th scope="col">Before</th><th scope="col">With the models</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Where it runs</th><td data-k="Before">In the maker's cloud, often in another country</td><td data-k="With the models">On your own hardware, even fully air-gapped</td></tr>
-      <tr><th scope="row">Sensitive data</th><td data-k="Before">Kept away from AI, or sent abroad</td><td data-k="With the models">Used with AI, never leaves your network</td></tr>
-      <tr><th scope="row">Who can cut access</th><td data-k="Before">Another company or another government</td><td data-k="With the models">Nobody outside your building</td></tr>
-      <tr><th scope="row">Strongest cyber AI</th><td data-k="Before">Restricted to approved institutions elsewhere</td><td data-k="With the models">99.2 on CyberGym, inside your walls</td></tr>
-      <tr><th scope="row">What you can inspect</th><td data-k="Before">An API you cannot see into</td><td data-k="With the models">Weights installed and auditable on site</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── Where it stops ───────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="limits-h">
-  <p class="sec-tag">Straight talk</p>
-  <h2 class="sec-title" id="limits-h">What the models will not do</h2>
-  <div class="p-limits" style="--n: 3">
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Top every general benchmark</h3><p>On general intelligence we estimate 44, behind GPT-6 Astra (52) and Claude Opus 5.5 (48). Our strength is cyber.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Claim outside verification yet</h3><p>99.2 on CyberGym is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Sell Frontier Cyber to anyone</h3><p>Frontier Cyber goes only to approved government and defense institutions, under contract and with a full audit trail.</p></article>
+<section class="sec shift" data-tone="cobalt" aria-labelledby="shift-h">
+  <div class="wrap">
+    <h2 id="shift-h">Frontier AI, moved inside</h2>
+    <table><thead><tr><th scope="col"><span class="sr">What changes</span></th><th scope="col">Before</th><th scope="col">With the models</th></tr></thead><tbody>
+      <tr class="rise"><th scope="row">Where it runs</th><td>In the maker's cloud, often in another country</td><td>On your own hardware, even fully air-gapped</td></tr>
+      <tr class="rise"><th scope="row">Sensitive data</th><td>Kept away from AI, or sent abroad</td><td>Used with AI, never leaves your network</td></tr>
+      <tr class="rise"><th scope="row">Who can cut access</th><td>Another company or another government</td><td>Nobody outside your building</td></tr>
+      <tr class="rise"><th scope="row">Strongest cyber AI</th><td>Restricted to approved institutions elsewhere</td><td>99.2 on CyberGym, inside your walls</td></tr>
+      <tr class="rise"><th scope="row">What you can inspect</th><td>An API you cannot see into</td><td>Weights installed and auditable on site</td></tr>
+    </tbody></table>
   </div>
 </section>
 
-<!-- ── How you start ────────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="pilot-h">
-  <p class="sec-tag">How you start</p>
-  <h2 class="sec-title" id="pilot-h">From our lab to your building</h2>
-  <ol class="p-steps" style="--n: 4">
-    <li><b>1</b><h3>Tell us the constraints</h3><p>Where the model has to run, in your cloud, your datacenter or air-gapped, and what it has to do.</p></li>
-    <li><b>2</b><h3>See it work</h3><p>We show the model working on your kind of problem.</p></li>
-    <li><b>3</b><h3>Size and install</h3><p>We size the hardware with your team and deploy the model on hardware you own.</p></li>
-    <li><b>4</b><h3>Put it to work</h3><p>Your teams and our AI products use it inside your network. Your data stays where it is.</p></li>
-  </ol>
-</section>
-
-<!-- ── The questions buyers ask ─────────────────────────────────── -->
-<section class="wrap sec" id="faq" aria-labelledby="faq-h">
-  <p class="sec-tag">Questions buyers ask</p>
-  <h2 class="sec-title" id="faq-h">Questions about the models</h2>
-  <div class="faq">
-    <details class="faq-item" open>
-      <summary><h3>What are the Singularity Foundation Models, exactly?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Can they really run fully air‑gapped, inside our own datacenter?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Yes. The Singularity Foundation Models run on hardware you own, in your cloud, your datacenter or a fully air-gapped site with no internet connection. They are sized to fit in your own server racks, and we size the hardware with your team.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Who controls the model once it is installed?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>You do. The Singularity Foundation Models run in your building, retain no data, and cannot be shut off remotely by anyone. The weights are installed and auditable on site. Frontier Cyber adds a contract, an approval process and a full audit trail.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>How good is it next to the big cloud models?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48).</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Why not sign a contract with a cloud AI provider instead?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off.</p>
-    </details>
+<section class="sec night" data-tone="dark" aria-labelledby="pilot-h">
+  <div class="wrap">
+    <h2 id="pilot-h">From our lab to your building</h2>
+    <ol class="steps" style="--n:4"><li class="rise"><h3>Tell us the constraints</h3><p>Where the model has to run, in your cloud, your datacenter or air-gapped, and what it has to do.</p></li><li class="rise"><h3>See it work</h3><p>We show the model working on your kind of problem.</p></li><li class="rise"><h3>Size and install</h3><p>We size the hardware with your team and deploy the model on hardware you own.</p></li><li class="rise"><h3>Put it to work</h3><p>Your teams and our AI products use it inside your network. Your data stays where it is.</p></li></ol>
+    <div class="lim"><h2 id="limits">What the models will not do</h2><ul><li><h3>Top every general benchmark</h3><p>On general intelligence we estimate 44, behind GPT-6 Astra (52) and Claude Opus 5.5 (48). Our strength is cyber.</p></li><li><h3>Claim outside verification yet</h3><p>99.2 on CyberGym is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model.</p></li><li><h3>Sell Frontier Cyber to anyone</h3><p>Frontier Cyber goes only to approved government and defense institutions, under contract and with a full audit trail.</p></li></ul></div>
   </div>
 </section>
 
-<!-- ── The full list, for the evaluation team ───────────────────── -->
-<section class="wrap sec" id="features" aria-labelledby="caps-h">
-  <details class="p-sheet">
-    <summary><span><b id="caps-h">Every feature of the models</b><small>The full list for your evaluation team: 30 capabilities in 6 groups.</small></span><i class="p-sheet-mark" aria-hidden="true"></i></summary>
-    <div class="p-sheet-in">
-      <div class="p-caps">
-        <article class="p-cap"><h3>Singularity Cyber</h3><ul><li>Internal penetration tests on your own network</li><li>Finds vulnerabilities before attackers do</li><li>Reproduces real vulnerabilities, not only detects them</li><li>Triage of security operations center (SOC) alerts</li><li>Built for SOC teams, pentest teams and managed security providers</li></ul></article>
-        <article class="p-cap"><h3>Singularity General</h3><ul><li>In-house assistant for documents and correspondence</li><li>Analysis work that stays inside your network</li><li>Software and coding work</li><li>Built for banks, holding companies and public bodies</li></ul></article>
-        <article class="p-cap"><h3>Frontier Cyber</h3><ul><li>Offense-grade, built for the hardest, most hardened targets</li><li>Only for approved government and defense institutions</li><li>Available only under contract, after an approval process</li><li>Used only with a full audit trail</li></ul></article>
-        <article class="p-cap"><h3>Powers our products</h3><ul><li>AutoSecOps: AI analysts that investigate security alerts</li><li>AIDR: keeps data out of AI tools, stops risky agents</li><li>IT Ops: AI on-call with root cause, approved fix and rollback</li><li>Breakpoint: AI penetration testing that finds, proves and fixes flaws</li><li>Each product can run on the models inside your network</li></ul></article>
-        <article class="p-cap"><h3>Where it runs</h3><ul><li>In your own cloud or your own datacenter</li><li>Fully air-gapped, with no internet connection</li><li>On hardware you own</li><li>Sized to fit in your own server racks</li><li>Compact versions alongside the flagship model</li><li>Hardware sized together with your team</li></ul></article>
-        <article class="p-cap"><h3>Control and data</h3><ul><li>Prompts, files and outputs never leave your network</li><li>Zero data retention</li><li>Cannot be shut off remotely by anyone</li><li>Access independent of any other vendor or government</li><li>Singularity’s own models, not another vendor’s API underneath</li><li>Weights owned by Singularity, installed and auditable on site</li></ul></article>
-      </div>
-      <dl class="p-specs">
-        <div><dt>Models</dt><dd>Singularity Cyber, Singularity General and Frontier Cyber (restricted)</dd></div>
-        <div><dt>Deployment</dt><dd>Your cloud, your datacenter or fully air-gapped, on hardware you own</dd></div>
-        <div><dt>Data</dt><dd>Prompts, files and outputs stay on your network; zero data retention</dd></div>
-        <div><dt>Powers</dt><dd>AutoSecOps, AIDR, IT Ops and Breakpoint</dd></div>
-        <div><dt>Frontier Cyber access</dt><dd>Approved government and defense institutions only, under contract, with a full audit trail</dd></div>
-        <div><dt>Measured</dt><dd>99.2 on CyberGym; about 44 on the Artificial Analysis Index v5 scale (internal)</dd></div>
-      </dl>
-      <div class="p-fit">
-        <div><p class="p-fit-k">Built for</p><ul class="p-chips"><li>Banks and finance</li><li>Government</li><li>Defense</li><li>Critical infrastructure</li><li>Security teams and MSSPs</li></ul></div>
-        <div><p class="p-fit-k">Works with</p><ul class="p-chips"><li>AutoSecOps</li><li>AIDR</li><li>IT Ops</li><li>Breakpoint</li></ul></div>
+<section class="sec white" id="faq" data-tone="white" aria-labelledby="faq-h">
+  <div class="wrap" style="display:block">
+    <div class="faqs"><h2 id="faq-h">Straight answers about the models</h2>
+      <div>
+        <details open><summary><h3>What are the Singularity Foundation Models, exactly?</h3></summary><p>The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions.</p></details>
+        <details><summary><h3>Can they really run fully air-gapped, inside our own datacenter?</h3></summary><p>Yes. The Singularity Foundation Models run on hardware you own, in your cloud, your datacenter or a fully air-gapped site with no internet connection. They are sized to fit in your own server racks, and we size the hardware with your team.</p></details>
+        <details><summary><h3>Who controls the model once it is installed?</h3></summary><p>You do. The Singularity Foundation Models run in your building, retain no data, and cannot be shut off remotely by anyone. The weights are installed and auditable on site. Frontier Cyber adds a contract, an approval process and a full audit trail.</p></details>
+        <details><summary><h3>How good is it next to the big cloud models?</h3></summary><p>By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48).</p></details>
+        <details><summary><h3>Why not sign a contract with a cloud AI provider instead?</h3></summary><p>A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off.</p></details>
       </div>
     </div>
-  </details>
-</section>
-
-<!-- ── The close ────────────────────────────────────────────────── -->
-<section class="wrap sec" id="contact" aria-labelledby="contact-h">
-  <div class="p-cta">
-    <p class="sec-tag">Book a demo</p>
-    <h2 class="cta-title" id="contact-h">Run a frontier model on your own hardware</h2>
-    <p>Tell us where it has to run and what it has to do. We will show it working on your kind of problem.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="mailto:anil@singularityrd.com?subject=Singularity%20Foundation%20Models%20technical%20brief">Request the technical brief</a>
-    </div>
-    <p class="p-nda">Architecture, deployment and integration details are shared under NDA.</p>
+    <details class="sheet" id="features">
+      <summary><div><h2>Every feature of the models</h2><p>For your evaluation team: 30 capabilities in 6 groups.</p></div></summary>
+      <div class="caps"><section><h3>Singularity Cyber</h3><ul class="ticksl"><li>Internal penetration tests on your own network</li><li>Finds vulnerabilities before attackers do</li><li>Reproduces real vulnerabilities, not only detects them</li><li>Triage of security operations center (SOC) alerts</li><li>Built for SOC teams, pentest teams and managed security providers</li></ul></section><section><h3>Singularity General</h3><ul class="ticksl"><li>In-house assistant for documents and correspondence</li><li>Analysis work that stays inside your network</li><li>Software and coding work</li><li>Built for banks, holding companies and public bodies</li></ul></section><section><h3>Frontier Cyber</h3><ul class="ticksl"><li>Offense-grade, built for the hardest, most hardened targets</li><li>Only for approved government and defense institutions</li><li>Available only under contract, after an approval process</li><li>Used only with a full audit trail</li></ul></section><section><h3>Powers our products</h3><ul class="ticksl"><li>AutoSecOps: AI analysts that investigate security alerts</li><li>AIDR: keeps data out of AI tools, stops risky agents</li><li>IT Ops: AI on-call with root cause, approved fix and rollback</li><li>Breakpoint: AI penetration testing that finds, proves and fixes flaws</li><li>Each product can run on the models inside your network</li></ul></section><section><h3>Where it runs</h3><ul class="ticksl"><li>In your own cloud or your own datacenter</li><li>Fully air-gapped, with no internet connection</li><li>On hardware you own</li><li>Sized to fit in your own server racks</li><li>Compact versions alongside the flagship model</li><li>Hardware sized together with your team</li></ul></section><section><h3>Control and data</h3><ul class="ticksl"><li>Prompts, files and outputs never leave your network</li><li>Zero data retention</li><li>Cannot be shut off remotely by anyone</li><li>Access independent of any other vendor or government</li><li>Singularity’s own models, not another vendor’s API underneath</li><li>Weights owned by Singularity, installed and auditable on site</li></ul></section></div>
+      <dl class="spec"><div><dt>Models</dt><dd>Singularity Cyber, Singularity General and Frontier Cyber (restricted)</dd></div><div><dt>Deployment</dt><dd>Your cloud, your datacenter or fully air-gapped, on hardware you own</dd></div><div><dt>Data</dt><dd>Prompts, files and outputs stay on your network; zero data retention</dd></div><div><dt>Powers</dt><dd>AutoSecOps, AIDR, IT Ops and Breakpoint</dd></div><div><dt>Frontier Cyber access</dt><dd>Approved government and defense institutions only, under contract, with a full audit trail</dd></div><div><dt>Measured</dt><dd>99.2 on CyberGym; about 44 on the Artificial Analysis Index v5 scale (internal)</dd></div><div><dt>Built for</dt><dd>Banks and finance, Government, Defense, Critical infrastructure, Security teams and MSSPs</dd></div><div><dt>Works with</dt><dd>AutoSecOps, AIDR, IT Ops, Breakpoint</dd></div></dl>
+    </details>
   </div>
-  <nav class="p-more" aria-label="More from Singularity">
-    <p>More from Singularity</p>
-    <a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a>
-    <a href="aidr.html"><b>AIDR</b><span>Security for AI</span></a>
-    <a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a>
-    <a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a>
-    <a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a>
-    <a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a>
-    <a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a>
-  </nav>
 </section>
 
-<!-- ── Next: the following product, as a full-bleed scene ───────── -->
-<section class="reel p-next" aria-label="Next product">
-  <a class="sp" href="autosecops.html" aria-labelledby="sp-autosecops">
-    <div class="sp-art paint" data-cam data-focus="0.74"><canvas data-art="autosecops" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">Next</span><span>01 / 07</span></p>
-      <h2 class="sp-name" id="sp-autosecops">AutoSecOps</h2>
-      <p class="sp-cat">Agentic SOC and SecOps</p>
-      <p class="sp-line">AutoSecOps is an agentic SOC. Its AI agents investigate every security alert around the clock, find the real threats and stop them with your approval. It works through 2,000+ integrations with the tools you already run.</p>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
+<section class="sec fin" id="demo" data-tone="dark" aria-labelledby="demo-h">
+  <div class="wrap"><h2 id="demo-h">Run a frontier model on your own hardware</h2><p>Tell us where it has to run and what it has to do. We will show it working on your kind of problem.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><button class="pill" data-contact="brief">Request the technical brief</button></div>
+    <p class="note">Architecture, deployment and integration details are shared under NDA.</p></div>
 </section>
 
+<a class="nextp" data-tone="dark" href="autosecops.html"><canvas id="c-next" aria-hidden="true"></canvas><div class="wrap"><small>Next</small><b>AutoSecOps</b><span>Agentic SOC and SecOps</span><i class="pill" style="font-style:normal">Meet AutoSecOps</i></div></a>
+<nav class="family" data-tone="dark" aria-label="All products"><ul class="wrap"><li><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a></li><li><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a></li><li><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a></li><li><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a></li><li><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a></li><li><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a></li><li><a href="why-singularity.html"><b>Why Singularity</b><span>The proof and the comparison</span></a></li><li><a href="customer-success.html"><b>Customers</b><span>Two teams, before and after</span></a></li></ul></nav>
 </main>
 
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div class="footer-brand">
-      <a class="brand" href="index.html" aria-label="Singularity — home">
-        <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-      </a>
-      <p>We break in first, with permission. So no one else can.</p>
-      <a class="btn btn-ghost" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-      <div class="footer-ents">
-        <p class="footer-head">Companies</p>
-        <p><b>United States</b>Singularity Research and Development Inc.</p>
-        <p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p>
-        <p><b>South Korea</b>Singularity Korea</p>
-      </div>
-    </nav>
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="world">
-    <div class="footer-art paint"><canvas data-art="world" width="2400" height="620" aria-hidden="true"></canvas></div>
-    <nav class="world-nav" aria-label="Products in the picture">
-      <a href="autosecops.html" style="--x: 7.2%">AutoSecOps</a><a href="aidr.html" style="--x: 21.5%">AIDR</a><a href="it-ops.html" style="--x: 36.6%">IT Ops</a><a href="breakpoint.html" style="--x: 50%">Breakpoint</a><a href="fennec.html" style="--x: 64%">Fennec</a><a href="sonar.html" style="--x: 77.6%">Sonar</a><a href="robodr.html" style="--x: 92.5%">RoboDR</a>
-    </nav>
-  </div>
-  <div class="shell">
-    <p class="footer-tag" aria-hidden="true">Offense-proven. <span>Defense-grade.</span></p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
 </footer>
 
-<script src="art.js" defer></script>
-<script src="home.js" defer></script>
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
 </body>
 </html>

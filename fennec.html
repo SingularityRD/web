@@ -1,489 +1,337 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fennec: fast code security scanner | Singularity</title>
 <meta name="description" content="Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves." />
 <link rel="canonical" href="https://www.singularityrd.com/fennec.html" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="author" content="Singularity Research and Development Inc." />
-<meta name="theme-color" content="#070707" />
+<meta name="theme-color" content="#030b16" />
 <meta name="color-scheme" content="dark" />
-
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Singularity" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://www.singularityrd.com/fennec.html" />
-<meta property="og:title" content="Fennec — Code security scanner" />
+<meta property="og:title" content="Fennec: Code security scanner" />
 <meta property="og:description" content="Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Fennec — Code security scanner" />
+<meta name="twitter:title" content="Fennec: Code security scanner" />
 <meta name="twitter:description" content="Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves." />
 <meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
-
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="assets/mark.svg" />
-<link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Inter+Tight:wght@500;600&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="home.css" />
-<link rel="stylesheet" href="product.css" />
-<link rel="stylesheet" href="reel.css" />
-
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.singularityrd.com/fennec.html",
+   "url": "https://www.singularityrd.com/fennec.html",
+   "name": "Fennec: fast code security scanner | Singularity",
+   "description": "Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://www.singularityrd.com/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://www.singularityrd.com/fennec.html#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://www.singularityrd.com/fennec.html#product"
+   },
+   "primaryImageOfPage": "https://www.singularityrd.com/assets/og-v4.jpg"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.singularityrd.com/fennec.html#breadcrumb",
+   "itemListElement": [
     {
-      "@type": "BreadcrumbList",
-      "@id": "https://www.singularityrd.com/fennec.html#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Singularity",
-          "item": "https://www.singularityrd.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Products",
-          "item": "https://www.singularityrd.com/#products"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Fennec",
-          "item": "https://www.singularityrd.com/fennec.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://www.singularityrd.com/fennec.html#product",
-      "name": "Fennec",
-      "description": "Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves.",
-      "url": "https://www.singularityrd.com/fennec.html",
-      "applicationCategory": "SecurityApplication",
-      "featureList": [
-        "Security bugs in your own code, across the major programming languages",
-        "Follows untrusted input, even across files, to where it causes harm",
-        "Knows popular frameworks such as Django, Spring, Rails and Laravel",
-        "Passwords, API keys and tokens, caught before they reach the repository",
-        "Open-source dependencies with known vulnerabilities",
-        "Risky settings in Docker, Terraform, Nginx, Apache, HAProxy, YAML, JSON, XML",
-        "Custom rules, and existing rules reused without a rewrite",
-        "Finds RSA, DSA, elliptic-curve and Diffie-Hellman use that quantum computers could break",
-        "Shows the CNSA 2.0 migration deadline for each finding",
-        "Recognizes quantum-safe algorithms such as ML-KEM, ML-DSA and hybrids",
-        "Scores your migration with a readiness percentage",
-        "Crypto bill of materials (CBOM) in CycloneDX format, in one run",
-        "Automatic fixes for supported issues, applied in place",
-        "Diff mode shows only the problems a branch adds",
-        "Shared baselines split findings into new, recurring and resolved",
-        "Interactive terminal review that opens the exact line in your editor",
-        "Mark, ignore or baseline many findings at once, with a preview",
-        "Accept a finding with an in-code note reviewers see in pull requests",
-        "Each rule labeled by tier, so teams can tune noise",
-        "Standard SARIF reports, including for GitHub code scanning",
-        "JSON output for any tool or pipeline",
-        "Terminal output during local scans",
-        "Audit reports for customer security reviews and SOC 2 evidence",
-        "Fast enough to run on every save, commit and pull request",
-        "Command line, on every developer laptop",
-        "VS Code, with findings inline as developers type",
-        "Pre-commit hook stops secrets and new issues before they are committed",
-        "GitHub Action and GitHub App for pull request checks",
-        "Any CI pipeline, failing builds by severity",
-        "MCP server lets AI coding agents check their own code",
-        "AutoSecOps, where findings become tracked cases",
-        "Install with npx, pipx, cargo or a single binary",
-        "Runs on macOS, Linux and Windows",
-        "Your code never leaves your machines",
-        "Air-gapped install; code, secret and crypto scans run fully offline",
-        "Dependency checks look up the public OSV vulnerability database",
-        "Releases verified with published checksums and build attestations",
-        "Single sign-on for team access"
-      ],
-      "publisher": {
-        "@type": "Organization",
-        "@id": "https://www.singularityrd.com/#organization",
-        "name": "Singularity Research and Development Inc.",
-        "url": "https://www.singularityrd.com/"
-      }
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Products",
+     "item": "https://www.singularityrd.com/#products"
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://www.singularityrd.com/fennec.html#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is Fennec, in one sentence?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can Fennec run on-premises or in an air-gapped network?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who decides what blocks a build and what gets ignored?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your team does. With Fennec you choose which severity fails a build. Accepting a finding takes an in-code note that reviewers see in the pull request, and bulk changes are previewed before anything is written. Automatic fixes apply only when you run them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will Fennec slow my developers down?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Fennec scans in seconds, fast enough to run before every commit, and shows only the issues a branch adds rather than the whole backlog. Developers see findings where they already work: the command line, VS Code, pre-commit and pull requests."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Won’t it bury my team in false positives?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code."
-          }
-        }
-      ]
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fennec",
+     "item": "https://www.singularityrd.com/fennec.html"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://www.singularityrd.com/fennec.html#product",
+   "name": "Fennec",
+   "alternateName": "Singularity Fennec",
+   "description": "Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves.",
+   "url": "https://www.singularityrd.com/fennec.html",
+   "applicationCategory": "SecurityApplication",
+   "featureList": [
+    "Security bugs in your own code, across the major programming languages",
+    "Follows untrusted input, even across files, to where it causes harm",
+    "Knows popular frameworks such as Django, Spring, Rails and Laravel",
+    "Passwords, API keys and tokens, caught before they reach the repository",
+    "Open-source dependencies with known vulnerabilities",
+    "Risky settings in Docker, Terraform, Nginx, Apache, HAProxy, YAML, JSON, XML",
+    "Custom rules, and existing rules reused without a rewrite",
+    "Finds RSA, DSA, elliptic-curve and Diffie-Hellman use that quantum computers could break",
+    "Shows the CNSA 2.0 migration deadline for each finding",
+    "Recognizes quantum-safe algorithms such as ML-KEM, ML-DSA and hybrids",
+    "Scores your migration with a readiness percentage",
+    "Crypto bill of materials (CBOM) in CycloneDX format, in one run",
+    "Automatic fixes for supported issues, applied in place",
+    "Diff mode shows only the problems a branch adds",
+    "Shared baselines split findings into new, recurring and resolved",
+    "Interactive terminal review that opens the exact line in your editor",
+    "Mark, ignore or baseline many findings at once, with a preview",
+    "Accept a finding with an in-code note reviewers see in pull requests",
+    "Each rule labeled by tier, so teams can tune noise",
+    "Standard SARIF reports, including for GitHub code scanning",
+    "JSON output for any tool or pipeline",
+    "Terminal output during local scans",
+    "Audit reports for customer security reviews and SOC 2 evidence",
+    "Fast enough to run on every save, commit and pull request",
+    "Command line, on every developer laptop",
+    "VS Code, with findings inline as developers type",
+    "Pre-commit hook stops secrets and new issues before they are committed",
+    "GitHub Action and GitHub App for pull request checks",
+    "Any CI pipeline, failing builds by severity",
+    "MCP server lets AI coding agents check their own code",
+    "AutoSecOps, where findings become tracked cases",
+    "Install with npx, pipx, cargo or a single binary",
+    "Runs on macOS, Linux and Windows",
+    "Your code never leaves your machines",
+    "Air-gapped install; code, secret and crypto scans run fully offline",
+    "Dependency checks look up the public OSV vulnerability database",
+    "Releases verified with published checksums and build attestations",
+    "Single sign-on for team access"
+   ],
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/fennec.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Fennec, in one sentence?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can Fennec run on-premises or in an air-gapped network?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who decides what blocks a build and what gets ignored?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your team does. With Fennec you choose which severity fails a build. Accepting a finding takes an in-code note that reviewers see in the pull request, and bulk changes are previewed before anything is written. Automatic fixes apply only when you run them."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will Fennec slow my developers down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Fennec scans in seconds, fast enough to run before every commit, and shows only the issues a branch adds rather than the whole backlog. Developers see findings where they already work: the command line, VS Code, pre-commit and pull requests."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Won’t it bury my team in false positives?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body id="top" class="home product-page">
+<body data-scene="fennec" data-next="sonar">
 
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html" aria-current="page"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
+<!-- /nav -->
 
-<main>
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas><div class="call" id="pcall" data-say="[[&quot;A cloud key in the code&quot;,&quot;On its way to production&quot;],[&quot;Stopped&quot;,&quot;It never enters history&quot;]]" aria-hidden="true"><b></b><span></span></div></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="index.html#products">Products</a><i>/</i><span aria-current="page">Fennec</span></nav>
+    <h1><span>Fennec: Code security scanner<i class="sr">.</i></span> Security checks fast enough that nobody turns them off.</h1>
+    <p class="lede">Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="pill" href="#story">Watch it happen</a></div>
+  </section>
+  <section class="wrap" id="stake" aria-label="Key fact"><b class="long">39 million</b><p>passwords, API keys and tokens detected in code on GitHub in a single year<small>GitHub, March 2025</small></p></section>
+  <section class="pin" id="story" style="--len:570" aria-labelledby="scene-h">
+    <div class="stick acts">
+      <article><div class="in"><h2 id="scene-h">A cloud key on its way to production</h2><p class="set">A software company, Thursday afternoon. A developer finishes a payment feature for tomorrow’s release. A cloud access key is still pasted in a config file.</p></div></article>
+      <article><div class="in"><time>16:05</time><dl><div class="off"><dt>Without Fennec</dt><dd>The developer commits. The security scan took minutes, so the team switched it off last month.</dd></div><div class="with"><dt>With Fennec</dt><dd>The developer commits. Fennec checks the change in seconds and stops the key before it enters history.</dd></div></dl></div></article>
+      <article><div class="in"><time>16:20</time><dl><div class="off"><dt>Without Fennec</dt><dd>The key enters the repository history. The pull request passes a quick review and merges.</dd></div><div class="with"><dt>With Fennec</dt><dd>On the pull request, Fennec shows only what this branch adds: one unchecked input, with the line.</dd></div></dl></div></article>
+      <article><div class="in"><time class="long">Fri 09:00</time><dl><div class="off"><dt>Without Fennec</dt><dd>The release ships with the key and an unchecked input in the new code.</dd></div><div class="with"><dt>With Fennec</dt><dd>The developer fixes the input from the finding. The release ships on time.</dd></div></dl></div></article>
+      <article><div class="in"><time class="long">Fri 15:00</time><dl><div class="off"><dt>Without Fennec</dt><dd>A customer’s security review asks for scan evidence. The team has none to send.</dd></div><div class="with"><dt>With Fennec</dt><dd>The customer’s security review gets a standard SARIF report from the release.</dd></div></dl></div></article>
+      <article class="last"><div class="in"><dl><div class="off"><dt>Without Fennec</dt><dd><h3>A live key in history, a bug in production.</h3></dd></div><div class="with"><dt>With Fennec</dt><dd><h3>A clean release, on schedule, with the evidence.</h3></dd></div></dl></div></article>
+      <ol id="times" aria-hidden="true"><li>16:05</li><li>16:20</li><li>Fri 09:00</li><li>Fri 15:00</li><li>The end</li></ol>
+    </div>
+  </section>
+</div>
 
-<!-- ── The promise ──────────────────────────────────────────────── -->
-<section class="p-hero">
-  <div class="p-hero-art paint" data-cam style="--flip: -1"><canvas data-art="fennec" width="1600" height="760" aria-hidden="true"></canvas></div>
-  <div class="shell p-hero-inner">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i aria-hidden="true">/</i><a href="index.html#products">Products</a><i aria-hidden="true">/</i><span aria-current="page">Fennec</span></nav>
-    <p class="p-name" aria-hidden="true">Fennec</p>
-    <p class="p-kicker"><i></i>Fennec · Code security scanner</p>
-    <h1 class="p-title">Security checks fast enough that nobody turns them off.</h1>
-    <p class="p-lede">Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="#story">See the difference</a>
+<section class="sec night" id="live" data-tone="dark" aria-labelledby="live-h">
+  <div class="wrap">
+    <div class="head"><h2 id="live-h">It hears the mistake before you ship it.</h2><p>Seconds per change, on the laptop and on the pull request. Your code never leaves.</p></div>
+    <div class="live">
+      <div class="runs" role="tablist" aria-label="Situations"><button role="tab" id="t0" aria-controls="r0" aria-selected="true"><b>A leaked key</b><span>A cloud key in a config file</span></button><button role="tab" id="t1" aria-controls="r1" aria-selected="false" tabindex="-1"><b>An unchecked input</b><span>A pull request with one bug</span></button><button role="tab" id="t2" aria-controls="r2" aria-selected="false" tabindex="-1"><b>Quantum-weak crypto</b><span>The list your bank will ask for</span></button></div>
+      <div class="win"><p>Fennec, an example</p>
+        <div class="run" role="tabpanel" id="r0" aria-labelledby="t0"><ol><li><i>Listens</i> <span>The developer commits a payment feature</span> <em class="tag " style="font-style:normal">Scanning</em></li><li><i>Finds</i> <span>A cloud access key in the config file</span> <em class="tag bad" style="font-style:normal">Secret</em></li><li><i>Stops</i> <span>The commit, before the key enters history</span> <em class="tag ok" style="font-style:normal">Stopped</em></li><li><i>Shows</i> <span>The exact line, right in the editor</span> <em class="tag " style="font-style:normal">One line</em></li></ol><p class="end">The key never left the laptop.</p></div>
+        <div class="run" role="tabpanel" id="r1" aria-labelledby="t1" hidden><ol><li><i>Compares</i> <span>Only what this branch adds</span> <em class="tag " style="font-style:normal">Diff only</em></li><li><i>Follows</i> <span>User input across files, to where it does harm</span> <em class="tag bad" style="font-style:normal">Bug</em></li><li><i>Comments</i> <span>On the pull request, on the right line</span> <em class="tag " style="font-style:normal">Clear</em></li><li><i>Checks</i> <span>The fixed version</span> <em class="tag ok" style="font-style:normal">Clean</em></li></ol><p class="end">One finding to fix, not the whole backlog.</p></div>
+        <div class="run" role="tabpanel" id="r2" aria-labelledby="t2" hidden><ol><li><i>Finds</i> <span>RSA and elliptic-curve use across the code</span> <em class="tag ask" style="font-style:normal">Weak</em></li><li><i>Dates</i> <span>A migration deadline on every finding</span> <em class="tag " style="font-style:normal">Planned</em></li><li><i>Credits</i> <span>The places already using ML-KEM and ML-DSA</span> <em class="tag ok" style="font-style:normal">Safe</em></li><li><i>Exports</i> <span>A full crypto inventory in CycloneDX</span> <em class="tag ok" style="font-style:normal">Ready</em></li></ol><p class="end">A readiness score you can show the board.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="wrap p-statw" aria-label="Key fact">
-  <div class="p-stat">
-    <p class="p-stat-v">39 million</p>
-    <p class="p-stat-l">passwords, API keys and tokens detected in code on GitHub in a single year<small>GitHub, March 2025</small></p>
+<section class="sec white" data-tone="white" aria-labelledby="case-h">
+  <div class="wrap why">
+    <div><h2 id="case-h">Six reasons to choose Fennec</h2><canvas id="c-light" aria-hidden="true"></canvas></div>
+    <div>
+      <article class="rise"><h3>A scanner fast enough to stay switched on</h3><p>When a scan takes minutes, developers disable it and bugs ship with the next release. Fennec scans in seconds, runs where developers already work and shows only the issues each change adds. The check stays on, and problems are fixed at the keyboard, where fixing costs least.</p><details class="more"><summary>Developer speed in detail</summary><ul class="ticksl"><li>Runs on every save, commit and pull request</li><li>Diff mode shows only what a branch adds</li><li>Findings inline in VS Code as developers type</li><li>Automatic fixes for supported issues</li><li>Terminal review that opens the exact line in your editor</li></ul></details></article>
+      <article class="rise"><h3>One tool instead of three separate scanners</h3><p>Many companies buy code, secret and dependency scanning separately, and still cannot say what is in their code. Fennec checks all of it in one pass, plus configuration files and encryption. One tool to roll out, one report to read.</p><details class="more"><summary>One tool in detail</summary><ul class="ticksl"><li>Security bugs in your own code, across major languages</li><li>Follows untrusted input across files to where it harms</li><li>Passwords, keys and tokens stopped before they are committed</li><li>Open-source libraries with known vulnerabilities</li><li>Risky settings in Docker, Terraform, Nginx and other configs</li></ul></details></article>
+      <article class="rise"><h3>The crypto inventory banks are now asked for</h3><p>Banks, defense suppliers and critical infrastructure are being asked where their encryption stands. RSA and elliptic-curve crypto must be replaced on CNSA 2.0 timelines, the US schedule for quantum-safe encryption. Fennec finds every use, scores your readiness and writes the inventory in one run.</p><details class="more"><summary>Quantum readiness in detail</summary><ul class="ticksl"><li>Finds RSA, DSA, elliptic-curve and Diffie-Hellman use</li><li>Migration deadline shown for every finding</li><li>Credits quantum-safe algorithms such as ML-KEM and ML-DSA</li><li>A readiness percentage you can show the board</li><li>Crypto bill of materials (CBOM) in CycloneDX format</li></ul></details></article>
+      <article class="rise"><h3>Switch without rewriting the rules you trust</h3><p>Your team has written rules for the scanner it uses today. Fennec reuses them without a rewrite and plugs into the places code is reviewed, from pull requests to any CI pipeline. Even AI coding agents can check their own code before you see it.</p><details class="more"><summary>Fits your stack in detail</summary><ul class="ticksl"><li>Existing custom rules reused, no rewrite</li><li>GitHub Action and GitHub App for pull request checks</li><li>Any CI pipeline, failing builds by severity</li><li>MCP server lets AI coding agents check their code</li><li>Findings become tracked cases in AutoSecOps</li></ul></details></article>
+      <article class="rise"><h3>Fewer false alarms, measured on your own code</h3><p>False alarms teach developers to ignore a scanner. Every Fennec rule is tested in CI against vulnerable code and look-alike safe code. Known false-positive patterns are published, and in the pilot accuracy is measured again on your code, not ours.</p><details class="more"><summary>Accuracy in detail</summary><ul class="ticksl"><li>Each rule must fire on its vulnerable test case</li><li>Look-alike safe code must produce zero findings</li><li>Rules labeled by tier, so teams tune noise</li><li>Baselines split new, recurring and resolved findings</li><li>Batch ignore or baseline, previewed before anything changes</li></ul></details></article>
+      <article class="rise"><h3>Audit and customer evidence without extra work</h3><p>Software companies face customer security reviews and SOC 2 audits. Banks face strict regulators. AI now writes more of the code, and Fennec checks all of it. The same scans produce the standard reports auditors and customers ask for.</p><details class="more"><summary>Evidence in detail</summary><ul class="ticksl"><li>Standard SARIF reports, including for GitHub code scanning</li><li>JSON output for any tool or pipeline</li><li>Audit reports for SOC 2 and customer reviews</li><li>Crypto inventory for security reviews</li></ul></details></article>
+    </div>
   </div>
 </section>
 
-<!-- ── The scene: one incident, told twice ──────────────────────── -->
-<section class="wrap sec" id="story" aria-labelledby="scene-h">
-  <p class="sec-tag">The same hours, twice</p>
-  <h2 class="sec-title" id="scene-h">A cloud key on its way to production</h2>
-  <p class="sec-sub">A software company, Thursday afternoon. A developer finishes a payment feature for tomorrow’s release. A cloud access key is still pasted in a config file.</p>
-  <table class="p-scene">
-    <thead><tr><th scope="col"><span class="sr">Time</span></th><th scope="col">Without Fennec</th><th scope="col">With Fennec</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">16:05</th><td data-k="Without Fennec">The developer commits. The security scan took minutes, so the team switched it off last month.</td><td data-k="With Fennec">The developer commits. Fennec checks the change in seconds and stops the key before it enters history.</td></tr>
-      <tr><th scope="row">16:20</th><td data-k="Without Fennec">The key enters the repository history. The pull request passes a quick review and merges.</td><td data-k="With Fennec">On the pull request, Fennec shows only what this branch adds: one unchecked input, with the line.</td></tr>
-      <tr><th scope="row">Fri 09:00</th><td data-k="Without Fennec">The release ships with the key and an unchecked input in the new code.</td><td data-k="With Fennec">The developer fixes the input from the finding. The release ships on time.</td></tr>
-      <tr><th scope="row">Fri 15:00</th><td data-k="Without Fennec">A customer’s security review asks for scan evidence. The team has none to send.</td><td data-k="With Fennec">The customer’s security review gets a standard SARIF report from the release.</td></tr>
-      <tr class="ps-end"><th scope="row">How it ends</th><td data-k="Without Fennec">A live key in history, a bug in production.</td><td data-k="With Fennec">A clean release, on schedule, with the evidence.</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── The case, chapter by chapter ─────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="case-h">
-  <p class="sec-tag">Why Fennec</p>
-  <h2 class="sec-title" id="case-h">Six reasons to choose Fennec</h2>
-  <div class="p-chs">
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">01 · Developer speed</p>
-        <h3>A scanner fast enough to stay switched on</h3>
-        <p>When a scan takes minutes, developers disable it and bugs ship with the next release. Fennec scans in seconds, runs where developers already work and shows only the issues each change adds. The check stays on, and problems are fixed at the keyboard, where fixing costs least.</p>
-      </div>
-      <ul class="p-ch-r"><li>Runs on every save, commit and pull request</li><li>Diff mode shows only what a branch adds</li><li>Findings inline in VS Code as developers type</li><li>Automatic fixes for supported issues</li><li>Terminal review that opens the exact line in your editor</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">02 · One tool</p>
-        <h3>One tool instead of three separate scanners</h3>
-        <p>Many companies buy code, secret and dependency scanning separately, and still cannot say what is in their code. Fennec checks all of it in one pass, plus configuration files and encryption. One tool to roll out, one report to read.</p>
-      </div>
-      <ul class="p-ch-r"><li>Security bugs in your own code, across major languages</li><li>Follows untrusted input across files to where it harms</li><li>Passwords, keys and tokens stopped before they are committed</li><li>Open-source libraries with known vulnerabilities</li><li>Risky settings in Docker, Terraform, Nginx and other configs</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">03 · Quantum readiness</p>
-        <h3>The crypto inventory banks are now asked for</h3>
-        <p>Banks, defense suppliers and critical infrastructure are being asked where their encryption stands. RSA and elliptic-curve crypto must be replaced on CNSA 2.0 timelines, the US schedule for quantum-safe encryption. Fennec finds every use, scores your readiness and writes the inventory in one run.</p>
-      </div>
-      <ul class="p-ch-r"><li>Finds RSA, DSA, elliptic-curve and Diffie-Hellman use</li><li>Migration deadline shown for every finding</li><li>Credits quantum-safe algorithms such as ML-KEM and ML-DSA</li><li>A readiness percentage you can show the board</li><li>Crypto bill of materials (CBOM) in CycloneDX format</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">04 · Fits your stack</p>
-        <h3>Switch without rewriting the rules you trust</h3>
-        <p>Your team has written rules for the scanner it uses today. Fennec reuses them without a rewrite and plugs into the places code is reviewed, from pull requests to any CI pipeline. Even AI coding agents can check their own code before you see it.</p>
-      </div>
-      <ul class="p-ch-r"><li>Existing custom rules reused, no rewrite</li><li>GitHub Action and GitHub App for pull request checks</li><li>Any CI pipeline, failing builds by severity</li><li>MCP server lets AI coding agents check their code</li><li>Findings become tracked cases in AutoSecOps</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">05 · Accuracy</p>
-        <h3>Fewer false alarms, measured on your own code</h3>
-        <p>False alarms teach developers to ignore a scanner. Every Fennec rule is tested in CI against vulnerable code and look-alike safe code. Known false-positive patterns are published, and in the pilot accuracy is measured again on your code, not ours.</p>
-      </div>
-      <ul class="p-ch-r"><li>Each rule must fire on its vulnerable test case</li><li>Look-alike safe code must produce zero findings</li><li>Rules labeled by tier, so teams tune noise</li><li>Baselines split new, recurring and resolved findings</li><li>Batch ignore or baseline, previewed before anything changes</li></ul>
-    </article>
-    <article class="p-ch">
-      <div class="p-ch-l">
-        <p class="p-ch-n">06 · Evidence</p>
-        <h3>Audit and customer evidence without extra work</h3>
-        <p>Software companies face customer security reviews and SOC 2 audits. Banks face strict regulators. AI now writes more of the code, and Fennec checks all of it. The same scans produce the standard reports auditors and customers ask for.</p>
-      </div>
-      <ul class="p-ch-r"><li>Standard SARIF reports, including for GitHub code scanning</li><li>JSON output for any tool or pipeline</li><li>Audit reports for SOC 2 and customer reviews</li><li>Crypto inventory for security reviews</li></ul>
-    </article>
+<section class="sec shift" data-tone="cobalt" aria-labelledby="shift-h">
+  <div class="wrap">
+    <h2 id="shift-h">What changes with Fennec</h2>
+    <table><thead><tr><th scope="col"><span class="sr">What changes</span></th><th scope="col">Before</th><th scope="col">With Fennec</th></tr></thead><tbody>
+      <tr class="rise"><th scope="row">Scan time</th><td>Minutes, so developers switch it off</td><td>Seconds, on every commit</td></tr>
+      <tr class="rise"><th scope="row">Tools</th><td>Separate code, secret and dependency scanners</td><td>One tool, one pass</td></tr>
+      <tr class="rise"><th scope="row">Leaked keys</th><td>Found after they reach history</td><td>Stopped before the commit</td></tr>
+      <tr class="rise"><th scope="row">Findings per change</th><td>The whole backlog, every time</td><td>Only what the branch adds</td></tr>
+      <tr class="rise"><th scope="row">Quantum readiness</th><td>Nobody knows where weak crypto is</td><td>Inventory and readiness score in one run</td></tr>
+    </tbody></table>
   </div>
 </section>
 
-<!-- ── Before and after ─────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="shift-h">
-  <p class="sec-tag">Before and after</p>
-  <h2 class="sec-title" id="shift-h">What changes with Fennec</h2>
-  <table class="p-shift">
-    <thead><tr><th scope="col"><span class="sr">What</span></th><th scope="col">Before</th><th scope="col">With Fennec</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">Scan time</th><td data-k="Before">Minutes, so developers switch it off</td><td data-k="With Fennec">Seconds, on every commit</td></tr>
-      <tr><th scope="row">Tools</th><td data-k="Before">Separate code, secret and dependency scanners</td><td data-k="With Fennec">One tool, one pass</td></tr>
-      <tr><th scope="row">Leaked keys</th><td data-k="Before">Found after they reach history</td><td data-k="With Fennec">Stopped before the commit</td></tr>
-      <tr><th scope="row">Findings per change</th><td data-k="Before">The whole backlog, every time</td><td data-k="With Fennec">Only what the branch adds</td></tr>
-      <tr><th scope="row">Quantum readiness</th><td data-k="Before">Nobody knows where weak crypto is</td><td data-k="With Fennec">Inventory and readiness score in one run</td></tr>
-    </tbody>
-  </table>
-</section>
-
-<!-- ── Where it stops ───────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="limits-h">
-  <p class="sec-tag">Straight talk</p>
-  <h2 class="sec-title" id="limits-h">What Fennec will not do</h2>
-  <div class="p-limits" style="--n: 3">
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Fix every finding for you</h3><p>Automatic fixes cover supported issues. Other findings point to the exact line and data flow, and a developer makes the change.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Check dependencies fully offline</h3><p>Code, secret and crypto scans run fully offline. Dependency checks look up the public OSV vulnerability database.</p></article>
-    <article class="p-limit"><span class="p-no" aria-hidden="true"></span><h3>Promise zero false positives</h3><p>Some rules are heuristic. Fennec labels every rule by tier, publishes its known false-positive patterns and re-measures accuracy on your code.</p></article>
+<section class="sec night" data-tone="dark" aria-labelledby="pilot-h">
+  <div class="wrap">
+    <h2 id="pilot-h">Three repositories, two weeks, a clear report</h2>
+    <ol class="steps" style="--n:4"><li class="rise"><h3>Pick three repositories</h3><p>Choose three repositories that matter. Read-only access is all we need, and we connect them in an hour.</p></li><li class="rise"><h3>First scan, same day</h3><p>The first full scan runs the day you connect. Developers install nothing.</p></li><li class="rise"><h3>Two weeks of scans</h3><p>Every pull request is scanned for two weeks, and we tune the rules with your team.</p></li><li class="rise"><h3>Results on the table</h3><p>Real findings, live secrets, dependency risk, crypto readiness and scan times, with accuracy measured on your code.</p></li></ol>
+    <div class="lim"><h2 id="limits">What Fennec will not do</h2><ul><li><h3>Fix every finding for you</h3><p>Automatic fixes cover supported issues. Other findings point to the exact line and data flow, and a developer makes the change.</p></li><li><h3>Check dependencies fully offline</h3><p>Code, secret and crypto scans run fully offline. Dependency checks look up the public OSV vulnerability database.</p></li><li><h3>Promise zero false positives</h3><p>Some rules are heuristic. Fennec labels every rule by tier, publishes its known false-positive patterns and re-measures accuracy on your code.</p></li></ul></div>
   </div>
 </section>
 
-<!-- ── How you start ────────────────────────────────────────────── -->
-<section class="wrap sec" aria-labelledby="pilot-h">
-  <p class="sec-tag">How you start</p>
-  <h2 class="sec-title" id="pilot-h">Three repositories, two weeks, a clear report</h2>
-  <ol class="p-steps" style="--n: 4">
-    <li><b>1</b><h3>Pick three repositories</h3><p>Choose three repositories that matter. Read-only access is all we need, and we connect them in an hour.</p></li>
-    <li><b>2</b><h3>First scan, same day</h3><p>The first full scan runs the day you connect. Developers install nothing.</p></li>
-    <li><b>3</b><h3>Two weeks of scans</h3><p>Every pull request is scanned for two weeks, and we tune the rules with your team.</p></li>
-    <li><b>4</b><h3>Results on the table</h3><p>Real findings, live secrets, dependency risk, crypto readiness and scan times, with accuracy measured on your code.</p></li>
-  </ol>
-</section>
-
-<!-- ── The questions buyers ask ─────────────────────────────────── -->
-<section class="wrap sec" id="faq" aria-labelledby="faq-h">
-  <p class="sec-tag">Questions buyers ask</p>
-  <h2 class="sec-title" id="faq-h">Questions about Fennec</h2>
-  <div class="faq">
-    <details class="faq-item" open>
-      <summary><h3>What is Fennec, in one sentence?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Can Fennec run on-premises or in an air‑gapped network?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Who decides what blocks a build and what gets ignored?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Your team does. With Fennec you choose which severity fails a build. Accepting a finding takes an in-code note that reviewers see in the pull request, and bulk changes are previewed before anything is written. Automatic fixes apply only when you run them.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Will Fennec slow my developers down?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>No. Fennec scans in seconds, fast enough to run before every commit, and shows only the issues a branch adds rather than the whole backlog. Developers see findings where they already work: the command line, VS Code, pre-commit and pull requests.</p>
-    </details>
-    <details class="faq-item">
-      <summary><h3>Won’t it bury my team in false positives?</h3><span class="faq-mark" aria-hidden="true"></span></summary>
-      <p>Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code.</p>
-    </details>
-  </div>
-</section>
-
-<!-- ── The full list, for the evaluation team ───────────────────── -->
-<section class="wrap sec" id="features" aria-labelledby="caps-h">
-  <details class="p-sheet">
-    <summary><span><b id="caps-h">Every feature of Fennec</b><small>The full list for your evaluation team: 38 capabilities in 6 groups.</small></span><i class="p-sheet-mark" aria-hidden="true"></i></summary>
-    <div class="p-sheet-in">
-      <div class="p-caps">
-        <article class="p-cap"><h3>What it checks</h3><ul><li>Security bugs in your own code, across the major programming languages</li><li>Follows untrusted input, even across files, to where it causes harm</li><li>Knows popular frameworks such as Django, Spring, Rails and Laravel</li><li>Passwords, API keys and tokens, caught before they reach the repository</li><li>Open-source dependencies with known vulnerabilities</li><li>Risky settings in Docker, Terraform, Nginx, Apache, HAProxy, YAML, JSON, XML</li><li>Custom rules, and existing rules reused without a rewrite</li></ul></article>
-        <article class="p-cap"><h3>Quantum readiness</h3><ul><li>Finds RSA, DSA, elliptic-curve and Diffie-Hellman use that quantum computers could break</li><li>Shows the CNSA 2.0 migration deadline for each finding</li><li>Recognizes quantum-safe algorithms such as ML-KEM, ML-DSA and hybrids</li><li>Scores your migration with a readiness percentage</li><li>Crypto bill of materials (CBOM) in CycloneDX format, in one run</li></ul></article>
-        <article class="p-cap"><h3>Fixing and triage</h3><ul><li>Automatic fixes for supported issues, applied in place</li><li>Diff mode shows only the problems a branch adds</li><li>Shared baselines split findings into new, recurring and resolved</li><li>Interactive terminal review that opens the exact line in your editor</li><li>Mark, ignore or baseline many findings at once, with a preview</li><li>Accept a finding with an in-code note reviewers see in pull requests</li><li>Each rule labeled by tier, so teams can tune noise</li></ul></article>
-        <article class="p-cap"><h3>Reports and outputs</h3><ul><li>Standard SARIF reports, including for GitHub code scanning</li><li>JSON output for any tool or pipeline</li><li>Terminal output during local scans</li><li>Audit reports for customer security reviews and SOC 2 evidence</li></ul></article>
-        <article class="p-cap"><h3>Where it runs</h3><ul><li>Fast enough to run on every save, commit and pull request</li><li>Command line, on every developer laptop</li><li>VS Code, with findings inline as developers type</li><li>Pre-commit hook stops secrets and new issues before they are committed</li><li>GitHub Action and GitHub App for pull request checks</li><li>Any CI pipeline, failing builds by severity</li><li>MCP server lets AI coding agents check their own code</li><li>AutoSecOps, where findings become tracked cases</li></ul></article>
-        <article class="p-cap"><h3>Deployment and control</h3><ul><li>Install with npx, pipx, cargo or a single binary</li><li>Runs on macOS, Linux and Windows</li><li>Your code never leaves your machines</li><li>Air-gapped install; code, secret and crypto scans run fully offline</li><li>Dependency checks look up the public OSV vulnerability database</li><li>Releases verified with published checksums and build attestations</li><li>Single sign-on for team access</li></ul></article>
-      </div>
-      <dl class="p-specs">
-        <div><dt>Scans</dt><dd>Code, secrets, dependencies, configuration files and quantum-weak crypto, in one tool</dd></div>
-        <div><dt>Languages</dt><dd>Major languages, including JavaScript, TypeScript, Python, Go, Java, C#, PHP, Ruby, Swift and Rust</dd></div>
-        <div><dt>Works with</dt><dd>Command line, VS Code, pre-commit, GitHub pull requests, any CI, AI coding agents, AutoSecOps</dd></div>
-        <div><dt>Outputs</dt><dd>SARIF, JSON, terminal and CycloneDX crypto bill of materials (CBOM)</dd></div>
-        <div><dt>Platforms</dt><dd>macOS, Linux and Windows; air-gapped install available</dd></div>
-        <div><dt>Data</dt><dd>Code never leaves; only dependency checks query the public OSV database</dd></div>
-      </dl>
-      <div class="p-fit">
-        <div><p class="p-fit-k">Built for</p><ul class="p-chips"><li>Software and SaaS companies</li><li>Banks and fintech</li><li>Defense and public sector</li><li>Telecom and e-commerce</li><li>Software agencies</li><li>AI-assisted teams</li></ul></div>
-        <div><p class="p-fit-k">Works with</p><ul class="p-chips"><li>Command line</li><li>VS Code</li><li>Pre-commit checks</li><li>Pull requests</li><li>Docker</li><li>Terraform</li><li>Nginx</li><li>AutoSecOps</li></ul></div>
+<section class="sec white" id="faq" data-tone="white" aria-labelledby="faq-h">
+  <div class="wrap" style="display:block">
+    <div class="faqs"><h2 id="faq-h">Straight answers about Fennec</h2>
+      <div>
+        <details open><summary><h3>What is Fennec, in one sentence?</h3></summary><p>Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline.</p></details>
+        <details><summary><h3>Can Fennec run on-premises or in an air-gapped network?</h3></summary><p>Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database.</p></details>
+        <details><summary><h3>Who decides what blocks a build and what gets ignored?</h3></summary><p>Your team does. With Fennec you choose which severity fails a build. Accepting a finding takes an in-code note that reviewers see in the pull request, and bulk changes are previewed before anything is written. Automatic fixes apply only when you run them.</p></details>
+        <details><summary><h3>Will Fennec slow my developers down?</h3></summary><p>No. Fennec scans in seconds, fast enough to run before every commit, and shows only the issues a branch adds rather than the whole backlog. Developers see findings where they already work: the command line, VS Code, pre-commit and pull requests.</p></details>
+        <details><summary><h3>Won’t it bury my team in false positives?</h3></summary><p>Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code.</p></details>
       </div>
     </div>
-  </details>
-</section>
-
-<!-- ── The close ────────────────────────────────────────────────── -->
-<section class="wrap sec" id="contact" aria-labelledby="contact-h">
-  <div class="p-cta">
-    <p class="sec-tag">Book a demo</p>
-    <h2 class="cta-title" id="contact-h">Scan three of your repositories in two weeks</h2>
-    <p>Pick three repositories and a date. You get real findings, leaked secrets and a crypto readiness score from your own code.</p>
-    <div class="hero-actions">
-      <a class="btn btn-solid btn-lg" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-      <a class="btn btn-ghost btn-lg" href="mailto:anil@singularityrd.com?subject=Fennec%20technical%20brief">Request the technical brief</a>
-    </div>
-    <p class="p-nda">Architecture, deployment and integration details are shared under NDA.</p>
+    <details class="sheet" id="features">
+      <summary><div><h2>Every feature of Fennec</h2><p>For your evaluation team: 38 capabilities in 6 groups.</p></div></summary>
+      <div class="caps"><section><h3>What it checks</h3><ul class="ticksl"><li>Security bugs in your own code, across the major programming languages</li><li>Follows untrusted input, even across files, to where it causes harm</li><li>Knows popular frameworks such as Django, Spring, Rails and Laravel</li><li>Passwords, API keys and tokens, caught before they reach the repository</li><li>Open-source dependencies with known vulnerabilities</li><li>Risky settings in Docker, Terraform, Nginx, Apache, HAProxy, YAML, JSON, XML</li><li>Custom rules, and existing rules reused without a rewrite</li></ul></section><section><h3>Quantum readiness</h3><ul class="ticksl"><li>Finds RSA, DSA, elliptic-curve and Diffie-Hellman use that quantum computers could break</li><li>Shows the CNSA 2.0 migration deadline for each finding</li><li>Recognizes quantum-safe algorithms such as ML-KEM, ML-DSA and hybrids</li><li>Scores your migration with a readiness percentage</li><li>Crypto bill of materials (CBOM) in CycloneDX format, in one run</li></ul></section><section><h3>Fixing and triage</h3><ul class="ticksl"><li>Automatic fixes for supported issues, applied in place</li><li>Diff mode shows only the problems a branch adds</li><li>Shared baselines split findings into new, recurring and resolved</li><li>Interactive terminal review that opens the exact line in your editor</li><li>Mark, ignore or baseline many findings at once, with a preview</li><li>Accept a finding with an in-code note reviewers see in pull requests</li><li>Each rule labeled by tier, so teams can tune noise</li></ul></section><section><h3>Reports and outputs</h3><ul class="ticksl"><li>Standard SARIF reports, including for GitHub code scanning</li><li>JSON output for any tool or pipeline</li><li>Terminal output during local scans</li><li>Audit reports for customer security reviews and SOC 2 evidence</li></ul></section><section><h3>Where it runs</h3><ul class="ticksl"><li>Fast enough to run on every save, commit and pull request</li><li>Command line, on every developer laptop</li><li>VS Code, with findings inline as developers type</li><li>Pre-commit hook stops secrets and new issues before they are committed</li><li>GitHub Action and GitHub App for pull request checks</li><li>Any CI pipeline, failing builds by severity</li><li>MCP server lets AI coding agents check their own code</li><li>AutoSecOps, where findings become tracked cases</li></ul></section><section><h3>Deployment and control</h3><ul class="ticksl"><li>Install with npx, pipx, cargo or a single binary</li><li>Runs on macOS, Linux and Windows</li><li>Your code never leaves your machines</li><li>Air-gapped install; code, secret and crypto scans run fully offline</li><li>Dependency checks look up the public OSV vulnerability database</li><li>Releases verified with published checksums and build attestations</li><li>Single sign-on for team access</li></ul></section></div>
+      <dl class="spec"><div><dt>Scans</dt><dd>Code, secrets, dependencies, configuration files and quantum-weak crypto, in one tool</dd></div><div><dt>Languages</dt><dd>Major languages, including JavaScript, TypeScript, Python, Go, Java, C#, PHP, Ruby, Swift and Rust</dd></div><div><dt>Works with</dt><dd>Command line, VS Code, pre-commit, GitHub pull requests, any CI, AI coding agents, AutoSecOps</dd></div><div><dt>Outputs</dt><dd>SARIF, JSON, terminal and CycloneDX crypto bill of materials (CBOM)</dd></div><div><dt>Platforms</dt><dd>macOS, Linux and Windows; air-gapped install available</dd></div><div><dt>Data</dt><dd>Code never leaves; only dependency checks query the public OSV database</dd></div><div><dt>Built for</dt><dd>Software and SaaS companies, Banks and fintech, Defense and public sector, Telecom and e-commerce, Software agencies, AI-assisted teams</dd></div><div><dt>Works with</dt><dd>Command line, VS Code, Pre-commit checks, Pull requests, Docker, Terraform, Nginx, AutoSecOps</dd></div></dl>
+    </details>
   </div>
-  <nav class="p-more" aria-label="More from Singularity">
-    <p>More from Singularity</p>
-    <a href="foundation-models.html"><b>Singularity Foundation Models</b><span>Our own cybersecurity AI model</span></a>
-    <a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a>
-    <a href="aidr.html"><b>AIDR</b><span>Security for AI</span></a>
-    <a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a>
-    <a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a>
-    <a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a>
-    <a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a>
-  </nav>
 </section>
 
-<!-- ── Next: the following product, as a full-bleed scene ───────── -->
-<section class="reel p-next" aria-label="Next product">
-  <a class="sp" href="sonar.html" aria-labelledby="sp-sonar">
-    <div class="sp-art paint" data-cam data-focus="0.3" data-flip><canvas data-art="sonar" width="1800" height="900" aria-hidden="true"></canvas></div>
-    <div class="shell sp-copy">
-      <p class="sp-meta"><span class="sp-n">Next</span><span>06 / 07</span></p>
-      <h2 class="sp-name" id="sp-sonar">Sonar</h2>
-      <p class="sp-cat">Factory network security</p>
-      <p class="sp-line">Sonar listens to how your machines talk, flags anything suspicious and keeps the evidence. It never sends a single packet to a machine, so production keeps running.</p>
-      <span class="sp-go">Learn more <em>→</em></span>
-    </div>
-  </a>
+<section class="sec fin" id="demo" data-tone="dark" aria-labelledby="demo-h">
+  <div class="wrap"><h2 id="demo-h">Scan three of your repositories in two weeks</h2><p>Pick three repositories and a date. You get real findings, leaked secrets and a crypto readiness score from your own code.</p>
+    <div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><button class="pill" data-contact="brief">Request the technical brief</button></div>
+    <p class="note">Architecture, deployment and integration details are shared under NDA.</p></div>
 </section>
 
+<a class="nextp" data-tone="dark" href="sonar.html"><canvas id="c-next" aria-hidden="true"></canvas><div class="wrap"><small>Next</small><b>Sonar</b><span>Factory network security</span><i class="pill" style="font-style:normal">Meet Sonar</i></div></a>
+<nav class="family" data-tone="dark" aria-label="All products"><ul class="wrap"><li><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a></li><li><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a></li><li><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a></li><li><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a></li><li><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a></li><li><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></li><li><a href="why-singularity.html"><b>Why Singularity</b><span>The proof and the comparison</span></a></li><li><a href="customer-success.html"><b>Customers</b><span>Two teams, before and after</span></a></li></ul></nav>
 </main>
 
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <div class="footer-brand">
-      <a class="brand" href="index.html" aria-label="Singularity — home">
-        <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-      </a>
-      <p>We break in first, with permission. So no one else can.</p>
-      <a class="btn btn-ghost" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="it-ops.html">IT Ops</a><a href="breakpoint.html">Breakpoint</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#pricing">Pricing</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-      <div class="footer-ents">
-        <p class="footer-head">Companies</p>
-        <p><b>United States</b>Singularity Research and Development Inc.</p>
-        <p><b>Türkiye</b>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</p>
-        <p><b>South Korea</b>Singularity Korea</p>
-      </div>
-    </nav>
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="world">
-    <div class="footer-art paint"><canvas data-art="world" width="2400" height="620" aria-hidden="true"></canvas></div>
-    <nav class="world-nav" aria-label="Products in the picture">
-      <a href="autosecops.html" style="--x: 7.2%">AutoSecOps</a><a href="aidr.html" style="--x: 21.5%">AIDR</a><a href="it-ops.html" style="--x: 36.6%">IT Ops</a><a href="breakpoint.html" style="--x: 50%">Breakpoint</a><a href="fennec.html" style="--x: 64%">Fennec</a><a href="sonar.html" style="--x: 77.6%">Sonar</a><a href="robodr.html" style="--x: 92.5%">RoboDR</a>
-    </nav>
-  </div>
-  <div class="shell">
-    <p class="footer-tag" aria-hidden="true">Offense-proven. <span>Defense-grade.</span></p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
 </footer>
 
-<script src="art.js" defer></script>
-<script src="home.js" defer></script>
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
 </body>
 </html>

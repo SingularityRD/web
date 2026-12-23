@@ -1,72 +1,147 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>From alert queues to one operating rhythm — AutoSecOps</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connect your security tools into one SOC workflow | Singularity</title>
+<meta name="description" content="Where security operations lose time between detection, investigation and response, and how one layer over the tools you already own removes the waiting." />
+<link rel="canonical" href="https://www.singularityrd.com/blog-security-operations.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
 <meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://www.singularityrd.com/blog-security-operations.html" />
-<meta property="og:title" content="From alert queues to one operating rhythm — AutoSecOps" />
-<meta property="og:description" content="Why connecting the security tools you already own can remove the waiting between detection, investigation, action and proof." />
+<meta property="og:title" content="Connect your security tools into one SOC workflow" />
+<meta property="og:description" content="Where security operations lose time between detection, investigation and response, and how one layer over the tools you already own removes the waiting." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary_large_image" /><meta name="description" content="Why connecting the security tools you already own can remove the waiting between detection, investigation, action and proof." /><link rel="canonical" href="https://www.singularityrd.com/blog-security-operations.html" /><link rel="icon" href="assets/favicon.svg" type="image/svg+xml" /><link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="chrome.css" /><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TechArticle", "@id": "https://www.singularityrd.com/blog-security-operations.html#page", "url": "https://www.singularityrd.com/blog-security-operations.html", "headline": "From alert queues to one operating rhythm.", "description": "Why connecting the security tools you already own can remove the waiting between detection, investigation, action and proof.", "image": "https://www.singularityrd.com/assets/og-v4.jpg", "inLanguage": "en-US", "publisher": {"@type": "Organization", "@id": "https://www.singularityrd.com/#organization", "name": "Singularity Research and Development Inc.", "url": "https://www.singularityrd.com/"}, "author": {"@id": "https://www.singularityrd.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Singularity", "item": "https://www.singularityrd.com/"}, {"@type": "ListItem", "position": 2, "name": "From alert queues to one operating rhythm.", "item": "https://www.singularityrd.com/blog-security-operations.html"}]}]}</script>
-</head><body class="article-page"><header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Connect your security tools into one SOC workflow" />
+<meta name="twitter:description" content="Where security operations lose time between detection, investigation and response, and how one layer over the tools you already own removes the waiting." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/blog-security-operations.html#page",
+   "url": "https://www.singularityrd.com/blog-security-operations.html",
+   "headline": "From alert queues to one operating rhythm.",
+   "description": "Where security operations lose time between detection, investigation and response, and how one layer over the tools you already own removes the waiting.",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   },
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "From alert queues to one operating rhythm.",
+     "item": "https://www.singularityrd.com/blog-security-operations.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="itops">
 
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
-</header><main><article class="article-shell"><a class="case-back" href="blog.html">← Back to Insights</a><header class="article-hero"><p class="eyebrow">Security operations · 6 min read</p><h1>From alert queues to one operating rhythm.</h1><p class="article-dek">The goal is not another dashboard. It is less waiting between a signal, a decision, a safe action and proof that the action worked.</p></header><div class="article-layout"><aside><p class="post-meta">THE SHORT VERSION</p><p>Keep your existing tools. Give them one investigation and response layer.</p></aside><div class="article-body"><p>Security teams rarely lack data. They lack the time and shared context to turn that data into a decision. One alert lives in an endpoint console, another in a cloud log and the response in a ticket. The operator becomes the integration layer.</p><h2>Where the time goes</h2><p>Manual work repeats itself: open the alert, gather context, compare signals, decide severity, find the right owner, choose an action and document what happened. Each step may be reasonable on its own. Together, they create a queue that grows faster than the team.</p><h2>One operating layer changes the handoffs</h2><p>AutoSecOps connects the tools and sensors a team already trusts. It groups related signals, investigates the likely story, prioritizes the work and proposes the next safe action. The important part is continuity: the evidence used to make the decision stays attached to the action and its verification.</p><p>That lets analysts spend more time on hunting, exceptions and judgment—not repeating the same context gathering for every alert.</p><h2>Automation needs boundaries</h2><p>Speed is useful only when the team can explain it. Policy rails define which actions can run automatically, which require approval and which must always be blocked. Every prompt, tool call and response can be recorded in the same trace.</p><blockquote>Automate the repeatable work. Keep the consequential decisions legible.</blockquote><p>The result is a security operation that gets faster without becoming a black box: minutes to a first verdict, a clear owner for the next step and evidence ready as the work happens.</p><a class="btn btn-solid btn-lg article-cta" href="autosecops.html">See how AutoSecOps works <span class="chev">›</span></a></div></div></article></main><footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="autosecops.html#workflows">Workflows</a><a href="autosecops.html#cases">Cases</a><a href="why-singularity.html#pricing">Pricing</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-    </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="why-singularity.html#research">Research</a><i>/</i><span aria-current="page">One operating rhythm</span></nav>
+    <h1>From alert queues to one operating rhythm.</h1>
+    <p class="lede">The goal is not another dashboard. It is less waiting between a signal, a decision, a safe action and proof that the action worked.</p>
+    <p class="meta">Security operations · 6 min read</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="One operating rhythm"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>Keep your existing tools. Give them one investigation and response layer.</p></aside>
+<div class="prose">
+<p>Security teams rarely lack data. They lack the time and shared context to turn that data into a decision. One alert lives in an endpoint console, another in a cloud log and the response in a ticket. The operator becomes the integration layer.</p><h2>Where the time goes</h2><p>Manual work repeats itself: open the alert, gather context, compare signals, decide severity, find the right owner, choose an action and document what happened. Each step may be reasonable on its own. Together, they create a queue that grows faster than the team.</p><h2>One operating layer changes the handoffs</h2><p>AutoSecOps connects the tools and sensors a team already trusts. It groups related signals, investigates the likely story, prioritizes the work and proposes the next safe action. The important part is continuity: the evidence used to make the decision stays attached to the action and its verification.</p><p>That lets analysts spend more time on hunting, exceptions and judgment, not repeating the same context gathering for every alert.</p><h2>Automation needs boundaries</h2><p>Speed is useful only when the team can explain it. Policy rails define which actions can run automatically, which require approval and which must always be blocked. Every prompt, tool call and response can be recorded in the same trace.</p><blockquote>Automate the repeatable work. Keep the consequential decisions legible.</blockquote><p>The result is a security operation that gets faster without becoming a black box: minutes to a first verdict, a clear owner for the next step and evidence ready as the work happens.</p><a class="pill solid" href="autosecops.html">See how AutoSecOps works</a>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Keep going.</h2></div><div class="two"><article><a href="autosecops.html"><small>Product</small><h3>AutoSecOps</h3><p>The agentic SOC that investigates every alert.</p></a></article><article><a href="agentic-soc.html"><small>Guide</small><h3>What is an agentic SOC?</h3><p>How agents investigate every alert, and how to run one air-gapped.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="shell footer-legal">
-    <p><strong>Singularity Research and Development Inc.</strong> is incorporated in Delaware, with offices in the <strong>United States</strong> and <strong>Türkiye</strong>. We are a frontier AI security lab building <strong>AutoSecOps</strong> and <strong>AIDR</strong>.</p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
-</footer><script src="site.js" defer></script>
-</body></html>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

@@ -1,18 +1,16 @@
 ---
-title: "From alert queues to one operating rhythm — AutoSecOps"
-description: "Why connecting the security tools you already own can remove the waiting between detection, investigation, action and proof."
+title: "Connect your security tools into one SOC workflow | Singularity"
+description: "Where security operations lose time between detection, investigation and response, and how one layer over the tools you already own removes the waiting."
 url: https://www.singularityrd.com/blog-security-operations.html
 ---
-
-[← Back to Insights](https://www.singularityrd.com/blog.html)
-
-Security operations · 6 min read
 
 # From alert queues to one operating rhythm.
 
 The goal is not another dashboard. It is less waiting between a signal, a decision, a safe action and proof that the action worked.
 
-THE SHORT VERSION
+Security operations · 6 min read
+
+The short version
 
 Keep your existing tools. Give them one investigation and response layer.
 
@@ -26,7 +24,7 @@ Manual work repeats itself: open the alert, gather context, compare signals, dec
 
 AutoSecOps connects the tools and sensors a team already trusts. It groups related signals, investigates the likely story, prioritizes the work and proposes the next safe action. The important part is continuity: the evidence used to make the decision stays attached to the action and its verification.
 
-That lets analysts spend more time on hunting, exceptions and judgment—not repeating the same context gathering for every alert.
+That lets analysts spend more time on hunting, exceptions and judgment, not repeating the same context gathering for every alert.
 
 ## Automation needs boundaries
 
@@ -36,4 +34,18 @@ Automate the repeatable work. Keep the consequential decisions legible.
 
 The result is a security operation that gets faster without becoming a black box: minutes to a first verdict, a clear owner for the next step and evidence ready as the work happens.
 
-[See how AutoSecOps works ›](https://www.singularityrd.com/autosecops.html)
+[See how AutoSecOps works](https://www.singularityrd.com/autosecops.html)
+
+## Keep going.
+
+Product
+
+### AutoSecOps
+
+The agentic SOC that investigates every alert.
+
+Guide
+
+### What is an agentic SOC?
+
+How agents investigate every alert, and how to run one air-gapped.

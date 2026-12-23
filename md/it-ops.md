@@ -4,37 +4,60 @@ description: "IT Ops is an AI on-call engineer. It groups alerts into one incide
 url: https://www.singularityrd.com/it-ops.html
 ---
 
-IT Ops · AI on-call engineer
-
-# IT failures fixed faster, safely and on the record.
+# IT Ops: AI on-call engineer. IT failures fixed faster, safely and on the record.
 
 IT Ops works the night shift. It turns alert noise into one incident, proves the cause, proposes an approved fix and asks for your approval.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [See the difference](https://www.singularityrd.com/it-ops.html#story)
-
-The same hours, twice
+[Book a demo](https://calendly.com/anill-yagiz/singularity)[Watch it happen](https://www.singularityrd.com/it-ops.html#story)
 
 ## 3 a.m. A bad release takes down checkout
 
 An online store, 3 a.m. Last night's update leaks memory. The checkout service starts throwing errors, and three monitoring tools fire at once.
 
-| Time | Without IT Ops | With IT Ops |
-| --- | --- | --- |
-| 03:00 | Dozens of alerts hit the on-call engineer's phone. Nobody can tell which service or team owns them. | IT Ops merges the alerts into one incident and opens a ticket for the owning team. |
-| 03:15 | The trail runs across five separate screens. An expert colleague gets woken up by a call. | One card reaches the on-call phone: cause, evidence, a rollback already dry-run. One tap approves it. |
-| 04:10 | Someone restarts the system. It helps for now. Nobody writes down what was done. | Error rates and health checks confirm the fix. The ticket closes and the lesson is saved. |
-| 08:30 | Management asks what happened. There is no clear answer and no record. | Management opens the record: who approved what, on which evidence, and when. The report is ready. |
-| How it ends | Lost sales, a tired team, no answers for audit | Service restored, verified and on record by morning |
+03:00
 
-Why IT Ops
+- **Without IT Ops**: Dozens of alerts hit the on-call engineer's phone. Nobody can tell which service or team owns them.
+- **With IT Ops**: IT Ops merges the alerts into one incident and opens a ticket for the owning team.
+
+03:15
+
+- **Without IT Ops**: The trail runs across five separate screens. An expert colleague gets woken up by a call.
+- **With IT Ops**: One card reaches the on-call phone: cause, evidence, a rollback already dry-run. One tap approves it.
+
+04:10
+
+- **Without IT Ops**: Someone restarts the system. It helps for now. Nobody writes down what was done.
+- **With IT Ops**: Error rates and health checks confirm the fix. The ticket closes and the lesson is saved.
+
+08:30
+
+- **Without IT Ops**: Management asks what happened. There is no clear answer and no record.
+- **With IT Ops**: Management opens the record: who approved what, on which evidence, and when. The report is ready.
+
+- **Without IT Ops**: Lost sales, a tired team, no answers for audit
+- **With IT Ops**: Service restored, verified and on record by morning
+
+## Three nights nobody has to get up for.
+
+Every fix comes from an approved catalog, is tried first and waits for one tap.
+
+IT Ops, an example
+
+1. Groups Three monitoring tools, one incident, one owner One ticket
+2. Proves Memory climbs from the minute the release went live Evidence
+3. Prepares Roll back to the previous release, already dry-run Ready
+4. Asks you Approve the rollback? Your call
+5. Confirms Error rates and health checks are back to normal Verified
+
+Checkout is back. The report is written before management asks.
 
 ## Six reasons to choose IT Ops
-
-01 · Detect
 
 ### Every alert lands as one incident with an owner
 
 Each team brought its own monitoring tool, so one problem arrives as five alerts. IT Ops merges them into one incident and takes the service, environment and owner from your service catalog. Your engineer knows at a glance what broke and whose it is.
+
+Detect in detail
 
 - Alerts from Zabbix, Datadog, Grafana, Splunk and more
 - Any tool that sends JSON connects through a webhook
@@ -42,22 +65,22 @@ Each team brought its own monitoring tool, so one problem arrives as five alerts
 - Optional service map and service level charts per incident
 - Agents for Linux, Windows and Kubernetes, no code changes
 
-02 · Investigate
-
 ### The root cause arrives with its evidence
 
 Finding the cause often takes longer than fixing it. The IT Ops investigator reads your systems with read-only access and ties every claim to a real data point. It flags what it cannot prove and names the sources it could not reach.
+
+Investigate in detail
 
 - Every claim matched to a real tool call
 - Unsupported claims marked as hypotheses
 - Read-only investigator with no write access at all
 - Similar past incidents and the fixes that worked
 
-03 · Act
-
 ### Fixes your team already trusts, applied with approval
 
 Security will not let an AI run free-form commands in production. IT Ops cannot write commands. It picks a fix from a catalog you approved, on systems in your inventory, and shows a dry run, a rehearsal that changes nothing, and the rollback plan before anyone says yes.
+
+Act in detail
 
 - Restarts, cleanups and rollbacks for Linux, Windows and IIS
 - Kubernetes, Docker, Argo CD and Helm release rollbacks
@@ -65,11 +88,11 @@ Security will not let an AI run free-form commands in production. IT Ops cannot 
 - Disk, port, DNS and certificate expiry checks
 - Approve or reject in the web, Teams or Slack
 
-04 · Control
-
 ### People step in as the risk grows
 
 Checks that change nothing run on their own. Small, reversible fixes run automatically only where you allow it. High-impact fixes always wait for a person, and the requester can never approve their own request. Policy can raise a risk level, never lower it.
+
+Control in detail
 
 - Caps on how many systems one action touches
 - Approval required during change freeze windows
@@ -77,11 +100,11 @@ Checks that change nothing run on their own. Small, reversible fixes run automat
 - Forbidden actions cannot run with any approval
 - Sign-in through Entra ID, Okta or Active Directory
 
-05 · Safety
-
 ### Safety rules no setting can switch off
 
 An AI with the keys to production worries every CISO. In IT Ops the core safety rules are built into the code. No setting, license or AI output can relax them. A fix that fails its checks rolls back on its own and goes to a person.
+
+Safety in detail
 
 - Success measured by metrics and health checks, not AI
 - Temporary changes revert when their time runs out
@@ -89,11 +112,11 @@ An AI with the keys to production worries every CISO. In IT Ops the core safety 
 - One emergency stop halts every automated change
 - Emergency stop works even after the license expires
 
-06 · Record
-
 ### When the auditor asks, the answer is ready
 
 Who touched production at 3 a.m., and who approved it? IT Ops writes every step to an append-only log that shows any later edit. Records flow to your security monitoring, and management gets a report of incidents, actions and rollbacks.
+
+Record in detail
 
 - Tamper-evident log checked against an external copy
 - Audit records sent to your security monitoring system (SIEM)
@@ -101,11 +124,9 @@ Who touched production at 3 a.m., and who approved it? IT Ops writes every step 
 - Only fixes confirmed to work are remembered
 - Team ratings show when to expand automation
 
-Before and after
-
 ## From night chaos to a closed loop
 
-| What | Before | With IT Ops |
+| What changes | Before | With IT Ops |
 | --- | --- | --- |
 | Alerts | The same problem arrives as five separate alerts | One incident with service, environment and owner |
 | Root cause | Chased across five screens with an expert on call | Shown with evidence, unproven claims flagged |
@@ -113,7 +134,23 @@ Before and after
 | Did it work | Someone assumes the restart helped | Metrics and health checks confirm it |
 | Audit | Who did what, and why, written down nowhere | Every step on a tamper-evident record |
 
-Straight talk
+## Watch first. Grant authority later.
+
+### Scope it together
+
+Pick services, tools and team, and agree on success. You bring one Linux server; we handle setup.
+
+### Observe and suggest
+
+For a few weeks IT Ops only finds incidents and suggests fixes. Your team rates them. Nothing is written.
+
+### Act in test
+
+Approved fixes run in your test environment only, so the team sees the full loop safely.
+
+### Act in production
+
+With your approval, fixes move to production. Only the small fixes you choose run automatically.
 
 ## What IT Ops will not do
 
@@ -133,43 +170,13 @@ Broad-impact actions always need a person's approval, and the person who asked c
 
 IT Ops comes with no promised gains. We measure them with you on your own incidents, and savings use only figures you enter.
 
-How you start
-
-## Watch first. Grant authority later.
-
-1
-
-### Scope it together
-
-Pick services, tools and team, and agree on success. You bring one Linux server; we handle setup.
-
-2
-
-### Observe and suggest
-
-For a few weeks IT Ops only finds incidents and suggests fixes. Your team rates them. Nothing is written.
-
-3
-
-### Act in test
-
-Approved fixes run in your test environment only, so the team sees the full loop safely.
-
-4
-
-### Act in production
-
-With your approval, fixes move to production. Only the small fixes you choose run automatically.
-
-Questions buyers ask
-
-## Questions about IT Ops
+## Straight answers about IT Ops
 
 ### What is Singularity IT Ops, in plain terms?
 
 Singularity IT Ops is an AI on-call engineer for IT incidents. It merges alerts into one incident, finds the root cause with evidence, proposes a fix from your approved catalog, applies it with approval, verifies it with health checks and records every step.
 
-### Can it run on our own servers, even air‑gapped?
+### Can it run on our own servers, even air-gapped?
 
 Yes. IT Ops installs in your environment on one Linux server or Kubernetes, with no vendor-run cloud. It also runs air-gapped, with no internet, from one offline bundle with a local AI model. Passwords, names and addresses are masked before any text reaches the AI.
 
@@ -185,7 +192,9 @@ No. IT Ops passes alert, log and comment text to the model as untrusted data. Wh
 
 No. IT Ops reads the tools you already run, such as Zabbix, Datadog, Grafana and Splunk, opens tickets in Jira or ServiceNow and sends approvals to Teams or Slack. Your team keeps working in the screens it knows.
 
-**Every feature of IT Ops** The full list for your evaluation team: 48 capabilities in 8 groups.
+## Every feature of IT Ops
+
+For your evaluation team: 48 capabilities in 8 groups.
 
 ### Alerts and monitoring
 
@@ -265,42 +274,15 @@ No. IT Ops reads the tools you already run, such as Zabbix, Datadog, Grafana and
 - **Access control**: SSO via OIDC or SAML 2.0, AD and LDAP; viewer, operator and admin roles
 - **Data**: Single-tenant; sensitive text masked before the AI; KVKK (Türkiye's data protection law) erasure requests honored
 - **Languages**: Interface and documentation in Turkish and English
-
-Built for
-
-- IT managers
-- On-call engineers
-- Security and compliance teams
-- Executive leadership
-- Finance leaders
-
-Works with
-
-- Zabbix
-- Datadog
-- Grafana
-- Splunk
-- Jira
-- ServiceNow
-- Microsoft Teams
-- Slack
-
-Book a demo
+- **Built for**: IT managers, On-call engineers, Security and compliance teams, Executive leadership, Finance leaders
+- **Works with**: Zabbix, Datadog, Grafana, Splunk, Jira, ServiceNow, Microsoft Teams, Slack
 
 ## See IT Ops on your own incidents
 
 We handle the setup. IT Ops starts by only watching and suggesting, and you decide when it may act.
 
-[Book a demo ›](https://calendly.com/anill-yagiz/singularity) [Request the technical brief](mailto:anil@singularityrd.com?subject=IT%20Ops%20technical%20brief)
+[Book a demo](https://calendly.com/anill-yagiz/singularity)
 
 Architecture, deployment and integration details are shared under NDA.
 
-Next04 / 07
-
-## Breakpoint
-
-AI pentester
-
-Breakpoint attacks your code, web apps, APIs and AI apps every day, like a real attacker. It reports only what it can prove, and hands you the fix.
-
-Learn more →
+Next **Fennec** Code security scannerMeet Fennec

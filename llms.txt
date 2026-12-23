@@ -46,6 +46,7 @@ The model:
 ## Guides
 
 - [What is an agentic SOC?](https://www.singularityrd.com/agentic-soc.html): Definition, how it works, SOAR and copilots compared, running it air-gapped, and ten questions for any vendor.
+- [Yerli agentic SOC nedir, nasıl seçilir? (Turkish)](https://www.singularityrd.com/yerli-agentic-soc.html): Agentic SOC guide for organizations in Türkiye: data and model control, KVKK, BDDK and Law No. 7545, running without internet, ten questions for any vendor.
 - [How to secure Claude Code, Codex and other AI coding agents](https://www.singularityrd.com/secure-ai-coding-agents.html): The real risks, five layers of control, why deny lists are not enough, and a checklist.
 
 ## Research

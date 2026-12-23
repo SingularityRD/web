@@ -12,7 +12,7 @@
   },
   "scene": {
     "title": "A “run” command nobody sent",
-    "setup": "Night shift in a warehouse. A humanoid robot stands at its post. At 02:47 a device nobody recognizes starts sending it commands over the network.",
+    "setup": "Night shift in a warehouse. A four-legged robot stands at its post. At 02:47 a device nobody recognizes starts sending it commands over the network.",
     "without": [
       { "t": "02:47", "p": "The stranger tells the robot to run. The robot obeys, because nothing checks who sent it." },
       { "t": "02:48", "p": "The robot strides across the floor toward the racks. No alert reaches the security team." },

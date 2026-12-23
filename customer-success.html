@@ -1,196 +1,149 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Customer success: agentic SOC in practice | Singularity</title>
-<meta property="og:type" content="article" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer success: agentic SOC in practice | Singularity</title>
+<meta name="description" content="Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations." />
+<link rel="canonical" href="https://www.singularityrd.com/customer-success.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
 <meta property="og:url" content="https://www.singularityrd.com/customer-success.html" />
-<meta property="og:title" content="Customer success: agentic SOC in practice | Singularity" />
+<meta property="og:title" content="Customer stories: agentic SOC in practice" />
 <meta property="og:description" content="Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
 <meta name="twitter:card" content="summary_large_image" />
-  <meta name="description" content="Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations." />
-  <link rel="canonical" href="https://www.singularityrd.com/customer-success.html" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="chrome.css" />
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.singularityrd.com/customer-success.html#page", "url": "https://www.singularityrd.com/customer-success.html", "name": "From alert backlog to proof.", "description": "Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations.", "image": "https://www.singularityrd.com/assets/og-v4.jpg", "inLanguage": "en-US", "publisher": {"@type": "Organization", "@id": "https://www.singularityrd.com/#organization", "name": "Singularity Research and Development Inc.", "url": "https://www.singularityrd.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Singularity", "item": "https://www.singularityrd.com/"}, {"@type": "ListItem", "position": 2, "name": "From alert backlog to proof.", "item": "https://www.singularityrd.com/customer-success.html"}]}]}</script>
+<meta name="twitter:title" content="Customer stories: agentic SOC in practice" />
+<meta name="twitter:description" content="Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.singularityrd.com/customer-success.html#page",
+   "url": "https://www.singularityrd.com/customer-success.html",
+   "name": "From alert backlog to proof.",
+   "description": "Read anonymized AutoSecOps customer success case studies covering alert triage, threat hunting and audit-ready security operations.",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "inLanguage": "en-US",
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "From alert backlog to proof.",
+     "item": "https://www.singularityrd.com/customer-success.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
-<body id="top" class="case-page">
+<body class="doc" data-scene="keep">
 
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
+<!-- /nav -->
 
-<main>
-  <section class="case-hero shell" aria-labelledby="case-hero-title">
-    <a class="case-back" href="why-singularity.html#customer-success">← Back to Customer Success</a>
-    <p class="eyebrow">Customer success / case studies</p>
-    <h1 id="case-hero-title">From alert backlog to proof.</h1>
-    <p class="case-hero-lede">Two anonymized pilot narratives showing how security teams use AutoSecOps to move faster without giving up control, context or evidence.</p>
-    <div class="case-hero-meta" aria-label="Case study overview">
-      <div><b>02</b><span>pilot narratives</span></div>
-      <div><b>01</b><span>shared data plane</span></div>
-      <div><b>06</b><span>minute read</span></div>
-    </div>
-    <p class="case-disclaimer">Customer names, dates and measured outcomes are intentionally withheld until approved for publication. The stories below describe the deployment pattern and operational change.</p>
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Customers</span></nav>
+    <h1>From alert backlog to proof.</h1>
+    <p class="lede">Two security teams that moved faster with AutoSecOps, and kept control, context and evidence.</p>
+    <p class="meta">Names, dates and measured results are withheld until the customers approve them.</p>
+    <div class="acts2"><a class="pill white" href="#defense-prime">Defense prime</a><a class="pill" href="#fintech-scaleup">Fintech scale-up</a></div>
   </section>
-
-  <section class="case-studies shell" aria-label="Customer success case studies">
-    <article class="case-study" id="defense-prime">
-      <div class="case-study-head">
-        <div>
-          <p class="case-label">01 / PILOT / DEFENSE</p>
-          <h2>How a defense prime moved from alert triage to threat hunting</h2>
-        </div>
-        <span class="case-index" aria-hidden="true">01</span>
-      </div>
-
-      <p class="case-summary">The team already had strong controls. The bottleneck was the queue between an alert arriving and an analyst understanding what it meant.</p>
-
-      <dl class="case-facts">
-        <div><dt>Situation</dt><dd>Alerts spread across endpoint, network and cloud tools.</dd></div>
-        <div><dt>Goal</dt><dd>Give analysts time back for investigation and hunting.</dd></div>
-        <div><dt>Focus</dt><dd>Shared telemetry, AI triage and evidence-backed response.</dd></div>
-      </dl>
-
-      <div class="case-study-body">
-        <div>
-          <p class="case-kicker">01 — Before</p>
-          <h3>The team was busy opening queues.</h3>
-          <p>Each tool carried a different fragment of the incident. Analysts had to correlate alerts by hand, repeat the same context gathering and decide which action was safe before they could start hunting.</p>
-        </div>
-        <div>
-          <p class="case-kicker">02 — What changed</p>
-          <h3>One investigation, with the stack intact.</h3>
-          <p>Existing telemetry fed a shared data plane. AutoSecOps grouped related signals, produced an initial verdict and attached the evidence an analyst needed. Containment stayed behind policy rails and human approval for risky actions.</p>
-        </div>
-        <div>
-          <p class="case-kicker">03 — After</p>
-          <h3>Analysts could hunt instead of triage.</h3>
-          <p>The operating rhythm shifted from “which alert do we open next?” to “what does this attacker path tell us?” The machine handled repetitive decisions while the team kept ownership of the judgment calls.</p>
-        </div>
-      </div>
-
-      <div class="case-result">
-        <p class="case-kicker">Operational shift</p>
-        <p>From fragmented alert handling to a prioritized investigation queue with a defensible evidence trail.</p>
-      </div>
-    </article>
-
-    <article class="case-study" id="fintech-scaleup">
-      <div class="case-study-head">
-        <div>
-          <p class="case-label">02 / PILOT / FINTECH</p>
-          <h2>How a 500-device fintech built an audit-ready operating rhythm</h2>
-        </div>
-        <span class="case-index" aria-hidden="true">02</span>
-      </div>
-
-      <p class="case-summary">The company did not need another dashboard. It needed every security decision to leave a clear trail that an operator, auditor and executive could understand.</p>
-
-      <dl class="case-facts">
-        <div><dt>Situation</dt><dd>Five hundred devices and a growing set of security obligations.</dd></div>
-        <div><dt>Goal</dt><dd>Turn daily security work into evidence without extra reporting.</dd></div>
-        <div><dt>Focus</dt><dd>Coverage, remediation ownership and an audit-ready chain.</dd></div>
-      </dl>
-
-      <div class="case-study-body">
-        <div>
-          <p class="case-kicker">01 — Before</p>
-          <h3>Evidence lived in too many places.</h3>
-          <p>Device findings, tickets and policy checks were maintained in separate workflows. Preparing a review meant reconstructing what happened, who approved it and whether the fix had actually been verified.</p>
-        </div>
-        <div>
-          <p class="case-kicker">02 — What changed</p>
-          <h3>Every action carried its context.</h3>
-          <p>Endpoint and security telemetry were connected to the same investigation view. Findings linked to ownership, response and verification, so the record grew as the work happened rather than during an audit scramble.</p>
-        </div>
-        <div>
-          <p class="case-kicker">03 — After</p>
-          <h3>Readiness became a daily property.</h3>
-          <p>The security team could show coverage, explain decisions and surface unresolved risk from one place. Reporting became the by-product of operating the system, not a second system to maintain.</p>
-        </div>
-      </div>
-
-      <div class="case-result">
-        <p class="case-kicker">Operational shift</p>
-        <p>From assembling evidence after the fact to building an audit-ready chain as the team detects, responds and verifies.</p>
-      </div>
-    </article>
-  </section>
-
-  <section class="case-cta shell" aria-labelledby="case-cta-title">
-    <div>
-      <p class="eyebrow">Your operating model</p>
-      <h2 id="case-cta-title">Make the next investigation easier to prove.</h2>
-    </div>
-    <a class="btn btn-solid btn-lg" href="why-singularity.html#contact">Talk through your stack <span class="chev">›</span></a>
-  </section>
+</div>
+<div class="read" data-tone="white"><div class="wrap">
+<section class="study" id="defense-prime"><p class="k">Defense prime, pilot</p><h2>How a defense prime moved from alert triage to threat hunting</h2><p>The team already had strong controls. The bottleneck was the queue between an alert arriving and an analyst understanding what it meant.</p>
+  <dl><div><dt>Situation</dt><dd>Alerts spread across endpoint, network and cloud tools.</dd></div><div><dt>Goal</dt><dd>Give analysts time back for investigation and hunting.</dd></div><div><dt>Focus</dt><dd>Shared telemetry, AI triage and evidence-backed response.</dd></div></dl>
+  <ol class="three"><li class="rise"><p class="k">Before</p><h3>The team was busy opening queues.</h3><p>Each tool carried a different fragment of the incident. Analysts had to correlate alerts by hand, repeat the same context gathering and decide which action was safe before they could start hunting.</p></li><li class="rise"><p class="k">What changed</p><h3>One investigation, with the stack intact.</h3><p>Existing telemetry fed a shared data plane. AutoSecOps grouped related signals, produced an initial verdict and attached the evidence an analyst needed. Containment stayed behind policy rails and human approval for risky actions.</p></li><li class="rise"><p class="k">After</p><h3>Analysts could hunt instead of triage.</h3><p>The operating rhythm shifted from “which alert do we open next?” to “what does this attacker path tell us?” The machine handled repetitive decisions while the team kept ownership of the judgment calls.</p></li></ol>
+  <blockquote>From fragmented alert handling to a prioritized investigation queue with a defensible evidence trail.</blockquote></section>
+<section class="study" id="fintech-scaleup"><p class="k">Fintech scale-up, pilot</p><h2>How a 500-device fintech built an audit-ready operating rhythm</h2><p>The company did not need another dashboard. It needed every security decision to leave a clear trail that an operator, auditor and executive could understand.</p>
+  <dl><div><dt>Situation</dt><dd>Five hundred devices and a growing set of security obligations.</dd></div><div><dt>Goal</dt><dd>Turn daily security work into evidence without extra reporting.</dd></div><div><dt>Focus</dt><dd>Coverage, remediation ownership and an audit-ready chain.</dd></div></dl>
+  <ol class="three"><li class="rise"><p class="k">Before</p><h3>Evidence lived in too many places.</h3><p>Device findings, tickets and policy checks were maintained in separate workflows. Preparing a review meant reconstructing what happened, who approved it and whether the fix had actually been verified.</p></li><li class="rise"><p class="k">What changed</p><h3>Every action carried its context.</h3><p>Endpoint and security telemetry were connected to the same investigation view. Findings linked to ownership, response and verification, so the record grew as the work happened rather than during an audit scramble.</p></li><li class="rise"><p class="k">After</p><h3>Readiness became a daily property.</h3><p>The security team could show coverage, explain decisions and surface unresolved risk from one place. Reporting became the by-product of operating the system, not a second system to maintain.</p></li></ol>
+  <blockquote>From assembling evidence after the fact to building an audit-ready chain as the team detects, responds and verifies.</blockquote></section>
+</div></div>
+<section class="sec fin" data-tone="dark"><div class="wrap"><h2>Make the next investigation easier to prove.</h2><div class="acts2"><a class="pill white" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo</a><a class="pill" href="autosecops.html">See AutoSecOps</a></div></div></section>
 </main>
 
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="autosecops.html#workflows">Workflows</a><a href="autosecops.html#cases">Cases</a><a href="why-singularity.html#pricing">Pricing</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-    </nav>
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="shell footer-legal">
-    <p><strong>Singularity Research and Development Inc.</strong> is incorporated in Delaware, with offices in the <strong>United States</strong> and <strong>Türkiye</strong>. We are a frontier AI security lab building <strong>AutoSecOps</strong> and <strong>AIDR</strong>.</p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
 </footer>
 
-<script src="site.js" defer></script>
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
 </body>
 </html>

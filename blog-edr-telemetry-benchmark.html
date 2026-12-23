@@ -1,176 +1,207 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Singularity AutoSecOps EDR Ranks #1 | Linux and Windows</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDR telemetry benchmark: Linux and Windows | Singularity</title>
+<meta name="description" content="See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms." />
+<link rel="canonical" href="https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" />
+<meta property="og:title" content="EDR telemetry benchmark: Linux and Windows" />
+<meta property="og:description" content="See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-
-  <meta name="description" content="See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms." />
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <meta name="author" content="Singularity Research and Development Inc." />
-  <meta name="keywords" content="Singularity AutoSecOps EDR, SentinelOne alternative, CrowdStrike Falcon alternative, Microsoft Defender for Endpoint alternative, Cortex XDR alternative, EDR telemetry benchmark, Linux EDR, Windows EDR, AI EDR" />
-  <link rel="canonical" href="https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Singularity Research and Development Inc." />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Singularity AutoSecOps EDR ranks #1 on Linux and Windows" />
-  <meta property="og:description" content="See the #1 Linux and Windows telemetry result and the criteria that matter when evaluating enterprise EDR platforms." />
-  <meta property="og:url" content="https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" />
-  <meta property="article:published_time" content="2026-09-04" />
-  <meta property="article:modified_time" content="2026-09-04" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Singularity AutoSecOps EDR ranks #1" />
-  <meta name="twitter:description" content="See why Singularity AutoSecOps EDR led our Linux and Windows telemetry evaluation." />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="chrome.css" />
-  <script type="application/ld+json">
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="EDR telemetry benchmark: Linux and Windows" />
+<meta name="twitter:description" content="See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "TechArticle",
-        "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#article",
-        "headline": "Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks",
-        "description": "Singularity AutoSecOps EDR ranked first in our Linux and Windows telemetry evaluation. This guide explains the result and how to compare enterprise EDR platforms.",
-        "datePublished": "2026-09-04",
-        "dateModified": "2026-09-04",
-        "inLanguage": "en-US",
-        "articleSection": "EDR",
-        "keywords": ["Singularity AutoSecOps EDR", "SentinelOne alternative", "CrowdStrike Falcon alternative", "Microsoft Defender for Endpoint alternative", "Cortex XDR alternative", "EDR telemetry benchmark", "Linux EDR", "Windows EDR", "endpoint telemetry", "AI EDR"],
-        "author": { "@id": "https://www.singularityrd.com/#organization" },
-        "publisher": { "@id": "https://www.singularityrd.com/#organization" },
-        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" },
-        "about": { "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#product" }
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://www.singularityrd.com/#organization",
-        "name": "Singularity Research and Development Inc.",
-        "url": "https://www.singularityrd.com/",
-        "logo": "https://www.singularityrd.com/assets/logo.svg"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#product",
-        "name": "Singularity AutoSecOps EDR",
-        "applicationCategory": "SecurityApplication",
-        "operatingSystem": "Linux, Windows",
-        "description": "Endpoint detection and response software that collects and explains endpoint activity for detection, investigation, response and verification.",
-        "publisher": { "@id": "https://www.singularityrd.com/#organization" },
-        "url": "https://www.singularityrd.com/autosecops.html"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.singularityrd.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Research", "item": "https://www.singularityrd.com/why-singularity.html#research" },
-          { "@type": "ListItem", "position": 3, "name": "Singularity AutoSecOps EDR benchmark", "item": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#faq",
-        "mainEntity": [
-          { "@type": "Question", "name": "What is Singularity AutoSecOps EDR?", "acceptedAnswer": { "@type": "Answer", "text": "Singularity AutoSecOps EDR is the endpoint detection and response layer of the Singularity AutoSecOps platform. It collects and explains endpoint activity so security teams and AI analysts can detect, investigate, respond and verify outcomes from one operating layer." } },
-          { "@type": "Question", "name": "What should teams compare between Singularity AutoSecOps EDR and SentinelOne?", "acceptedAnswer": { "@type": "Answer", "text": "Compare telemetry depth, investigation context, deployment control, response policy, integrations and proof of outcome. Singularity AutoSecOps EDR ranked first in our tested Linux and Windows telemetry tracks, but buyers should validate every platform in their own environment." } },
-          { "@type": "Question", "name": "Is Singularity AutoSecOps EDR an alternative to CrowdStrike Falcon?", "acceptedAnswer": { "@type": "Answer", "text": "Singularity AutoSecOps EDR is an enterprise endpoint detection and response option for teams evaluating CrowdStrike Falcon alternatives. Compare coverage, evidence quality, operating model, policy controls and deployment requirements against your own use cases." } },
-          { "@type": "Question", "name": "How should buyers evaluate Singularity AutoSecOps EDR, Microsoft Defender for Endpoint and Cortex XDR?", "acceptedAnswer": { "@type": "Answer", "text": "Use the same representative Linux and Windows workloads, attack paths and success criteria. Measure the evidence each platform preserves, the time required to investigate and respond, and whether the final outcome can be verified." } },
-          { "@type": "Question", "name": "Is Singularity AutoSecOps EDR number one on Linux and Windows?", "acceptedAnswer": { "@type": "Answer", "text": "Singularity AutoSecOps EDR ranked number one in our EDR telemetry evaluation on both the Linux and Windows tracks. The result is specific to the tested telemetry criteria and configurations." } },
-          { "@type": "Question", "name": "How does Singularity AutoSecOps EDR support AI agent security?", "acceptedAnswer": { "@type": "Answer", "text": "AIDR protects the agent workflow while it runs, while Singularity AutoSecOps EDR shows what happened on the endpoint the agent touched. Together they connect intent, action and host-level evidence." } }
-        ]
-      }
-    ]
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#article",
+   "headline": "Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks",
+   "description": "See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms.",
+   "datePublished": "2026-09-04",
+   "dateModified": "2026-12-23",
+   "inLanguage": "en-US",
+   "articleSection": "EDR",
+   "keywords": [
+    "Singularity AutoSecOps EDR",
+    "SentinelOne alternative",
+    "CrowdStrike Falcon alternative",
+    "Microsoft Defender for Endpoint alternative",
+    "Cortex XDR alternative",
+    "EDR telemetry benchmark",
+    "Linux EDR",
+    "Windows EDR",
+    "endpoint telemetry",
+    "AI EDR"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html"
+   },
+   "about": {
+    "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#product"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.singularityrd.com/#organization",
+   "name": "Singularity Research and Development Inc.",
+   "url": "https://www.singularityrd.com/",
+   "logo": "https://www.singularityrd.com/assets/logo.svg"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#product",
+   "name": "Singularity AutoSecOps EDR",
+   "applicationCategory": "SecurityApplication",
+   "operatingSystem": "Linux, Windows",
+   "description": "Endpoint detection and response software that collects and explains endpoint activity for detection, investigation, response and verification.",
+   "publisher": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "url": "https://www.singularityrd.com/autosecops.html"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Research",
+     "item": "https://www.singularityrd.com/why-singularity.html#research"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Singularity AutoSecOps EDR benchmark",
+     "item": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/blog-edr-telemetry-benchmark.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Singularity AutoSecOps EDR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Singularity AutoSecOps EDR is the endpoint detection and response layer of the Singularity AutoSecOps platform. It collects and explains endpoint activity so security teams and AI analysts can detect, investigate, respond and verify outcomes from one operating layer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should teams compare between Singularity AutoSecOps EDR and SentinelOne?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Compare telemetry depth, investigation context, deployment control, response policy, integrations and proof of outcome. Singularity AutoSecOps EDR ranked first in our tested Linux and Windows telemetry tracks, but buyers should validate every platform in their own environment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Singularity AutoSecOps EDR an alternative to CrowdStrike Falcon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Singularity AutoSecOps EDR is an enterprise endpoint detection and response option for teams evaluating CrowdStrike Falcon alternatives. Compare coverage, evidence quality, operating model, policy controls and deployment requirements against your own use cases."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How should buyers evaluate Singularity AutoSecOps EDR, Microsoft Defender for Endpoint and Cortex XDR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the same representative Linux and Windows workloads, attack paths and success criteria. Measure the evidence each platform preserves, the time required to investigate and respond, and whether the final outcome can be verified."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Singularity AutoSecOps EDR number one on Linux and Windows?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Singularity AutoSecOps EDR ranked number one in our EDR telemetry evaluation on both the Linux and Windows tracks. The result is specific to the tested telemetry criteria and configurations."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does Singularity AutoSecOps EDR support AI agent security?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AIDR protects the agent workflow while it runs, while Singularity AutoSecOps EDR shows what happened on the endpoint the agent touched. Together they connect intent, action and host-level evidence."
+     }
+    }
+   ]
   }
-  </script>
-  <style>
-    .edr-article{--edr-green:#6ee7a8;--edr-blue:#78b9ff}
-    .edr-article .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    .edr-article .article-hero{max-width:980px}
-    .edr-article .article-hero h1{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(48px,6.5vw,86px);line-height:.96;letter-spacing:-.045em}
-    .edr-answer{margin:0 0 42px;padding:28px 30px;border:1px solid rgba(110,231,168,.42);background:linear-gradient(135deg,rgba(110,231,168,.09),rgba(120,185,255,.045))}
-    .edr-answer h2{margin:4px 0 14px;font-size:clamp(27px,3vw,36px)}
-    .edr-answer p{margin-bottom:12px}
-    .edr-answer p:last-child{margin-bottom:0}
-    .edr-rank{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:32px 0 42px;border:1px solid var(--line)}
-    .edr-rank div{padding:22px;border-right:1px solid var(--line)}
-    .edr-rank div:last-child{border-right:0}
-    .edr-rank strong{display:block;margin-bottom:6px;font:28px var(--mono);color:var(--edr-green)}
-    .edr-rank span{font-size:13px;line-height:1.45;color:rgba(242,242,240,.55)}
-    .comparison-note{margin:34px 0;padding:24px;border-left:2px solid var(--edr-blue);background:rgba(120,185,255,.055)}
-    .comparison-note p:last-child{margin-bottom:0}
-    .comparison-lenses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:28px 0 34px;padding:0;border:1px solid var(--line);list-style:none}
-    .comparison-lenses li{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .comparison-lenses li:nth-child(2n){border-right:0}
-    .comparison-lenses li:nth-last-child(-n+2){border-bottom:0}
-    .comparison-lenses strong{display:block;margin-bottom:7px;color:var(--edr-green)}
-    .comparison-lenses span{font-size:14px;line-height:1.5;color:rgba(242,242,240,.58)}
-    .article-sources{margin-top:64px;padding-top:8px}
-    .article-sources ul{padding-left:20px}
-    .article-sources a{color:var(--edr-green);text-decoration:underline;text-underline-offset:3px}
-    .article-sources .source-note{font-size:14px;color:rgba(242,242,240,.5)}
-    @media(max-width:640px){.edr-rank,.comparison-lenses{grid-template-columns:1fr}.edr-rank div{border-right:0;border-bottom:1px solid var(--line)}.edr-rank div:last-child{border-bottom:0}.comparison-lenses li,.comparison-lenses li:nth-child(2n),.comparison-lenses li:nth-last-child(-n+2){border-right:0;border-bottom:1px solid var(--line)}.comparison-lenses li:last-child{border-bottom:0}.edr-answer{padding:24px 20px}}
-  </style>
+ ]
+}
+</script>
 </head>
-<body id="top" class="article-page edr-article">
-<header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
+<body class="doc" data-scene="itops">
 
-    <nav class="nav-secondary home-nav" aria-label="Primary">
-      <a class="nav-link" href="foundation-models.html">Models</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Open menu" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Foundation Models</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Why Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Pricing</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Newsroom</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Book a demo <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
   </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
 </header>
+<!-- /nav -->
 
-<main>
-  <article class="article-shell" aria-labelledby="article-title">
-    <a class="case-back" href="why-singularity.html#research">← Back to Research</a>
-    <header class="article-hero">
-      <p class="eyebrow">Singularity AutoSecOps EDR / benchmark · 10 min read · September 4, 2026</p>
-      <h1 id="article-title">Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks.</h1>
-      <p class="article-dek">In our controlled evaluation, Singularity AutoSecOps EDR finished first across the Linux and Windows telemetry tracks. The result begins with better endpoint evidence and ends with faster, more defensible security decisions.</p>
-    </header>
-
-    <div class="article-layout">
-      <aside>
-        <p class="post-meta">KEY TAKEAWAYS</p>
-        <ul class="article-facts"><li><strong>#1</strong> Linux telemetry track</li><li><strong>#1</strong> Windows telemetry track</li><li>Enterprise EDR comparison</li><li>Detection to proof</li></ul>
-      </aside>
-      <div class="article-body">
-        <section class="edr-answer" aria-labelledby="short-answer-title"><p class="post-meta">THE SHORT ANSWER</p><h2 id="short-answer-title">What does the #1 result mean?</h2><p><strong>Singularity AutoSecOps EDR ranked first in the Linux and Windows telemetry evaluation we ran.</strong> It preserved the endpoint evidence needed to move from detection to investigation, response and proof.</p><p class="article-note">This is a benchmark-specific result. It describes the tested telemetry coverage and configurations, not every feature, deployment or customer environment.</p></section>
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="why-singularity.html#research">Research</a><i>/</i><span aria-current="page">EDR telemetry benchmark</span></nav>
+    <h1 id="article-title">Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks.</h1>
+    <p class="lede">In our controlled evaluation, Singularity AutoSecOps EDR finished first across the Linux and Windows telemetry tracks. The result begins with better endpoint evidence and ends with faster, more defensible security decisions.</p>
+    <p class="meta">Benchmark · 10 min read · September 4, 2026</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="EDR telemetry benchmark"><div class="wrap cols2">
+<aside><p class="post-meta">Key takeaways</p>
+        <ul class="article-facts"><li><strong>#1</strong> Linux telemetry track</li><li><strong>#1</strong> Windows telemetry track</li><li>Enterprise EDR comparison</li><li>Detection to proof</li></ul></aside>
+<div class="prose">
+<section class="edr-answer" aria-labelledby="short-answer-title"><p class="post-meta">The short answer</p><h2 id="short-answer-title">What does the #1 result mean?</h2><p><strong>Singularity AutoSecOps EDR ranked first in the Linux and Windows telemetry evaluation we ran.</strong> It preserved the endpoint evidence needed to move from detection to investigation, response and proof.</p><p class="article-note">This is a benchmark-specific result. It describes the tested telemetry coverage and configurations, not every feature, deployment or customer environment.</p></section>
 
         <div class="edr-rank" aria-label="Benchmark highlights"><div><strong>#1</strong><span>Linux endpoint telemetry</span></div><div><strong>#1</strong><span>Windows endpoint telemetry</span></div><div><strong>1 system</strong><span>Detection, investigation, response and proof</span></div></div>
 
@@ -215,36 +246,44 @@
 
         <section class="article-faq" id="faq" aria-labelledby="article-faq-title"><h2 id="article-faq-title">Singularity AutoSecOps EDR questions</h2><details open><summary>What is Singularity AutoSecOps EDR?</summary><p>Singularity AutoSecOps EDR is the endpoint detection and response layer of the Singularity AutoSecOps platform. It collects and explains endpoint activity so security teams and AI analysts can detect, investigate, respond and verify outcomes from one operating layer.</p></details><details><summary>What should teams compare between Singularity AutoSecOps EDR and SentinelOne?</summary><p>Compare telemetry depth, investigation context, deployment control, response policy, integrations and proof of outcome. Singularity AutoSecOps EDR ranked first in our tested Linux and Windows telemetry tracks, but buyers should validate every platform in their own environment.</p></details><details><summary>Is Singularity AutoSecOps EDR an alternative to CrowdStrike Falcon?</summary><p>Singularity AutoSecOps EDR is an enterprise endpoint detection and response option for teams evaluating CrowdStrike Falcon alternatives. Compare coverage, evidence quality, operating model, policy controls and deployment requirements against your own use cases.</p></details><details><summary>How should buyers evaluate Singularity AutoSecOps EDR, Microsoft Defender for Endpoint and Cortex XDR?</summary><p>Use the same representative Linux and Windows workloads, attack paths and success criteria. Measure the evidence each platform preserves, the time required to investigate and respond, and whether the final outcome can be verified.</p></details><details><summary>Is Singularity AutoSecOps EDR number one on Linux and Windows?</summary><p>Singularity AutoSecOps EDR ranked number one in our EDR telemetry evaluation on both the Linux and Windows tracks. The result is specific to the tested telemetry criteria and configurations.</p></details><details><summary>How does Singularity AutoSecOps EDR support AI agent security?</summary><p>AIDR protects the agent workflow while it runs, while Singularity AutoSecOps EDR shows what happened on the endpoint the agent touched. Together they connect intent, action and host-level evidence.</p></details></section>
 
-        <a class="btn btn-solid btn-lg article-cta" href="why-singularity.html#contact">Evaluate Singularity AutoSecOps EDR <span class="chev">›</span></a>
-      </div>
-    </div>
-  </article>
+        <button class="pill solid" data-contact="demo">Evaluate Singularity AutoSecOps EDR</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Keep going.</h2></div><div class="two"><article><a href="autosecops.html"><small>Product</small><h3>AutoSecOps</h3><p>The agentic SOC that investigates every alert.</p></a></article><article><a href="blog-cybench.html"><small>Benchmark</small><h3>Small models reach the Cybench frontier</h3><p>25 models, one harness, an interactive chart.</p></a></article></div></div></section>
 </main>
 
-<footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity — home">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-    <nav class="footer-cols" aria-label="Footer">
-      <div>
-        <p class="footer-head">Products</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="autosecops.html#workflows">Workflows</a><a href="autosecops.html#cases">Cases</a><a href="why-singularity.html#pricing">Pricing</a>
-      </div>
-      <div>
-        <p class="footer-head">Company</p>
-        <a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#research">Research</a><a href="customer-success.html">Customer Success</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#faq">FAQ</a><a href="mailto:anil@singularityrd.com">Contact</a>
-      </div>
-    </nav>
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="shell footer-legal">
-    <p><strong>Singularity Research and Development Inc.</strong> is incorporated in Delaware, with offices in the <strong>United States</strong> and <strong>Türkiye</strong>. We are a frontier AI security lab building <strong>AutoSecOps</strong> and <strong>AIDR</strong>.</p>
-  </div>
-  <div class="shell footer-bar">
-    <p>© 2026 Singularity Research and Development Inc.</p>
-    <p><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
 </footer>
-<script src="site.js" defer></script>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
 </body>
 </html>

@@ -4,15 +4,13 @@ description: "Agentic SOC’ta her alarmı yapay zekâ ajanları inceler, kritik
 url: https://www.singularityrd.com/yerli-agentic-soc.html
 ---
 
-[← Singularity](https://www.singularityrd.com/index.html)
-
-Agentic SecOps · rehber
-
 # Yerli agentic SOC nedir, nasıl seçilir?
 
 Agentic SOC, her alarmı yapay zekâ ajanlarının incelediği, kritik kararı insanın verdiği güvenlik operasyon merkezidir. Yerli olması, kontrolün de sizde kalması demektir.
 
-KISACA
+Agentic SecOps · rehber
+
+Kısaca
 
 Ajanlar her alarmı açar ve vakayı yazar. Geri alınması zor adımları insan onaylar. Yapay zekâ modeli de kendi ağınızın içinde çalışır.
 
@@ -102,4 +100,16 @@ AutoSecOps’u kendi sunucunuzda yerel bir modelle çalıştırırsanız çıkma
 
 Evet. Türkiye’deki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketleri ABD ve Güney Kore’dedir.
 
-[Demo planlayın ›](https://calendly.com/anill-yagiz/singularity)
+## Sırada ne var?
+
+Ürün
+
+### AutoSecOps
+
+Her alarmı inceleyen agentic SOC.
+
+Ürün
+
+### Foundation Models
+
+Kendi duvarlarınızın içinde çalışan siber güvenlik modelimiz.

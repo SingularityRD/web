@@ -1,25 +1,23 @@
 ---
-title: "Singularity AutoSecOps EDR Ranks #1 | Linux and Windows"
+title: "EDR telemetry benchmark: Linux and Windows | Singularity"
 description: "See why Singularity AutoSecOps EDR ranked #1 in our Linux and Windows telemetry evaluation, plus a practical guide to comparing leading EDR platforms."
 url: https://www.singularityrd.com/blog-edr-telemetry-benchmark.html
 ---
-
-[← Back to Research](https://www.singularityrd.com/why-singularity.html#research)
-
-Singularity AutoSecOps EDR / benchmark · 10 min read · September 4, 2026
 
 # Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks.
 
 In our controlled evaluation, Singularity AutoSecOps EDR finished first across the Linux and Windows telemetry tracks. The result begins with better endpoint evidence and ends with faster, more defensible security decisions.
 
-KEY TAKEAWAYS
+Benchmark · 10 min read · September 4, 2026
+
+Key takeaways
 
 - **#1** Linux telemetry track
 - **#1** Windows telemetry track
 - Enterprise EDR comparison
 - Detection to proof
 
-THE SHORT ANSWER
+The short answer
 
 ## What does the #1 result mean?
 
@@ -143,4 +141,16 @@ How does Singularity AutoSecOps EDR support AI agent security?
 
 AIDR protects the agent workflow while it runs, while Singularity AutoSecOps EDR shows what happened on the endpoint the agent touched. Together they connect intent, action and host-level evidence.
 
-[Evaluate Singularity AutoSecOps EDR ›](https://www.singularityrd.com/why-singularity.html#contact)
+## Keep going.
+
+Product
+
+### AutoSecOps
+
+The agentic SOC that investigates every alert.
+
+Benchmark
+
+### Small models reach the Cybench frontier
+
+25 models, one harness, an interactive chart.

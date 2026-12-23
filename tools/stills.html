@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>Stills</title>
+<!-- Draws the industry pictures of why-singularity.html from the site's own 3D models.
+     Open tools/stills.html?m=plant and save the 960 by 600 canvas as img/plant.webp. -->
+<link rel="stylesheet" href="../css/style.css"><style>#c{width:960px;height:600px;background:radial-gradient(60% 70% at 50% 45%,#0a3468,#030b16 80%)}</style><canvas id="c"></canvas>
+<script src="../js/engine.js"></script><script src="../js/models.js"></script><script src="../js/objects.js"></script>
+<script>{
+const { t: Tr, s: Sc, rx, ry, chain } = M4, m = new URLSearchParams(location.search).get('m');
+const MADE = { plant: () => [X.plant(), .82, -.5, .24, .6], lock: () => [Models.lock().fit(1.45, [0, .1, 0]), .82, -.4, .1, 1.24], dog: () => [X.dog(), 1.35, -.62, .14, .86], frigate: () => [Models.frigate(), 1.1, -.6, .16, .12], racks: () => [X.racks(), .92, -.5, .14, 1.27],
+  care: () => { const g = new Geo(); X.rbox(g, 0, .1, 0, .74, 2.2, .62, .12); X.rbox(g, 0, .1, 0, 2.2, .74, .62, .12); return [g, 1, -.5, .12, .93]; } };
+const [g, k, yaw, tilt, h] = MADE[m](), st = new Stage(document.getElementById('c')), body = st.solid({ mesh: g.mesh(), panel: 0, diss: 1, tone: [.06, .12, .2], mirror: .5 }), c = st.add({ a: g.sample(60000, .35), size: .5 });
+c.b = c.a; st.frame = (t, s) => { const M = chain(Tr(0, .05, -5.6), Sc(k), rx(tilt), ry(yaw)); body.M = c.M = M; c.alpha = .3; c.k = 1; Object.assign(s.env, { M, h, pl: 1, wave: .1, hz: .55, cloud: .7, gi: .5 }); s.post.dots = .3; };
+}</script>

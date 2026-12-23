@@ -4,15 +4,13 @@ description: "A practical guide to securing AI coding agents: the real risks, fi
 url: https://www.singularityrd.com/secure-ai-coding-agents.html
 ---
 
-[← Singularity](https://www.singularityrd.com/index.html)
-
-AI agent security · guide
-
 # How to secure Claude Code, Codex and other AI coding agents
 
 Check what the agent does, not only what it reads. A coding agent runs with a developer’s access, so every action needs a check before it happens.
 
-THE SHORT VERSION
+AI agent security · guide
+
+The short version
 
 Limit access, sandbox the agent, check each action before it runs, hold what cannot be undone for a person, and keep a record.
 
@@ -75,4 +73,18 @@ Not by filtering text alone, because instructions can be hidden in endless ways.
 
 They should not. Reading code, editing files and running tests can pass automatically. People should only be asked about the few actions that are hard to undo.
 
-[See AIDR ›](https://www.singularityrd.com/aidr.html)
+[See AIDR](https://www.singularityrd.com/aidr.html)
+
+## Keep going.
+
+Product
+
+### AIDR
+
+Every agent action, checked before it runs.
+
+AI agent security
+
+### Controls for agents while they run
+
+See the whole chain, and stop the risky step.

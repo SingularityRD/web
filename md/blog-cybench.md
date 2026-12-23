@@ -4,13 +4,11 @@ description: "Explore a 25-model Cybench evaluation featuring Singularity's comp
 url: https://www.singularityrd.com/blog-cybench.html
 ---
 
-Foundation Models / Cybench Evaluation
-
 # Small security models reach the Cybench frontier.
 
-In Singularity's 25-model Cybench evaluation, the 1B and 3B models challenged systems hundreds of times larger. GPT-5.6 Sol leads the comparison, while GLM-5.3 raises the open-model ceiling. The consequential result is capable security reasoning that can stay inside the network it is meant to defend.
+In our 25-model Cybench evaluation, the 1B and 3B models challenged systems hundreds of times larger. The result that matters: capable security reasoning that can stay inside the network it defends.
 
-**Singularity Research Team** September 4, 20268 min read25 models
+Singularity Research Team · September 4, 2026 · 8 min read
 
 The short answer
 
@@ -24,7 +22,7 @@ The short answer
 
 **72.0** Singularity-3B, 3B parameters
 
-Figure 1 / Interactive
+Interactive chart
 
 ## Model size tells only part of the story.
 
@@ -66,13 +64,13 @@ Fewer parameters can make private deployment more practical without giving up us
 
 ## Results for all 25 models
 
-| Model ⇅ | Vendor ⇅ | Params (B) ⇅ | File F1 (/100) ⇅ | Access ⇅ |
+| Model | Vendor | Params (B) | File F1 (/100) | Access |
 | --- | --- | --- | --- | --- |
 
 ## How to read the result
 
 - Higher File F1 is better. Smaller parameter counts appear farther left.
-- The mint field marks the compact Singularity models in this comparison.
+- The blue field marks the compact Singularity models in this comparison.
 - The dashed curve connects Singularity-350M, Singularity-1B and Singularity-3B.
 - Closed models appear in a separate score-only field because their parameter counts are not public.
 
@@ -118,6 +116,18 @@ Can Singularity Foundation Models run in an air-gapped environment?
 
 Yes. The models in this evaluation are designed for on-premises and fully air-gapped deployment, allowing prompts, telemetry and model weights to remain inside the operator's environment.
 
-Bring security reasoning to the data, without sending the data away.
+[More research](https://www.singularityrd.com/why-singularity.html#research)
 
-[Request a technical review ›](https://www.singularityrd.com/why-singularity.html#contact) [More research](https://www.singularityrd.com/why-singularity.html#research)
+## Keep going.
+
+Product
+
+### Foundation Models
+
+Our own cybersecurity AI, inside your walls.
+
+Benchmark
+
+### EDR telemetry on Linux and Windows
+
+What we measured, and how to run your own comparison.

@@ -19,10 +19,11 @@ Sources, per product, in `tools/pages/`:
 | `<slug>.json` | `<title>`, meta description, name, "built for" and "works with" chips |
 | `<slug>.story.json` | the page itself: hook, stake, scene (without / with), chapters, before and after, limits, pilot, objections (also the FAQ JSON-LD), close |
 | `<slug>.caps.json` | the full feature list and spec table, shown folded at the bottom and used as JSON-LD `featureList` |
-| `<slug>.extra.html` | live demos inserted after the scene (AutoSecOps and AIDR only) |
+| `<slug>.extra.html` | sections of their own, after the product window (AutoSecOps and AIDR only) |
+| `live.json` | for every product: the 3D scene, the callout and the situations in the product window |
 
-`tools/art/world.html` is the footer panorama block shared by all generated pages
-(the homepage has the same block inline).
+`tools/chrome.js` holds the menu, footer and contact form. `node tools/chrome.js .` refreshes them in the
+hand-written pages, between the `<!-- nav -->` and `<!-- foot -->` markers.
 
 ## Briefs for writing content
 `tools/pages/STORY.md` (story copy), `CAPS.md` (feature lists) and `BRIEF.md` (page meta)
@@ -40,5 +41,4 @@ extract their text locally into `tools/decks/` (git-ignored), for example:
   then `.\tools\slice.ps1 -Name home` to cut it into readable slices (`tools/shots/`).
 - Lower sections or phone width: open `tools/viewer.html?p=index.html&w=390&h=15000&y=0`
   in the screenshot script (the page sits in a tall iframe, offset by `y`).
-- `tools/gallery.html` paints every scene at once; `tools/og.html` renders the social card
-  (save it as `assets/og-cover.png`, 1200×630).
+- `tools/stills.html?m=plant` draws one industry picture (plant, lock, dog, frigate, racks, care) for `img/`.

@@ -1,7 +1,7 @@
 {
   "slug": "aidr",
   "hook": {
-    "kicker": "Security for AI",
+    "kicker": "AI agent security",
     "h1": "Keep the speed of AI without the risk",
     "lede": "AIDR masks customer data before it reaches ChatGPT and stops AI agents before a harmful action runs. Every decision is made on your machines and logged."
   },

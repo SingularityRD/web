@@ -1,22 +1,20 @@
 ---
-title: "AI agents need security controls while they run — AutoSecOps"
-description: "A practical guide to AI agent runtime security: visibility, prevention and human control."
+title: "AI agent runtime security: a practical guide | Singularity"
+description: "What AI agent runtime security needs to see, which actions to allow, block or send to a person, and how blocked actions become evidence your SOC can use."
 url: https://www.singularityrd.com/blog-runtime-security.html
 ---
-
-[← Back to Insights](https://www.singularityrd.com/blog.html)
-
-AI agent security · 8 min read
 
 # AI agents need security controls while they run.
 
 An agent can read, decide and act in seconds. Security has to observe the same workflow and enforce policy before the action happens.
 
-THE SHORT VERSION
+AI agent security · 8 min read
+
+The short version
 
 See the whole chain: prompt, context, tool call and output. Allow safe work. Stop or approve risky work.
 
-AI agents are moving from answering questions to taking actions: opening tickets, changing records, sending messages and calling internal tools. That makes a new security boundary important—not around the application, but inside the agent’s workflow.
+AI agents are moving from answering questions to taking actions: opening tickets, changing records, sending messages and calling internal tools. That makes a new security boundary important, not around the application, but inside the agent’s workflow.
 
 ## What runtime security needs to see
 
@@ -41,4 +39,18 @@ Runtime events should connect to the rest of security operations. A prompt-injec
 
 Singularity AIDR inspects prompts, context, memory, tool calls, actions and outputs before execution, with allow, block and approval controls built into the same operating loop.
 
-[See AI agent security ›](https://www.singularityrd.com/aidr.html)
+[See AI agent security](https://www.singularityrd.com/aidr.html)
+
+## Keep going.
+
+Product
+
+### AIDR
+
+Every agent action, checked before it runs.
+
+Guide
+
+### How to secure AI coding agents
+
+Real risks, five layers of control and a checklist.

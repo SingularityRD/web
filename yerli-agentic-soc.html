@@ -1,31 +1,41 @@
 <!doctype html>
 <html lang="tr">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yerli agentic SOC: yapay zekâ destekli SOC rehberi</title>
 <meta name="description" content="Agentic SOC’ta her alarmı yapay zekâ ajanları inceler, kritik kararı insan verir. Yerli ve internetsiz SOC seçerken sorulacak sorular ve karşılaştırma." />
 <link rel="canonical" href="https://www.singularityrd.com/yerli-agentic-soc.html" />
 <link rel="alternate" hreflang="en" href="https://www.singularityrd.com/agentic-soc.html" />
 <link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yerli-agentic-soc.html" />
 <link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/agentic-soc.html" />
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
 <meta property="og:type" content="article" />
-<meta property="og:locale" content="tr_TR" />
 <meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="tr_TR" />
 <meta property="og:url" content="https://www.singularityrd.com/yerli-agentic-soc.html" />
-<meta property="og:title" content="Yerli agentic SOC nedir, nasıl seçilir?" />
+<meta property="og:title" content="Yerli agentic SOC: yapay zekâ destekli SOC rehberi" />
 <meta property="og:description" content="Agentic SOC’ta her alarmı yapay zekâ ajanları inceler, kritik kararı insan verir. Yerli ve internetsiz SOC seçerken sorulacak sorular ve karşılaştırma." />
 <meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" /><link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="chrome.css" />
-<style>.article-body table{width:100%;border-collapse:collapse;margin:28px 0;font-size:16px;line-height:1.5}.article-body th,.article-body td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid rgba(255,255,255,.14)}.article-body th{font-weight:500;color:#fff}.article-body .tw{overflow-x:auto}.article-body table{min-width:520px}.article-body h3{margin-top:28px}</style>
+<meta name="twitter:title" content="Yerli agentic SOC: yapay zekâ destekli SOC rehberi" />
+<meta name="twitter:description" content="Agentic SOC’ta her alarmı yapay zekâ ajanları inceler, kritik kararı insan verir. Yerli ve internetsiz SOC seçerken sorulacak sorular ve karşılaştırma." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -125,63 +135,72 @@
 }
 </script>
 </head>
-<body class="article-page"><header class="site-header">
-  <div class="shell header-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity ana sayfa">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
+<body class="doc" data-scene="soc">
 
-    <nav class="nav-secondary home-nav" aria-label="Ana menü">
-      <a class="nav-link" href="foundation-models.html">Modeller</a>
-      <a class="nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="nav-link" href="aidr.html">AIDR</a>
-      <a class="nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="nav-link" href="why-singularity.html">Neden Singularity</a>
-      <a class="btn btn-solid" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Demo planlayın <span class="chev">›</span></a>
-    </nav>
-
-    <button class="burger" type="button" aria-label="Menüyü aç" aria-controls="mobile-nav" aria-expanded="false"><span></span><span></span></button>
-  </div>
-
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobil menü" hidden>
-    <div class="shell mobile-nav-grid">
-      <a class="mobile-nav-link" href="foundation-models.html">Modellerimiz</a>
-      <a class="mobile-nav-link" href="autosecops.html">AutoSecOps</a>
-      <a class="mobile-nav-link" href="aidr.html">AIDR</a>
-      <a class="mobile-nav-link" href="it-ops.html">IT Ops</a>
-      <a class="mobile-nav-link" href="breakpoint.html">Breakpoint</a>
-      <a class="mobile-nav-link" href="fennec.html">Fennec</a>
-      <a class="mobile-nav-link" href="sonar.html">Sonar</a>
-      <a class="mobile-nav-link" href="robodr.html">RoboDR</a>
-      <a class="mobile-nav-link" href="why-singularity.html">Neden Singularity</a>
-      <a class="mobile-nav-link" href="why-singularity.html#pricing">Fiyatlandırma</a>
-      <a class="mobile-nav-link" href="why-singularity.html#research">Araştırma</a>
-      <a class="btn btn-solid btn-lg mobile-nav-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Demo planlayın <span class="chev">›</span></a>
-    </div>
+<!-- nav -->
+<a class="skip" href="#main">İçeriğe geç</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Ana menü">
+    <details><summary>Ürünler</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC ve SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>Yapay zekâ ajanı güvenliği</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>Yapay zekâ sızma testi</span></a><a href="it-ops.html"><b>IT Ops</b><span>Yapay zekâ nöbetçi mühendis</span></a><a href="fennec.html"><b>Fennec</b><span>Kod güvenliği tarayıcısı</span></a><a href="sonar.html"><b>Sonar</b><span>Fabrika ağı güvenliği</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot güvenliği</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Kendi siber güvenlik modelimiz</span></a></div></details>
+    <a href="foundation-models.html">Yapay zekâ modelimiz</a><a href="why-singularity.html">Neden biz</a><a href="yerli-agentic-soc.html" aria-current="page">Agentic SOC nedir?</a>
   </nav>
+  <button class="pill" data-contact>Bize yazın</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menü"><i></i><i></i></button>
 </header>
-<main><article class="article-shell"><a class="case-back" href="index.html">← <span lang="en">Singularity</span></a><header class="article-hero"><p class="eyebrow"><span lang="en">Agentic SecOps</span> · rehber</p><h1>Yerli agentic SOC nedir, nasıl seçilir?</h1><p class="article-dek">Agentic SOC, her alarmı yapay zekâ ajanlarının incelediği, kritik kararı insanın verdiği güvenlik operasyon merkezidir. Yerli olması, kontrolün de sizde kalması demektir.</p></header><div class="article-layout"><aside><p class="post-meta">KISACA</p><p>Ajanlar her alarmı açar ve vakayı yazar. Geri alınması zor adımları insan onaylar. Yapay zekâ modeli de kendi ağınızın içinde çalışır.</p><p><a href="agentic-soc.html" hreflang="en" lang="en">Read in English</a></p></aside><div class="article-body"><p>Çoğu güvenlik ekibine, okuyabileceğinden fazla alarm gelir. Agentic SOC, ilk incelemeyi yapanı değiştirir. Yapay zekâ ajanları her alarmı açar, mevcut araçlarınızdan kanıt toplar, gerçek olup olmadığına karar verir ve nedenini yazar. Önemli bir adım gerektiğinde bir insan devreye girer.</p><p><strong>Agentic SecOps</strong> aynı fikrin bütün güvenlik operasyonlarına uygulanmış halidir: tehdit avı, müdahale, raporlama ve bunların etrafındaki iş akışları.</p><h2>Agentic SOC nasıl çalışır?</h2><ol><li><strong>Bağlanır.</strong> Elinizdeki SIEM, uç nokta, e-posta, kimlik ve bulut araçlarını okur.</li><li><strong>İnceler.</strong> Tekrar eden alarmları birleştirir, göstergeleri araştırır, izi araçlar arasında sürer.</li><li><strong>Karar yazar.</strong> Her alarm için sonuç, önem derecesi ve kanıtlı bir vaka hazırlar.</li><li><strong>Sorar.</strong> Hesap kapatmak veya bilgisayarı ağdan ayırmak için bir insanı bekler.</li><li><strong>Kaydeder.</strong> Kim önerdi, kim onayladı, ne zaman; denetim için saklar.</li></ol><h2>Klasik SOAR, yapay zekâ asistanı ve agentic SOC farkı</h2><div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">Klasik SOAR</th><th scope="col">Yapay zekâ asistanı</th><th scope="col">Agentic SOC</th></tr></thead><tbody><tr><td>İşi kim başlatır</td><td>Kural veya senaryo</td><td>Analist sorar</td><td>Ajan, her alarmda</td></tr><tr><td>Durum yeniyse</td><td>Durur ya da insana gider</td><td>Sorulara cevap verir</td><td>Akıl yürütür, kanıt toplar</td></tr><tr><td>Elinize ne geçer</td><td>Çalışmış bir senaryo</td><td>Bir öneri</td><td>Kararı ve kanıtı yazılmış bir vaka</td></tr><tr><td>Riskli adımı kim atar</td><td>Senaryoda ne yazıyorsa</td><td>Analist</td><td>Onay veren bir insan</td></tr></tbody></table></div><p>Bunlar birbirini tamamlar. Bilinen tehditlerde hazır senaryolar hâlâ en iyi cevaptır. Ajanlar, hiçbir senaryonun beklemediği alarmlarda işe yarar.</p><h2>“Yerli” derken neye bakmalı?</h2><p>Şirketin adresi tek başına yetmez. Yerli bir arayüzün arkasında yurt dışındaki bir yapay zekâ servisi çalışıyorsa, alarmlarınız ve sorgularınız yine oraya gider. Asıl soru, kontrolün kimde olduğudur.</p><ul><li><strong>Veri:</strong> Loglar ve alarmlar kurumun ağından çıkıyor mu?</li><li><strong>Model:</strong> Yapay zekâ modeli kimin, nerede çalışıyor?</li><li><strong>Kapatma düğmesi:</strong> Dışarıdan biri sistemi durdurabilir mi?</li><li><strong>Muhatap:</strong> Türkiye’de sözleşme yapacağınız bir şirket var mı?</li><li><strong>Kayıt:</strong> Yapay zekânın her adımını denetçiye gösterebilir misiniz?</li></ul><h2>KVKK, BDDK ve 7545 için neden önemli?</h2><p>KVKK, BDDK düzenlemeleri ve 7545 sayılı Siber Güvenlik Kanunu, olaylara nasıl müdahale ettiğinizi gösterebilmenizi bekler. Öneren, onaylayan ve zaman bilgisi vakanın içinde duruyorsa bu cevap baştan hazırdır. Yine de hiçbir ürün tek başına uyum sağlamaz; kayıtlar denetim çalışmanızı destekler.</p><h2>İnternetsiz (air-gapped) çalışabilir mi?</h2><p>Evet, verinizi okuyan her parça içerideyse. En çok unutulan parça yapay zekâ modelidir. Test etmesi kolaydır: ağı kesin ve incelemelerin sürüp sürmediğine bakın.</p><h2>Satıcıya sorulacak on soru</h2><ol><li>Bütün alarmları mı inceliyor, yoksa bir kısmını mı?</li><li>Her karara nasıl vardığını okuyabilir miyim?</li><li>Hangi adımları insan onayı olmadan asla atamaz?</li><li>Önce sadece öneri modunda başlayabilir miyim?</li><li>Ajan hangi araçları kullanabilir, buna kim karar verir?</li><li>Saldırgan bir e-postanın içine yapay zekâya talimat yazarsa ne olur?</li><li>Model nerede çalışıyor, sorguları kim görüyor?</li><li>İnternet kesilince çalışmaya devam ediyor mu?</li><li>SIEM veya EDR ürünümü değiştirmem gerekir mi?</li><li>Deneme kendi alarmlarımla yapılabilir mi?</li></ol><h2>Singularity bunu nasıl yapıyor?</h2><p>AutoSecOps, Singularity’nin agentic SOC platformu. 2.000’den fazla entegrasyonla mevcut araçlarınızın üzerinde çalışır ve ciddi adımlar için bir insanı bekler. Bulutta, kendi sunucularınızda veya tamamen internetsiz kurulabilir. Sıfırdan eğittiğimiz Singularity modelleriyle kendi sunucunuzda çalıştığında hiçbir log, olay veya sorgu ağınızdan çıkmaz.</p><p>Türkiye’deki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketlerimiz ABD’de (Delaware) ve Güney Kore’de.</p><p>AutoSecOps, SIEM veya EDR ürününüzün yerine geçmez. Bulut tabanlı bir yapay zekâ sağlayıcısı seçerseniz, gönderilen sorguları o sağlayıcı görür.</p><h2>Sık sorulan sorular</h2><h3>Agentic SOC, güvenlik analistlerinin yerini alır mı?</h3><p>Hayır. Okuma ve kanıt toplama işini üstlenir. Kritik kararları insanlar verir, kuralları onlar koyar ve yorum isteyen vakalarla onlar ilgilenir.</p><h3>Yapay zekâ destekli SOC ile agentic SOC arasındaki fark nedir?</h3><p>Yapay zekâ destekli SOC, sohbet asistanları dahil her türlü yapay zekâ kullanımını kapsar. Agentic SOC daha dardır: ajanlar incelemeyi alarmdan yazılı vakaya kadar kendileri yürütür.</p><h3>Saldırgan yapay zekâyı kandırırsa ne olur?</h3><p>Sistem buna göre tasarlanmış olmalı. Ajanlar sadece izin verdiğiniz araçları kullanmalı, yalıtılmış bir ortamda çalışmalı ve her değişikliği bir insana sormalı. O zaman e-postadaki gizli talimat tehlikeli bir şey tetikleyemez.</p><h3>Verilerim yurt dışına çıkar mı?</h3><p>AutoSecOps’u kendi sunucunuzda yerel bir modelle çalıştırırsanız çıkmaz; hiçbir log, olay veya sorgu ağınızdan ayrılmaz. Bulut tabanlı bir yapay zekâ sağlayıcısı seçerseniz sorgular o sağlayıcıya gider.</p><h3>Singularity’nin Türkiye’de şirketi var mı?</h3><p>Evet. Türkiye’deki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketleri ABD ve Güney Kore’dedir.</p><a class="btn btn-solid btn-lg article-cta" href="https://calendly.com/anill-yagiz/singularity" target="_blank" rel="noopener">Demo planlayın <span class="chev">›</span></a></div></div></article></main><footer class="site-footer">
-  <div class="shell footer-inner">
-    <a class="brand" href="index.html#top" aria-label="Singularity ana sayfa">
-      <img class="brand-logo" src="assets/logo.svg" alt="Singularity" width="1409" height="306" />
-    </a>
-    <nav class="footer-cols" aria-label="Alt menü">
-      <div>
-        <p class="footer-head">Ürünler</p>
-        <a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="autosecops.html#workflows">İş akışları</a><a href="autosecops.html#cases">Vakalar</a><a href="why-singularity.html#pricing">Fiyatlandırma</a>
-      </div>
-      <div>
-        <p class="footer-head">Şirket</p>
-        <a href="why-singularity.html#industries">Sektörler</a><a href="why-singularity.html#research">Araştırma</a><a href="customer-success.html">Müşteri başarısı</a><a href="why-singularity.html#compare">Karşılaştırma</a><a href="why-singularity.html#faq">Sık sorulanlar</a><a href="mailto:anil@singularityrd.com">İletişim</a>
-      </div>
-    </nav>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Agentic SOC rehberi</span></nav>
+    <h1>Yerli agentic SOC nedir, nasıl seçilir?</h1>
+    <p class="lede">Agentic SOC, her alarmı yapay zekâ ajanlarının incelediği, kritik kararı insanın verdiği güvenlik operasyon merkezidir. Yerli olması, kontrolün de sizde kalması demektir.</p>
+    <p class="meta"><span lang="en">Agentic SecOps</span> · rehber</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Agentic SOC rehberi"><div class="wrap cols2">
+<aside><p class="post-meta">Kısaca</p><p>Ajanlar her alarmı açar ve vakayı yazar. Geri alınması zor adımları insan onaylar. Yapay zekâ modeli de kendi ağınızın içinde çalışır.</p><p><a href="agentic-soc.html" hreflang="en" lang="en">Read in English</a></p></aside>
+<div class="prose">
+<p>Çoğu güvenlik ekibine, okuyabileceğinden fazla alarm gelir. Agentic SOC, ilk incelemeyi yapanı değiştirir. Yapay zekâ ajanları her alarmı açar, mevcut araçlarınızdan kanıt toplar, gerçek olup olmadığına karar verir ve nedenini yazar. Önemli bir adım gerektiğinde bir insan devreye girer.</p><p><strong>Agentic SecOps</strong> aynı fikrin bütün güvenlik operasyonlarına uygulanmış halidir: tehdit avı, müdahale, raporlama ve bunların etrafındaki iş akışları.</p><h2>Agentic SOC nasıl çalışır?</h2><ol><li><strong>Bağlanır.</strong> Elinizdeki SIEM, uç nokta, e-posta, kimlik ve bulut araçlarını okur.</li><li><strong>İnceler.</strong> Tekrar eden alarmları birleştirir, göstergeleri araştırır, izi araçlar arasında sürer.</li><li><strong>Karar yazar.</strong> Her alarm için sonuç, önem derecesi ve kanıtlı bir vaka hazırlar.</li><li><strong>Sorar.</strong> Hesap kapatmak veya bilgisayarı ağdan ayırmak için bir insanı bekler.</li><li><strong>Kaydeder.</strong> Kim önerdi, kim onayladı, ne zaman; denetim için saklar.</li></ol><h2>Klasik SOAR, yapay zekâ asistanı ve agentic SOC farkı</h2><div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">Klasik SOAR</th><th scope="col">Yapay zekâ asistanı</th><th scope="col">Agentic SOC</th></tr></thead><tbody><tr><td>İşi kim başlatır</td><td>Kural veya senaryo</td><td>Analist sorar</td><td>Ajan, her alarmda</td></tr><tr><td>Durum yeniyse</td><td>Durur ya da insana gider</td><td>Sorulara cevap verir</td><td>Akıl yürütür, kanıt toplar</td></tr><tr><td>Elinize ne geçer</td><td>Çalışmış bir senaryo</td><td>Bir öneri</td><td>Kararı ve kanıtı yazılmış bir vaka</td></tr><tr><td>Riskli adımı kim atar</td><td>Senaryoda ne yazıyorsa</td><td>Analist</td><td>Onay veren bir insan</td></tr></tbody></table></div><p>Bunlar birbirini tamamlar. Bilinen tehditlerde hazır senaryolar hâlâ en iyi cevaptır. Ajanlar, hiçbir senaryonun beklemediği alarmlarda işe yarar.</p><h2>“Yerli” derken neye bakmalı?</h2><p>Şirketin adresi tek başına yetmez. Yerli bir arayüzün arkasında yurt dışındaki bir yapay zekâ servisi çalışıyorsa, alarmlarınız ve sorgularınız yine oraya gider. Asıl soru, kontrolün kimde olduğudur.</p><ul><li><strong>Veri:</strong> Loglar ve alarmlar kurumun ağından çıkıyor mu?</li><li><strong>Model:</strong> Yapay zekâ modeli kimin, nerede çalışıyor?</li><li><strong>Kapatma düğmesi:</strong> Dışarıdan biri sistemi durdurabilir mi?</li><li><strong>Muhatap:</strong> Türkiye’de sözleşme yapacağınız bir şirket var mı?</li><li><strong>Kayıt:</strong> Yapay zekânın her adımını denetçiye gösterebilir misiniz?</li></ul><h2>KVKK, BDDK ve 7545 için neden önemli?</h2><p>KVKK, BDDK düzenlemeleri ve 7545 sayılı Siber Güvenlik Kanunu, olaylara nasıl müdahale ettiğinizi gösterebilmenizi bekler. Öneren, onaylayan ve zaman bilgisi vakanın içinde duruyorsa bu cevap baştan hazırdır. Yine de hiçbir ürün tek başına uyum sağlamaz; kayıtlar denetim çalışmanızı destekler.</p><h2>İnternetsiz (air-gapped) çalışabilir mi?</h2><p>Evet, verinizi okuyan her parça içerideyse. En çok unutulan parça yapay zekâ modelidir. Test etmesi kolaydır: ağı kesin ve incelemelerin sürüp sürmediğine bakın.</p><h2>Satıcıya sorulacak on soru</h2><ol><li>Bütün alarmları mı inceliyor, yoksa bir kısmını mı?</li><li>Her karara nasıl vardığını okuyabilir miyim?</li><li>Hangi adımları insan onayı olmadan asla atamaz?</li><li>Önce sadece öneri modunda başlayabilir miyim?</li><li>Ajan hangi araçları kullanabilir, buna kim karar verir?</li><li>Saldırgan bir e-postanın içine yapay zekâya talimat yazarsa ne olur?</li><li>Model nerede çalışıyor, sorguları kim görüyor?</li><li>İnternet kesilince çalışmaya devam ediyor mu?</li><li>SIEM veya EDR ürünümü değiştirmem gerekir mi?</li><li>Deneme kendi alarmlarımla yapılabilir mi?</li></ol><h2>Singularity bunu nasıl yapıyor?</h2><p>AutoSecOps, Singularity’nin agentic SOC platformu. 2.000’den fazla entegrasyonla mevcut araçlarınızın üzerinde çalışır ve ciddi adımlar için bir insanı bekler. Bulutta, kendi sunucularınızda veya tamamen internetsiz kurulabilir. Sıfırdan eğittiğimiz Singularity modelleriyle kendi sunucunuzda çalıştığında hiçbir log, olay veya sorgu ağınızdan çıkmaz.</p><p>Türkiye’deki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketlerimiz ABD’de (Delaware) ve Güney Kore’de.</p><p>AutoSecOps, SIEM veya EDR ürününüzün yerine geçmez. Bulut tabanlı bir yapay zekâ sağlayıcısı seçerseniz, gönderilen sorguları o sağlayıcı görür.</p><h2>Sık sorulan sorular</h2><h3>Agentic SOC, güvenlik analistlerinin yerini alır mı?</h3><p>Hayır. Okuma ve kanıt toplama işini üstlenir. Kritik kararları insanlar verir, kuralları onlar koyar ve yorum isteyen vakalarla onlar ilgilenir.</p><h3>Yapay zekâ destekli SOC ile agentic SOC arasındaki fark nedir?</h3><p>Yapay zekâ destekli SOC, sohbet asistanları dahil her türlü yapay zekâ kullanımını kapsar. Agentic SOC daha dardır: ajanlar incelemeyi alarmdan yazılı vakaya kadar kendileri yürütür.</p><h3>Saldırgan yapay zekâyı kandırırsa ne olur?</h3><p>Sistem buna göre tasarlanmış olmalı. Ajanlar sadece izin verdiğiniz araçları kullanmalı, yalıtılmış bir ortamda çalışmalı ve her değişikliği bir insana sormalı. O zaman e-postadaki gizli talimat tehlikeli bir şey tetikleyemez.</p><h3>Verilerim yurt dışına çıkar mı?</h3><p>AutoSecOps’u kendi sunucunuzda yerel bir modelle çalıştırırsanız çıkmaz; hiçbir log, olay veya sorgu ağınızdan ayrılmaz. Bulut tabanlı bir yapay zekâ sağlayıcısı seçerseniz sorgular o sağlayıcıya gider.</p><h3>Singularity’nin Türkiye’de şirketi var mı?</h3><p>Evet. Türkiye’deki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketleri ABD ve Güney Kore’dedir.</p><button class="pill solid" data-contact="demo">Demo planlayın</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Sırada ne var?</h2></div><div class="two"><article><a href="autosecops.html"><small>Ürün</small><h3>AutoSecOps</h3><p>Her alarmı inceleyen agentic SOC.</p></a></article><article><a href="foundation-models.html"><small>Ürün</small><h3>Foundation Models</h3><p>Kendi duvarlarınızın içinde çalışan siber güvenlik modelimiz.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Ülkeler ve geliştirdikleri en ileri teknolojiler için egemen yapay zekâ ve siber savunma.</p><p style="margin-top:26px"><small>United States<br>Singularity Research and Development Inc.</small><small>Türkiye<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea<br>Singularity Korea</small></p></div>
+    <div><b>Ürünler</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Şirket</b><a href="why-singularity.html">Neden biz</a><a href="why-singularity.html#industries">Sektörler</a><a href="why-singularity.html#compare">Karşılaştırma</a><a href="why-singularity.html#pricing">Fiyatlandırma</a><a href="customer-success.html">Müşteriler</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Bize yazın</button><button data-contact="disclosure">Açık bildirin</button></div>
+    <div><b>Rehberler</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC rehberi</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
   </div>
-  <div class="shell footer-legal">
-    <p><strong>Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</strong> Türkiye’deki şirketimizdir. <strong>Singularity Research and Development Inc.</strong> ABD’nin Delaware eyaletinde kuruludur.</p>
-  </div>
-  <div class="shell footer-bar">
-    <p lang="en">© 2026 Singularity Research and Development Inc.</p>
-    <p lang="en"><a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
-  </div>
-</footer><script src="site.js" defer></script>
-</body></html>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Kapat">×</button>
+    <h2 id="ct">Konuşalım</h2>
+    <p>Ya da yazın: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Ad soyad<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Kurum<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">İş e-postası<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">Konu<select id="f-topic" name="topic"><option value="demo">Demo veya teklif</option><option value="brief">NDA ile teknik doküman</option><option value="general">Ulusal bir program</option><option value="disclosure">Bir güvenlik açığı</option><option value="careers">Ekibe katılmak</option></select></label>
+    <label for="f-msg">Mesaj<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Gönder</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

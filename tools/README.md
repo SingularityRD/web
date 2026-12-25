@@ -25,6 +25,10 @@ Sources, per product, in `tools/pages/`:
 `tools/chrome.js` holds the menu, footer and contact form. `node tools/chrome.js .` refreshes them in the
 hand-written pages, between the `<!-- nav -->` and `<!-- foot -->` markers.
 
+## Search guides
+`tools/guides/tr.js` and `en.js` hold one entry per guide. `node tools/build-guides.js .` writes the pages. A new guide also needs a line in
+`sitemap.xml`, `llms.txt`, the `routes` list in `vercel.json` and the footer (`tools/chrome.js`, `index.html`).
+
 ## Briefs for writing content
 `tools/pages/STORY.md` (story copy), `CAPS.md` (feature lists) and `BRIEF.md` (page meta)
 are the briefs used to write the content from the sales decks, with the confidentiality

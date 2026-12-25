@@ -6,7 +6,7 @@ lists. Nothing confidential may ever be committed: no sales or investor decks, n
 revenue, valuation or fundraising figures, no customer or pilot names, no roadmap.
 
 ## Working with the founder (Anıl)
-- He writes casual Turkish; answer in Turkish. All site copy is English.
+- He writes casual Turkish; answer in Turkish. Site copy is English, except the Turkish search guides.
 - The bar is "god tier": a top-tier lab's site, inspired by https://0.security/ but never a copy.
 - Copy is short and clear. A visitor should understand fast and want to buy.
 - Sell with story, not feature lists: scenes, before/after, outcomes. Full feature lists may
@@ -46,7 +46,10 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - Legal entities: Singularity Research and Development Inc. (Delaware, US); Singularity Arge
   Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. (Türkiye); Singularity Korea (South Korea).
 - `agentic-soc.html` and `secure-ai-coding-agents.html` are the search guides: useful first, one product section at the end. FAQ data must match the visible text.
-- `yerli-agentic-soc.html` is the one Turkish page (he approved it), paired with `agentic-soc.html` by hreflang; keep both in step.
+- Search guides: `tools/guides/tr.js` and `en.js`, built by `node tools/build-guides.js .` (never edit the pages by hand). One guide per
+  search. Turkish guides never name a commercial competitor (Turkish ad rules, lawyer check pending); English ones may, with the
+  vendor's own page as source, a date and a fair "when to choose them". `yerli-agentic-soc.html` is hand-written; keep it in step with `agentic-soc.html`.
+- Offices: Delaware, İstanbul, Seoul.
 - Share image: `assets/og-v4.jpg` (every page). `<32 hex>.txt` in the root is the IndexNow key; keep it. Keep the `google-site-verification` tag in `index.html` too (Search Console).
 - SEO/GEO: canonical host is www; JSON-LD on every page; the homepage FAQPage mirrors the
   visible FAQ; `llms.txt`, `robots.txt` and `sitemap.xml` are kept current. His SEO/GEO

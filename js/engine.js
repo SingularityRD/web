@@ -255,11 +255,11 @@ void main(){
   vec3 c=vec3(texture(s,u+ab).r,texture(s,u).g,texture(s,u-ab).b)+texture(b,u).rgb*bloom;
   c*=expo*(1.-r2*.55); c+=flash*(cI*1.6+.25);
   c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14); c=pow(clamp(c,0.,1.),vec3(1./2.2));
-  /* film: deeper shadows and a fine, soft grain. Both change smoothly with brightness, so a glow never shows an edge */
-  float L=max(c.r,max(c.g,c.b)), P=clamp(L*L*.9+L*.12,0.,1.); vec3 tint=c/max(L,.03);
-  c=mix(c, tint*P*mix(.62,1.,L)+c*.35*(1.-P), dots*(1.-smoothstep(.6,1.,L)*.7));
-  uvec2 q=uvec2(gl_FragCoord.xy/cs); uint f=uint(t*12.);
-  c*=1.+(rnd(uvec3(q,f))+rnd(uvec3(q,f+7919u))-1.)*.16*dots*(1.-L*.6);
+  /* film: fine dots over every scene. They thin out evenly with brightness; integer noise keeps them the same on every
+     graphics chip (a float hash once stopped at a hard line around each glow) */
+  float L=max(c.r,max(c.g,c.b)); uvec2 q=uvec2(gl_FragCoord.xy/cs); uint f=uint(t*12.), k=uint(t*2.5+rnd(uvec3(q,3u))*9.);
+  float g=step(rnd(uvec3(q,k+101u)),L*L*.9+L*.12); vec3 tint=c/max(L,.03);
+  c=mix(c, tint*g*mix(.62,1.,L)+c*.35*(1.-g), dots*(1.-smoothstep(.8,1.,L)*.7));
   o=vec4(c+(rnd(uvec3(gl_FragCoord.xy,f+31u))-.5)/128.,1.);
 }`;
 

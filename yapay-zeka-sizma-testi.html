@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yapay zekâ ile sızma testi (AI pentest) rehberi</title>
+<meta name="description" content="Yapay zekâ ile sızma testi, izinli bir saldırganın işini her sürümde tekrarlar. Klasik pentest ve tarayıcıdan farkı, sınırları ve satıcıya sorulacak sorular." />
+<link rel="canonical" href="https://www.singularityrd.com/yapay-zeka-sizma-testi.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/ai-penetration-testing.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yapay-zeka-sizma-testi.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/ai-penetration-testing.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:url" content="https://www.singularityrd.com/yapay-zeka-sizma-testi.html" />
+<meta property="og:title" content="Yapay zekâ ile sızma testi (AI pentest) rehberi" />
+<meta property="og:description" content="Yapay zekâ ile sızma testi, izinli bir saldırganın işini her sürümde tekrarlar. Klasik pentest ve tarayıcıdan farkı, sınırları ve satıcıya sorulacak sorular." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Yapay zekâ ile sızma testi (AI pentest) rehberi" />
+<meta name="twitter:description" content="Yapay zekâ ile sızma testi, izinli bir saldırganın işini her sürümde tekrarlar. Klasik pentest ve tarayıcıdan farkı, sınırları ve satıcıya sorulacak sorular." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/yapay-zeka-sizma-testi.html#article",
+   "headline": "Yapay zekâ ile sızma testi nedir, nasıl çalışır?",
+   "description": "Yapay zekâ ile sızma testi, izinli bir saldırganın işini her sürümde tekrarlar. Klasik pentest ve tarayıcıdan farkı, sınırları ve satıcıya sorulacak sorular.",
+   "url": "https://www.singularityrd.com/yapay-zeka-sizma-testi.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/yapay-zeka-sizma-testi.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "tr-TR",
+   "about": [
+    "Yapay zekâ ile sızma testi",
+    "Otomatik sızma testi",
+    "AI pentest",
+    "Sürekli güvenlik testi"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Yapay zekâ ile sızma testi nedir, nasıl çalışır?",
+     "item": "https://www.singularityrd.com/yapay-zeka-sizma-testi.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/yapay-zeka-sizma-testi.html#faq",
+   "inLanguage": "tr-TR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Yapay zekâ sızma test uzmanlarının yerini alır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Tekrar eden işi üstlenir ve her sürümü dener. İş mantığı hataları, sosyal mühendislik ve resmî denetim için uzman gerekir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Yapay zekâ ile sızma testi yasal mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sistemin sahibinden yazılı izin varsa evet. İzinsiz yapılan test suçtur. Breakpoint yalnızca yazılı kapsamdaki hedefleri test eder, diğer adresleri reddeder."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Bulgular yanlış alarm olabilir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Breakpoint, yeniden üretilemeyen bir şüpheyi bulgu saymaz. Ekibinize gelen her bulgunun isteği, cevabı ve kanıtı vardır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Sızma testi kurumun içinde, internetsiz yapılabilir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Breakpoint kendi sunucunuzda, yerel bir modelle ve dışarıya hiç bağlanmadan çalışabilir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Singularity’nin Türkiye’de şirketi var mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. İstanbul’daki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofisler Delaware (ABD) ve Seul’dedir (Güney Kore)."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="lock">
+
+<!-- nav -->
+<a class="skip" href="#main">İçeriğe geç</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Ana menü">
+    <details><summary>Ürünler</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC ve SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>Yapay zekâ ajanı güvenliği</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>Yapay zekâ sızma testi</span></a><a href="it-ops.html"><b>IT Ops</b><span>Yapay zekâ nöbetçi mühendis</span></a><a href="fennec.html"><b>Fennec</b><span>Kod güvenliği tarayıcısı</span></a><a href="sonar.html"><b>Sonar</b><span>Fabrika ağı güvenliği</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot güvenliği</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Kendi siber güvenlik modelimiz</span></a></div></details>
+    <a href="foundation-models.html">Yapay zekâ modelimiz</a><a href="why-singularity.html">Neden biz</a><a href="yerli-agentic-soc.html">Agentic SOC nedir?</a>
+  </nav>
+  <button class="pill" data-contact>Bize yazın</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menü"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Yapay zekâ ile sızma testi rehberi</span></nav>
+    <h1>Yapay zekâ ile sızma testi nedir, nasıl çalışır?</h1>
+    <p class="lede">Yapay zekâ ile sızma testi, yazılı izninizle sisteminize gerçek bir saldırgan gibi saldıran, bulduğu açığı kanıtlayan ve düzeltme öneren yapay zekâ testidir.</p>
+    <p class="meta">AI pentest · rehber</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Yapay zekâ ile sızma testi rehberi"><div class="wrap cols2">
+<aside><p class="post-meta">Kısaca</p><p>Yılda bir yapılan testin arasındaki aylar boş kalır. Yapay zekâ o boşluğu doldurur. Kural basit: kanıtı olmayan bulgu, bulgu değildir.</p><p><a href="ai-penetration-testing.html" hreflang="en" lang="en">Read in English</a></p></aside>
+<div class="prose">
+<p>Sızma testi, sisteminize sizin izninizle yapılan kontrollü bir saldırıdır. Sorun şu: test yılda bir yapılır, kod ise her hafta değişir. Testten bir gün sonra yayına alınan açık, bir sonraki teste kadar orada durur.</p>
+<h2>Zafiyet taraması, klasik sızma testi ve yapay zekâ ile test</h2>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">Zafiyet taraması</th><th scope="col">Klasik sızma testi</th><th scope="col">Yapay zekâ ile sızma testi</th></tr></thead><tbody><tr><td>Ne sıklıkta</td><td>Sürekli</td><td>Yılda bir veya iki</td><td>Her sürümde</td></tr><tr><td>Ne verir</td><td>Uzun bir ihtimal listesi</td><td>Kanıtlı rapor</td><td>Kanıtlı bulgu ve düzeltme önerisi</td></tr><tr><td>Açıkları zincirler mi</td><td>Hayır</td><td>Evet</td><td>Evet</td></tr><tr><td>İş mantığını anlar mı</td><td>Hayır</td><td>En iyisi</td><td>Kısmen</td></tr><tr><td>Resmî denetime yeter mi</td><td>Hayır</td><td>Yetkili firma yaptıysa evet</td><td>Destekler, yerine geçmez</td></tr></tbody></table></div>
+<h2>Nasıl çalışır?</h2>
+<ol><li><strong>Kapsam yazılır.</strong> Hangi adreslere saldırılacağını siz imzalarsınız.</li><li><strong>Keşif yapılır.</strong> Kod ve çalışan uygulama birlikte okunur.</li><li><strong>Saldırı denenir.</strong> Yapay zekâ bir açığı bulunca gerçekten sömürmeyi dener.</li><li><strong>Kanıt toplanır.</strong> İstek, cevap ve adımlar kaydedilir.</li><li><strong>Düzeltme önerilir.</strong> Küçük bir yama yazılır, ekibiniz inceler.</li><li><strong>Yeniden saldırılır.</strong> Aynı saldırı artık çalışmıyorsa bulgu kapanır.</li></ol>
+<h2>Güvenli mi?</h2>
+<p>Doğru kurulduğunda evet. Yazılı kapsam dışına çıkamamalı, adım ve harcama sınırı olmalı, araçlar yalıtılmış bir ortamda çalışmalı ve her adım kayda geçmeli. İzinsiz test Türkiye’de suçtur. Bu yüzden ilk adım her zaman yazılı izindir.</p>
+<h2>Yapay zekâ uygulamalarına da sızma testi gerekir</h2>
+<p>Sohbet botları ve ajanlar yeni bir saldırı yüzeyidir. Klasik test çoğu zaman bunlara bakmaz. Gizli talimatla kandırma, sır sızdırma ve ajana yasak bir aracı çağırtma ayrıca denenmelidir.</p>
+<h2>Satıcıya sorulacak sekiz soru</h2>
+<ol><li>Bulguyu kanıtlıyor mu, yoksa sadece tahmin mi ediyor?</li><li>Kapsam dışına çıkmasını ne engelliyor?</li><li>Kodum ve bulgularım nereye gidiyor?</li><li>İnternetsiz ağda çalışabiliyor mu?</li><li>Düzeltmeyi aynı saldırıyla tekrar test ediyor mu?</li><li>Canlı sistemi yavaşlatır mı, sınırı var mı?</li><li>Sohbet botu ve MCP sunucusu test edebiliyor mu?</li><li>Raporu denetçiye verebilir miyim?</li></ol>
+<h2>Singularity bunu nasıl yapıyor?</h2>
+<a href="breakpoint.html">Breakpoint</a>, kodunuza, web uygulamanıza, API’lerinize ve yapay zekâ uygulamalarınıza her sürümde saldıran yapay zekâ sızma test uzmanıdır. Bir açığı ancak yeniden üretebildiğinde bulgu sayar. Düzeltmeyi önerir ve aynı saldırıyla tekrar dener.
+<p>Kendi Linux veya Apple Silicon makinenizde çalışır. Kendi modelinizle, internete hiç bağlanmadan da kurulabilir. Kapsam dışındaki adresleri reddeder ve ekibiniz onaylamadan hiçbir kodu birleştirmez.</p>
+<p>Breakpoint, mevzuatın istediği yetkili sızma testinin yerine geçmez. O testi kısaltır ve iki test arasındaki süreyi kapatır. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).</p>
+<h2>Sık sorulan sorular</h2>
+<h3>Yapay zekâ sızma test uzmanlarının yerini alır mı?</h3><p>Hayır. Tekrar eden işi üstlenir ve her sürümü dener. İş mantığı hataları, sosyal mühendislik ve resmî denetim için uzman gerekir.</p>
+<h3>Yapay zekâ ile sızma testi yasal mı?</h3><p>Sistemin sahibinden yazılı izin varsa evet. İzinsiz yapılan test suçtur. Breakpoint yalnızca yazılı kapsamdaki hedefleri test eder, diğer adresleri reddeder.</p>
+<h3>Bulgular yanlış alarm olabilir mi?</h3><p>Breakpoint, yeniden üretilemeyen bir şüpheyi bulgu saymaz. Ekibinize gelen her bulgunun isteği, cevabı ve kanıtı vardır.</p>
+<h3>Sızma testi kurumun içinde, internetsiz yapılabilir mi?</h3><p>Evet. Breakpoint kendi sunucunuzda, yerel bir modelle ve dışarıya hiç bağlanmadan çalışabilir.</p>
+<h3>Singularity’nin Türkiye’de şirketi var mı?</h3><p>Evet. İstanbul’daki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofisler Delaware (ABD) ve Seul’dedir (Güney Kore).</p>
+<button class="pill solid" data-contact="demo">Demo planlayın</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Sırada ne var?</h2></div><div class="two"><article><a href="breakpoint.html"><small>Ürün</small><h3>Breakpoint</h3><p>Saldırır, kanıtlar, düzeltir, yeniden saldırır.</p></a></article><article><a href="kod-guvenligi-taramasi.html"><small>Rehber</small><h3>Kod güvenliği taraması</h3><p>Açığı daha yazılırken yakalayın.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Ülkeler ve geliştirdikleri en ileri teknolojiler için egemen yapay zekâ ve siber savunma.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Ürünler</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Şirket</b><a href="why-singularity.html">Neden biz</a><a href="why-singularity.html#industries">Sektörler</a><a href="why-singularity.html#compare">Karşılaştırma</a><a href="why-singularity.html#pricing">Fiyatlandırma</a><a href="customer-success.html">Müşteriler</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Bize yazın</button><button data-contact="disclosure">Açık bildirin</button></div>
+    <div><b>Rehberler</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="sovereign-ai.html">Sovereign AI</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Kapat">×</button>
+    <h2 id="ct">Konuşalım</h2>
+    <p>Ya da yazın: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Ad soyad<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Kurum<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">İş e-postası<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">Konu<select id="f-topic" name="topic"><option value="demo">Demo veya teklif</option><option value="brief">NDA ile teknik doküman</option><option value="general">Ulusal bir program</option><option value="disclosure">Bir güvenlik açığı</option><option value="careers">Ekibe katılmak</option></select></label>
+    <label for="f-msg">Mesaj<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Gönder</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

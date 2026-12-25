@@ -193,6 +193,8 @@ No. RoboDR is not a safety-rated component; it complements the robot’s own saf
 
 Traditional security software protects the computer. RoboDR protects the robot. It reads the commands sent to the motors, can tell “walk” from “run”, and stops a hijacked robot without a fall. Its findings land in your existing SOC, beside your other alerts.
 
+Read more: [Robot security guide](https://www.singularityrd.com/robot-security.html) · [Türkçe rehber](https://www.singularityrd.com/robot-guvenligi.html)
+
 ## Every feature of RoboDR
 
 For your evaluation team: 47 capabilities in 8 groups.

@@ -191,6 +191,8 @@ No. Fennec scans in seconds, fast enough to run before every commit, and shows o
 
 Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code.
 
+Read more: [Türkçe rehber](https://www.singularityrd.com/kod-guvenligi-taramasi.html)
+
 ## Every feature of Fennec
 
 For your evaluation team: 38 capabilities in 6 groups.

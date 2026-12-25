@@ -4,7 +4,7 @@ description: "What AI agent runtime security needs to see, which actions to allo
 url: https://www.singularityrd.com/blog-runtime-security.html
 ---
 
-# AI agents need security controls while they run.
+# AI agent runtime security: control agents while they run.
 
 An agent can read, decide and act in seconds. Security has to observe the same workflow and enforce policy before the action happens.
 
@@ -33,11 +33,23 @@ Not every action needs a human approval. Reading a public document is different 
 
 Good AI agent security keeps useful work moving while making risky work visible and deliberate.
 
+## Agentic runtime identity: who is really acting?
+
+Many agents borrow the full identity of the person who started them. The log then says a developer deleted the table, when an agent did it after reading a poisoned file. Runtime identity security keeps the two apart.
+
+- **Name the agent.** Give each agent its own identity, never a shared key.
+- **Name the person behind it.** Record on whose behalf it acts.
+- **Give little, for a short time.** Access ends when the task ends.
+- **Check again at each action.** A valid login does not make every command safe. A tricked agent still has a valid login.
+- **Keep approval outside the agent.** It must not be able to approve itself.
+
 ## Why this belongs in the operating layer
 
 Runtime events should connect to the rest of security operations. A prompt-injection attempt may need the same investigation view as an endpoint alert. A blocked tool call should carry its evidence into the case record. That is how teams move from isolated logs to a defensible decision.
 
 Singularity AIDR inspects prompts, context, memory, tool calls, actions and outputs before execution, with allow, block and approval controls built into the same operating loop.
+
+New to the term? Read [what AIDR means](https://www.singularityrd.com/what-is-aidr.html), or compare [AI security tools](https://www.singularityrd.com/ai-security.html).
 
 [See AI agent security](https://www.singularityrd.com/aidr.html)
 

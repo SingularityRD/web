@@ -193,6 +193,8 @@ No. Breakpoint treats a finding without a reproduction as a hypothesis, not a fi
 
 Keep the certified annual pentest where regulators require it. Breakpoint makes that test shorter and keeps you covered between tests. Its reports are evidence for PCI DSS, ISO 27001, SOC 2 and DORA work, but they are not a certification.
 
+Read more: [AI pentest tools compared](https://www.singularityrd.com/ai-penetration-testing.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-sizma-testi.html)
+
 ## Every feature of Breakpoint
 
 For your evaluation team: 48 capabilities in 7 groups.

@@ -74,7 +74,7 @@ Evet, verinizi okuyan her parça içerideyse. En çok unutulan parça yapay zek�
 
 AutoSecOps, Singularity’nin agentic SOC platformu. 2.000’den fazla entegrasyonla mevcut araçlarınızın üzerinde çalışır ve ciddi adımlar için bir insanı bekler. Bulutta, kendi sunucularınızda veya tamamen internetsiz kurulabilir. Sıfırdan eğittiğimiz Singularity modelleriyle kendi sunucunuzda çalıştığında hiçbir log, olay veya sorgu ağınızdan çıkmaz.
 
-Türkiye’deki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Kardeş şirketlerimiz ABD’de (Delaware) ve Güney Kore’de.
+Türkiye’deki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Ofislerimiz İstanbul, Delaware (ABD) ve Seul’de (Güney Kore).
 
 AutoSecOps, SIEM veya EDR ürününüzün yerine geçmez. Bulut tabanlı bir yapay zekâ sağlayıcısı seçerseniz, gönderilen sorguları o sağlayıcı görür.
 

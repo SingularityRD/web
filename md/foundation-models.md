@@ -184,6 +184,8 @@ By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahe
 
 A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off.
 
+Read more: [What is sovereign AI?](https://www.singularityrd.com/sovereign-ai.html) · [Türkçe rehber](https://www.singularityrd.com/yerli-yapay-zeka.html)
+
 ## Every feature of the models
 
 For your evaluation team: 30 capabilities in 6 groups.

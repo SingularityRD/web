@@ -175,7 +175,7 @@ Yes. Singularity only attacks a system with its owner’s authorization, then se
 
 ### Where does Singularity operate?
 
-In the United States, Türkiye and South Korea. The US company, Singularity Research and Development Inc., is incorporated in Delaware.
+From offices in Delaware (United States), İstanbul (Türkiye) and Seoul (South Korea). The US company, Singularity Research and Development Inc., is incorporated in Delaware.
 
 ## The defining choice of this era
 

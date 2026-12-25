@@ -9,6 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const { SITE, CAL, esc, head, nav, foot, PRODUCTS } = require('./chrome.js');
+const GUIDES = {"autosecops": [["agentic-soc-tools", "Agentic SOC tools compared"], ["yerli-agentic-soc", "Türkçe rehber"]], "aidr": [["what-is-aidr", "What is AIDR?"], ["ai-security", "AI security tools compared"], ["yapay-zeka-guvenligi", "Türkçe rehber"]], "breakpoint": [["ai-penetration-testing", "AI pentest tools compared"], ["yapay-zeka-sizma-testi", "Türkçe rehber"]], "fennec": [["kod-guvenligi-taramasi", "Türkçe rehber"]], "sonar": [["ot-security", "OT security tools compared"], ["ot-guvenligi", "Türkçe rehber"]], "robodr": [["robot-security", "Robot security guide"], ["robot-guvenligi", "Türkçe rehber"]], "it-ops": [["yapay-zeka-it-operasyonlari", "Türkçe rehber"]], "foundation-models": [["sovereign-ai", "What is sovereign AI?"], ["yerli-yapay-zeka", "Türkçe rehber"]]};
 const site = process.argv[2] || '.', dir = path.join(__dirname, 'pages');
 const must = (c, m) => { if (!c) { console.error('FAIL: ' + m); process.exit(1); } };
 const read = f => JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
@@ -119,6 +120,7 @@ ${s.shift.rows.map(r => `      <tr class="rise"><th scope="row">${esc(r.k)}</th>
         <details${i ? '' : ' open'}><summary><h3>${esc(q.q)}</h3></summary><p>${esc(q.a)}</p></details>`).join('')}
       </div>
     </div>
+    <p class="fine">Read more: ${GUIDES[d.slug].map(([f, n]) => `<a href="${f}.html"${/^Türkçe/.test(n) ? ' hreflang="tr" lang="tr"' : ''}>${n}</a>`).join(' · ')}</p>
     <details class="sheet" id="features">
       <summary><div><h2>Every feature of ${esc(d.short)}</h2><p>For your evaluation team: ${count} capabilities in ${c.groups.length} groups.</p></div></summary>
       <div class="caps">${c.groups.map(g => `<section><h3>${esc(g.h)}</h3><ul class="ticksl">${g.items.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>`).join('')}</div>

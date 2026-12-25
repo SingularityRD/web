@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robot cybersecurity: ROS 2, humanoids and quadrupeds</title>
+<meta name="description" content="Robot cybersecurity makes sure only the right people command a robot. How robots get hijacked, why cutting power fails, and eight questions before you buy." />
+<link rel="canonical" href="https://www.singularityrd.com/robot-security.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/robot-security.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/robot-guvenligi.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/robot-security.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/robot-security.html" />
+<meta property="og:title" content="Robot cybersecurity: ROS 2, humanoids and quadrupeds" />
+<meta property="og:description" content="Robot cybersecurity makes sure only the right people command a robot. How robots get hijacked, why cutting power fails, and eight questions before you buy." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Robot cybersecurity: ROS 2, humanoids and quadrupeds" />
+<meta name="twitter:description" content="Robot cybersecurity makes sure only the right people command a robot. How robots get hijacked, why cutting power fails, and eight questions before you buy." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/robot-security.html#article",
+   "headline": "What is robot cybersecurity, and how do you protect a robot?",
+   "description": "Robot cybersecurity makes sure only the right people command a robot. How robots get hijacked, why cutting power fails, and eight questions before you buy.",
+   "url": "https://www.singularityrd.com/robot-security.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/robot-security.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "Robot cybersecurity",
+    "ROS 2 security",
+    "Humanoid robot security",
+    "Quadruped robot security",
+    "UniPwn"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is robot cybersecurity, and how do you protect a robot?",
+     "item": "https://www.singularityrd.com/robot-security.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/robot-security.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is ROS 2 secure?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By default its motion traffic is not authenticated. DDS Security adds identity and encryption. You still need to check commands from an authorized computer that has been taken over."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a humanoid robot be hacked?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In 2025 UniPwn (CVE-2025-35027) showed that widely used robots could be taken over through wireless setup."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which robots does RoboDR support?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Unitree quadrupeds and humanoids, and ROS 2 mobile robots and collaborative arms."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will RoboDR stop my robot on its own?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Its rules limit dangerous commands automatically. A pause, a safe state or a rollback waits for two people."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="robodr">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Robot security guide</span></nav>
+    <h1>What is robot cybersecurity, and how do you protect a robot?</h1>
+    <p class="lede">Robot cybersecurity makes sure a robot takes orders only from the right people, stops safely if hijacked, and can prove what happened.</p>
+    <p class="meta">Robot cybersecurity · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Robot security guide"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>A hijacked laptop loses data. A hijacked robot moves. The order has to be checked before it reaches the motors.</p><p><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>Robots are moving into plants, warehouses and streets. Each one is a computer on wheels or legs. The difference is that this one is heavy, fast and works next to people.</p>
+<h2>How robots get hijacked</h2>
+<ul><li><strong>Orders over the network.</strong> Unless DDS Security is switched on, ROS 2 motion traffic is not authenticated. Anyone on the network can say “walk”.</li><li><strong>Bluetooth and Wi-Fi.</strong> UniPwn (CVE-2025-35027), published in 2025, showed that widely used robots could be taken over through wireless setup.</li><li><strong>The onboard computer.</strong> New software, changed apps, or defenses switched off.</li><li><strong>Fooled sensors.</strong> Fake or frozen data makes the robot see the wrong world.</li></ul>
+<h2>Why “just cut the power” fails</h2>
+<p>Cut the motors of a humanoid or a four-legged robot and it falls. If someone is standing there, that can hurt more than the attack. The right response comes in stages: warn, restrict, slow down, pause, safe state.</p>
+<h2>Safety is not security</h2>
+<p>Safety stops a robot from hurting someone by accident. Security stops someone from making it do so. Neither replaces the other, and a good security layer never touches the emergency stop.</p>
+<h2>Eight questions before you buy a robot</h2>
+<ol><li>Are motion commands authenticated?</li><li>Which addresses does it connect to?</li><li>Can wireless setup be switched off?</li><li>Are updates signed?</li><li>How fast are known holes closed?</li><li>Can its log be changed afterwards?</li><li>How does it stop if hijacked? Does it fall?</li><li>Do its alerts reach our security team?</li></ol>
+<h2>Selling in Europe</h2>
+<p>Under the EU Cyber Resilience Act, vulnerability reporting has applied since September 2026, and all duties apply from December 2027. The Machinery Regulation also treats cybersecurity as part of machine safety.</p>
+<h2>What tools exist?</h2>
+<p>Few. <a href="https://aliasrobotics.com/ris.php" rel="nofollow noopener">Alias Robotics</a> in Spain offers the Robot Immune System, protection that sits on the robot, and lists collaborative arms, mobile robots, quadrupeds and humanoids among those it has validated. Ask each vendor which robot models and ROS versions it supports today. <small>Facts about other vendors come from their own public pages, linked above, as read in December 2026. Products change, so confirm with the vendor. All names belong to their owners. Singularity is not affiliated with any of them.</small></p>
+<h2>How Singularity does it</h2>
+<a href="robodr.html">RoboDR</a> reads every command sent to the motors and passes, limits or rejects it. It supports Unitree quadrupeds and humanoids and robots running ROS 2. Rules limit dangerous commands automatically. Pausing the robot, a safe state or a rollback needs two people. Every incident goes into a tamper-proof black box.
+<p>RoboDR is not a safety-rated component. It complements the robot’s own safety system and never replaces it. Singularity has offices in Delaware, İstanbul and Seoul.</p>
+<h2>Questions people ask</h2>
+<h3>Is ROS 2 secure?</h3><p>By default its motion traffic is not authenticated. DDS Security adds identity and encryption. You still need to check commands from an authorized computer that has been taken over.</p>
+<h3>Can a humanoid robot be hacked?</h3><p>Yes. In 2025 UniPwn (CVE-2025-35027) showed that widely used robots could be taken over through wireless setup.</p>
+<h3>Which robots does RoboDR support?</h3><p>Unitree quadrupeds and humanoids, and ROS 2 mobile robots and collaborative arms.</p>
+<h3>Will RoboDR stop my robot on its own?</h3><p>Its rules limit dangerous commands automatically. A pause, a safe state or a rollback waits for two people.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="robodr.html"><small>Product</small><h3>RoboDR</h3><p>It checks the order before the motors move.</p></a></article><article><a href="ot-security.html"><small>Guide</small><h3>OT security</h3><p>Protect the plant network around the robot.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="sovereign-ai.html">Sovereign AI</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

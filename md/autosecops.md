@@ -293,6 +293,8 @@ AutoSecOps is built for that attack. Its agents can call only the tools you allo
 
 No. AutoSecOps works alongside the security tools you already own, reading from them and acting through 2,000+ integrations. Your tools keep raising alerts; AutoSecOps investigates them. If you have no tools yet, Singularity's own EDR, NDR and SIEM sensors can cover the gap.
 
+Read more: [Agentic SOC tools compared](https://www.singularityrd.com/agentic-soc-tools.html) · [Türkçe rehber](https://www.singularityrd.com/yerli-agentic-soc.html)
+
 ## Every feature of AutoSecOps
 
 For your evaluation team: 48 capabilities in 8 groups.

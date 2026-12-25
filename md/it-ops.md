@@ -192,6 +192,8 @@ No. IT Ops passes alert, log and comment text to the model as untrusted data. Wh
 
 No. IT Ops reads the tools you already run, such as Zabbix, Datadog, Grafana and Splunk, opens tickets in Jira or ServiceNow and sends approvals to Teams or Slack. Your team keeps working in the screens it knows.
 
+Read more: [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-it-operasyonlari.html)
+
 ## Every feature of IT Ops
 
 For your evaluation team: 48 capabilities in 8 groups.

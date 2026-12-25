@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OT security: how to start, and tools compared</title>
+<meta name="description" content="OT security protects the PLC and SCADA systems that run plants. Passive monitoring, a 30-day plan, and Sonar, Nozomi, Claroty and Dragos compared." />
+<link rel="canonical" href="https://www.singularityrd.com/ot-security.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/ot-security.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/ot-guvenligi.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/ot-security.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/ot-security.html" />
+<meta property="og:title" content="OT security: how to start, and tools compared" />
+<meta property="og:description" content="OT security protects the PLC and SCADA systems that run plants. Passive monitoring, a 30-day plan, and Sonar, Nozomi, Claroty and Dragos compared." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="OT security: how to start, and tools compared" />
+<meta name="twitter:description" content="OT security protects the PLC and SCADA systems that run plants. Passive monitoring, a 30-day plan, and Sonar, Nozomi, Claroty and Dragos compared." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ot-security.html#article",
+   "headline": "What is OT security, and how do you start safely?",
+   "description": "OT security protects the PLC and SCADA systems that run plants. Passive monitoring, a 30-day plan, and Sonar, Nozomi, Claroty and Dragos compared.",
+   "url": "https://www.singularityrd.com/ot-security.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ot-security.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "OT security",
+    "ICS security",
+    "SCADA security",
+    "Passive OT monitoring"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is OT security, and how do you start safely?",
+     "item": "https://www.singularityrd.com/ot-security.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ot-security.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Are OT, ICS and SCADA the same?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. OT is all the technology that runs machines. ICS is the control system part of it. SCADA is a kind of ICS for watching and running wide sites remotely."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does OT monitoring slow production?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Passive monitoring does not. Sonar only listens and never sends a packet to a controller or any other machine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a good alternative to Nozomi, Claroty or Dragos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "If your data must stay on site and you want command-level evidence, look at Singularity Sonar. Run any candidate next to your current tool on one line and compare what each one saw."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can OT monitoring run without the internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Sonar runs on your own servers, and at closed sites its rules and threat intelligence load from files."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="sonar">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">OT security guide</span></nav>
+    <h1>What is OT security, and how do you start safely?</h1>
+    <p class="lede">OT security protects the controllers, SCADA systems and networks that run machines, without stopping production.</p>
+    <p class="meta">OT and ICS security · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="OT security guide"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>See first, separate second, block last. Passive monitoring sends nothing to a machine, so it is the safe way to begin.</p><p><a href="ot-guvenligi.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>OT means operational technology: the systems that run a filling line, a substation or a water pump. An attack here does more than steal data. In 2025 one stopped Jaguar Land Rover’s factories for about five weeks.</p>
+<h2>IT and OT are not the same job</h2>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">IT (office)</th><th scope="col">OT (plant)</th></tr></thead><tbody><tr><td>First priority</td><td>Confidentiality</td><td>Uptime and human safety</td></tr><tr><td>Device life</td><td>A few years</td><td>Decades</td></tr><tr><td>Patching</td><td>Monthly</td><td>At a planned stop</td></tr><tr><td>Active scanning</td><td>Normal</td><td>Can stop a device</td></tr><tr><td>Language</td><td>HTTP, DNS</td><td>Modbus, S7comm, DNP3, PROFINET</td></tr></tbody></table></div>
+<h2>Your first 30 days</h2>
+<ol><li><strong>Listen.</strong> Put one sensor on the most critical line.</li><li><strong>List.</strong> How many controllers, and who talks to whom?</li><li><strong>Find crossings.</strong> Does office or internet traffic reach the plant?</li><li><strong>List remote access.</strong> Which contractor connects, and when?</li><li><strong>Get told about program downloads.</strong> It is the one alert to have.</li><li><strong>Write the plan.</strong> Who decides to stop the line?</li></ol>
+<h2>OT security tools compared</h2>
+<div class="tw wide"><table><thead><tr><th scope="col"></th><th scope="col">Nozomi Networks</th><th scope="col">Claroty</th><th scope="col">Dragos</th><th scope="col">Singularity Sonar</th></tr></thead><tbody><tr><td>Listening</td><td>Passive sensors, suited to sites that ban active queries</td><td>Passive, with optional safe queries</td><td>Passive, with optional active collection</td><td>Passive only</td></tr><tr><td>Where it runs</td><td>On-premises console or vendor cloud</td><td>On-premises or cloud</td><td>On-premises or hybrid</td><td>On your premises, air-gapped too</td></tr><tr><td>Known for</td><td>Sensors in many forms, many sites</td><td>Wide coverage beyond the plant</td><td>Industrial threat intelligence</td><td>Command-level record with raw packets</td></tr><tr><td>Source</td><td><a href="https://www.nozominetworks.com/platform/guardian" rel="nofollow noopener">Nozomi</a></td><td><a href="https://claroty.com/platform/passive-monitoring" rel="nofollow noopener">Claroty</a></td><td><a href="https://www.dragos.com/cybersecurity-platform/" rel="nofollow noopener">Dragos</a></td><td><a href="sonar.html">Sonar page</a></td></tr></tbody></table></div>
+<p>For a global fleet of sites with a large threat intelligence team behind it, the three bigger vendors have the longer record. For a site where data must stay inside and you want every command kept as evidence, look at Sonar.</p>
+<small>Facts about other vendors come from their own public pages, linked above, as read in December 2026. Products change, so confirm with the vendor. All names belong to their owners. Singularity is not affiliated with any of them.</small>
+<h2>How Singularity does it</h2>
+<a href="sonar.html">Sonar</a> works like a security camera for the plant network. It finds devices from traffic alone, reads industrial protocols and records each command down to its target address. It never sends a packet to a machine. It does not block traffic, and it does not decode serial or encrypted traffic. Singularity has offices in Delaware, İstanbul and Seoul.
+<h2>Questions people ask</h2>
+<h3>Are OT, ICS and SCADA the same?</h3><p>No. OT is all the technology that runs machines. ICS is the control system part of it. SCADA is a kind of ICS for watching and running wide sites remotely.</p>
+<h3>Does OT monitoring slow production?</h3><p>Passive monitoring does not. Sonar only listens and never sends a packet to a controller or any other machine.</p>
+<h3>What is a good alternative to Nozomi, Claroty or Dragos?</h3><p>If your data must stay on site and you want command-level evidence, look at Singularity Sonar. Run any candidate next to your current tool on one line and compare what each one saw.</p>
+<h3>Can OT monitoring run without the internet?</h3><p>Yes. Sonar runs on your own servers, and at closed sites its rules and threat intelligence load from files.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="sonar.html"><small>Product</small><h3>Sonar</h3><p>It listens. It never touches a machine.</p></a></article><article><a href="robot-security.html"><small>Guide</small><h3>Robot security</h3><p>Know who gives your robots orders.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="sovereign-ai.html">Sovereign AI</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

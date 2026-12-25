@@ -37,6 +37,12 @@ This is a benchmark-specific result. It describes the tested telemetry coverage 
 
 That evidence is the foundation of every downstream decision. Before a SOC can judge an alert, before an AI analyst can prioritize a case and before a responder can contain a host, the system needs a trustworthy account of what happened.
 
+## What is endpoint telemetry?
+
+**Endpoint telemetry is the record of what happens on a computer or server:** which programs start, what they open, which addresses they contact and which user is behind them. EDR collects it so a security team can see an attack as a sequence, not as separate events.
+
+Good endpoint telemetry answers three questions quickly: what started this, what did it touch, and where did it go next? If one link is missing, the investigation stops there.
+
 ## Why Singularity AutoSecOps EDR ranked first
 
 The evaluation measured the usefulness of endpoint telemetry across Linux and Windows. Singularity AutoSecOps EDR finished first on both tracks. Its advantage came from preserving the relationships that turn isolated events into an investigation:

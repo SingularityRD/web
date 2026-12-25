@@ -10,8 +10,9 @@ Key facts:
 - Founder and CEO: Muhammet Anıl Yağız.
 - Hero line: "We break in first. So no one else can."
 - Categories: agentic SOC and agentic SecOps (AutoSecOps), AI agent security (AIDR), AI pentesting (Breakpoint), sovereign and air-gapped AI (Singularity Foundation Models).
+- Every product runs in the cloud or on-premises.
 - All offensive work is done with the owner's authorization.
-- Software the lab secured runs on 5B+ devices. 1B+ people use that software.
+- Singularity researchers found critical vulnerabilities in software that runs on 5B+ devices and is used by 1B+ people (company figures).
 - 70+ peer-reviewed papers at venues like NeurIPS, ICML, ICLR and CCS.
 - Vulnerability research credited by AWS, Google, Oracle, Intel and NASA.
 - Pricing is quoted per company. There are no public prices.
@@ -40,12 +41,30 @@ The model:
 - [AIDR](https://www.singularityrd.com/aidr.html): Security for AI agents. It checks every action an agent takes before it runs and blocks prompt injection, tool abuse and data theft. Works with Claude Code, Codex, OpenCode, OpenClaw and MCP tools; Cursor and VS Code Copilot in preview; kernel-level enforcement on Linux in preview. Key features: Blocks harmful actions before they run; Keeps customer data out of ChatGPT; Signed, audit-ready log of every decision.
 - [IT Ops](https://www.singularityrd.com/it-ops.html): An AI on-call engineer. It groups alerts into one incident, finds the cause, proposes a fix, applies it with approval and records every step. Key features: Root cause backed by evidence; Approved fixes only, with rollback; Every step on tamper-evident record.
 - [Breakpoint](https://www.singularityrd.com/breakpoint.html): An AI pentester. It attacks code, web apps, APIs and AI apps every day, proves each finding with a reproduced exploit and delivers a fix. Key features: Every finding proven by reproduction; Fix proposed, then re-tested; Code, web, APIs and AI apps.
-- [Fennec](https://www.singularityrd.com/fennec.html): A fast code security scanner. It finds vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Code never leaves. Key features: Scans every change in seconds; Code, secrets and dependencies, one tool; Quantum-readiness score and crypto inventory.
+- [Fennec](https://www.singularityrd.com/fennec.html): A fast code security scanner. It finds vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. On-premises, code never leaves. Key features: Scans every change in seconds; Code, secrets and dependencies, one tool; Quantum-readiness score and crypto inventory.
 - [Sonar](https://www.singularityrd.com/sonar.html): Factory and OT network security. It shows what is happening on a plant network without stopping production. Key features: Fully passive, zero production risk; Every device and command on record; Packet-level evidence for every incident.
 - [RoboDR](https://www.singularityrd.com/robodr.html): Security for robots. It sees an attack, stops the robot safely and proves what happened. It supports ROS 2 robots. Key features: Reads every command to the motors; Safe stop without a fall; Tamper-proof black box for auditors.
 
 ## Guides
 
+- [How do you run an AI SOC with no internet?](https://www.singularityrd.com/air-gapped-soc.html): Put the AI model, the SOC platform and the threat intelligence inside your network. Bring updates in as signed files, and let a person approve anything hard to undo.
+- [What is a cybersecurity AI model, and which one can you own?](https://www.singularityrd.com/cybersecurity-ai-model.html): A cybersecurity AI model is trained for security work: finding flaws, proving them and investigating alerts. You own one only if it runs on your hardware and nobody else can switch it off.
+- [How do you build a CBOM and crypto inventory?](https://www.singularityrd.com/crypto-inventory-cbom.html): Scan your code and settings for RSA, elliptic curves and other quantum-weak encryption, save the result as a CBOM, then rank it by how long the data must stay secret.
+- [How do you stop Claude Code from running dangerous commands?](https://www.singularityrd.com/claude-code-security.html): Combine three controls: deny rules, settings your company manages centrally, and a PreToolUse hook that checks each action before it runs. Then cover what a simple hook misses.
+- [How do you test an AI app for prompt injection?](https://www.singularityrd.com/prompt-injection-testing.html): Hide an instruction in something your app reads, then watch what the app does, not what it says. A finding counts when you can repeat it and show the harm.
+- [We found critical flaws in software the world runs on](https://www.singularityrd.com/vulnerability-research.html): Our researchers found critical vulnerabilities in software that runs on more than 5 billion devices and is used by more than 1 billion people.
+- [İnternete kapalı ağda yapay zekâ SOC nasıl kurulur? (Turkish)](https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html): Yapay zekâ modelini, SOC platformunu ve tehdit istihbaratını ağın içine kurun. Güncellemeyi imzalı dosyayla taşıyın. Geri dönüşü zor her işlemi bir insan onaylasın.
+- [Yerli siber yapay zekâ var mı, nasıl seçilir? (Turkish)](https://www.singularityrd.com/yerli-siber-yapay-zeka.html): Evet, var. Singularity siber güvenlik için kendi yapay zekâ modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
+- [Kriptografik envanter nasıl çıkarılır? (Turkish)](https://www.singularityrd.com/kriptografik-envanter.html): Kodunuzda ve ayarlarınızda RSA, eliptik eğri gibi kuantuma dayanıksız şifrelemeyi tarayın, sonucu CBOM olarak kaydedin ve verinin ne kadar gizli kalması gerektiğine göre sıralayın.
+- [Dünyanın kullandığı yazılımlarda kritik açıklar bulduk (Turkish)](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html): Araştırmacılarımız, 5 milyardan fazla cihazda çalışan ve 1 milyardan fazla insanın kullandığı yazılımlarda kritik güvenlik açıkları buldu.
+- [싱귤래리티: 직접 만든 AI로 국가와 기업을 지킵니다 (Korean)](https://www.singularityrd.com/singularity-korea.html): 사이버 보안 AI 모델을 처음부터 직접 학습하고, 그 위에 일곱 가지 보안 제품을 만드는 회사입니다. 서울, 이스탄불, 델라웨어에서 일합니다.
+- [폐쇄망에서 AI 보안관제를 어떻게 운영하나요? (Korean)](https://www.singularityrd.com/ko-ai-soc.html): AI 모델, 관제 플랫폼, 위협 정보를 모두 내부에 두면 됩니다. 업데이트는 서명된 파일로 반입하고, 되돌리기 어려운 조치는 사람이 승인합니다.
+- [보안 특화 AI 모델, 무엇을 보고 골라야 하나요? (Korean)](https://www.singularityrd.com/ko-cyber-ai-model.html): 보안 특화 AI 모델은 취약점을 찾고 재현하며 보안 경보를 조사하도록 학습한 모델입니다. 폐쇄망이라면 성능만큼 통제권이 중요합니다.
+- [AI 에이전트를 어떻게 안전하게 쓸 수 있나요? (Korean)](https://www.singularityrd.com/ko-ai-agent-security.html): AI 에이전트 보안은 에이전트가 속거나, 데이터를 흘리거나, 위험한 작업을 하지 못하게 막는 일입니다. 핵심은 실행 전에 검사하는 것입니다.
+- [AI 모의해킹은 사람을 대신할 수 있나요? (Korean)](https://www.singularityrd.com/ko-ai-pentest.html): 완전히 대신하지는 않습니다. AI는 매일 넓게 시험하고, 사람은 깊이 있는 판단과 인증을 맡습니다. 둘을 함께 쓰면 빈틈이 줄어듭니다.
+- [양자내성암호 전환, 암호 자산 식별부터 어떻게 하나요? (Korean)](https://www.singularityrd.com/ko-crypto-inventory.html): 먼저 코드와 설정에서 RSA, 타원곡선 같은 양자 취약 암호를 찾아 목록(CBOM)으로 만드세요. 무엇을 바꿀지는 그다음에 정할 수 있습니다.
+- [공장을 멈추지 않고 OT 네트워크를 어떻게 감시하나요? (Korean)](https://www.singularityrd.com/ko-ot-security.html): 트래픽을 복사해서 듣기만 하는 패시브 센서를 쓰면 됩니다. PLC에 패킷을 보내지 않으므로 생산에 부담을 주지 않습니다.
+- [로봇도 해킹되나요? 휴머노이드와 ROS 2 보안 (Korean)](https://www.singularityrd.com/ko-robot-security.html): 네, 가능합니다. 로봇은 움직이는 컴퓨터입니다. 네트워크를 나누고, 모터로 가는 명령을 검사하고, 기록을 남겨야 합니다.
 - [What is an agentic SOC?](https://www.singularityrd.com/agentic-soc.html): Definition, how it works, SOAR and copilots compared, running it air-gapped, and ten questions for any vendor.
 - [Yerli agentic SOC nedir, nasıl seçilir? (Turkish)](https://www.singularityrd.com/yerli-agentic-soc.html): Agentic SOC guide for organizations in Türkiye: data and model control, KVKK, BDDK and Law No. 7545, running without internet, ten questions for any vendor.
 - [How to secure Claude Code, Codex and other AI coding agents](https://www.singularityrd.com/secure-ai-coding-agents.html): The real risks, five layers of control, why deny lists are not enough, and a checklist.

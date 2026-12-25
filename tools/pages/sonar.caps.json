@@ -88,12 +88,12 @@
     }
   ],
   "specs": [
-    { "k": "Deployment", "v": "Passive site sensors, on-premises hub, air-gapped option" },
+    { "k": "Deployment", "v": "Passive site sensors; hub in the cloud, on-premises or air-gapped" },
     { "k": "Hardware", "v": "Sensor from 4 cores, 8 GB RAM; hub from 8 cores, 24 GB RAM" },
     { "k": "Works with", "v": "SIEM and SOC tools, AutoSecOps, MISP, STIX/TAXII, REST API" },
     { "k": "Evidence for", "v": "Incident reporting under Türkiye’s Law No. 7545, audits and insurers" },
     { "k": "Access control", "v": "Local accounts, LDAP or SSO; encrypted console and sensor traffic" },
-    { "k": "Data", "v": "Packets and files stay on the sensor; nothing flows outward" }
+    { "k": "Data", "v": "Packets and files stay on the sensor; on-premises, nothing flows outward" }
   ],
   "top": [
     "Fully passive, zero production risk",

@@ -1,0 +1,5 @@
+Contact: mailto:anil@singularityrd.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, tr, ko
+Canonical: https://www.singularityrd.com/.well-known/security.txt
+Policy: https://www.singularityrd.com/vulnerability-research.html

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>로봇 보안: 휴머노이드와 ROS 2 로봇을 지키는 방법</title>
+<meta name="description" content="네, 로봇도 해킹될 수 있습니다. 휴머노이드와 ROS 2 로봇의 주요 위험, 오늘 할 수 있는 점검 목록, 위험한 명령을 막는 방법을 쉽게 정리했습니다." />
+<link rel="canonical" href="https://www.singularityrd.com/ko-robot-security.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/robot-security.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/robot-guvenligi.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-robot-security.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/robot-security.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://www.singularityrd.com/ko-robot-security.html" />
+<meta property="og:title" content="로봇 보안: 휴머노이드와 ROS 2 로봇을 지키는 방법" />
+<meta property="og:description" content="네, 로봇도 해킹될 수 있습니다. 휴머노이드와 ROS 2 로봇의 주요 위험, 오늘 할 수 있는 점검 목록, 위험한 명령을 막는 방법을 쉽게 정리했습니다." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="로봇 보안: 휴머노이드와 ROS 2 로봇을 지키는 방법" />
+<meta name="twitter:description" content="네, 로봇도 해킹될 수 있습니다. 휴머노이드와 ROS 2 로봇의 주요 위험, 오늘 할 수 있는 점검 목록, 위험한 명령을 막는 방법을 쉽게 정리했습니다." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ko-robot-security.html#article",
+   "headline": "로봇도 해킹되나요? 휴머노이드와 ROS 2 보안",
+   "description": "네, 로봇도 해킹될 수 있습니다. 휴머노이드와 ROS 2 로봇의 주요 위험, 오늘 할 수 있는 점검 목록, 위험한 명령을 막는 방법을 쉽게 정리했습니다.",
+   "url": "https://www.singularityrd.com/ko-robot-security.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ko-robot-security.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ko-KR",
+   "about": [
+    "로봇 보안",
+    "휴머노이드 보안",
+    "ROS 2 보안",
+    "피지컬 AI 보안",
+    "유니트리 보안"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "로봇도 해킹되나요? 휴머노이드와 ROS 2 보안",
+     "item": "https://www.singularityrd.com/ko-robot-security.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ko-robot-security.html#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "유니트리 로봇은 위험한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "공개된 취약점이 있으므로 펌웨어를 확인하고 네트워크를 분리해야 합니다. 어떤 제조사의 로봇이든 같은 원칙이 필요합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "SROS2를 쓰면 충분한가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SROS2는 통신 암호화와 인증에 도움이 됩니다. 그러나 정상 권한을 가진 프로그램이 위험한 명령을 보내는 경우까지 막지는 못합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "인터넷이 없는 현장에서도 쓸 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. RoboDR는 폐쇄망에서 동작하며, 온프레미스에서는 데이터가 고객 인프라에 남습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "비상 정지 버튼을 대신하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아닙니다. RoboDR는 보안 제품이며, 안전 인증을 받은 비상 정지 장치를 반드시 함께 써야 합니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="robodr">
+
+<!-- nav -->
+<a class="skip" href="#main">본문으로 이동</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="주 메뉴">
+    <details><summary>제품</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC·SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI 에이전트 보안</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI 모의해킹</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI 장애 대응 엔지니어</span></a><a href="fennec.html"><b>Fennec</b><span>코드 보안 스캐너</span></a><a href="sonar.html"><b>Sonar</b><span>공장 네트워크 보안</span></a><a href="robodr.html"><b>RoboDR</b><span>로봇 보안</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>자체 사이버 보안 AI</span></a></div></details>
+    <a href="foundation-models.html">자체 AI 모델</a><a href="why-singularity.html">선택 이유</a><a href="ko-ai-soc.html">폐쇄망 AI 보안관제</a>
+  </nav>
+  <button class="pill" data-contact>문의하기</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">로봇 보안</span></nav>
+    <h1>로봇도 해킹되나요? 휴머노이드와 ROS 2 보안</h1>
+    <p class="lede">네, 가능합니다. 로봇은 움직이는 컴퓨터입니다. 네트워크를 나누고, 모터로 가는 명령을 검사하고, 기록을 남겨야 합니다.</p>
+    <p class="meta">피지컬 AI 보안 · 안내</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="로봇 보안"><div class="wrap cols2">
+<aside><p class="post-meta">한 줄 요약</p><p>서버가 해킹되면 데이터가 새지만, 로봇이 해킹되면 사람이 다칠 수 있습니다.</p><p><a href="robot-security.html" hreflang="en" lang="en">Read in English</a></p><p><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>실제 사례가 있습니다. 연구자들은 유니트리 휴머노이드 G1에서 원격 코드 실행 취약점을 공개했고, 한 대를 장악한 뒤 블루투스로 주변 로봇에 번질 수 있다고 경고했습니다(<a href="https://www.theguru.co.kr/news/article.html?no=106720">더구루</a>). ROS 2도 기본 설정만으로는 통신을 암호화하거나 상대를 확인하지 않습니다.</p>
+<h2>주요 위험</h2>
+<div class="tw"><table><thead><tr><th scope="col">위험</th><th scope="col">일어날 수 있는 일</th><th scope="col">첫 번째 대책</th></tr></thead><tbody><tr><td>블루투스·와이파이 설정</td><td>가까이 있는 공격자가 로봇을 장악</td><td>쓰지 않는 무선 기능 끄기</td></tr><tr><td>열린 ROS 2 통신</td><td>같은 네트워크의 누구나 명령을 보냄</td><td>로봇 전용 네트워크 분리</td></tr><tr><td>외부 전송</td><td>영상과 위치 정보가 밖으로 나감</td><td>허용한 주소만 연결</td></tr><tr><td>오래된 펌웨어</td><td>알려진 취약점이 남음</td><td>버전 기록과 업데이트</td></tr></tbody></table></div>
+<h2>오늘 할 수 있는 점검</h2>
+<ol><li>로봇을 업무망과 다른 네트워크로 옮깁니다.</li><li>기본 비밀번호를 바꿉니다.</li><li>펌웨어 버전을 적고 제조사 공지를 확인합니다.</li><li>로봇이 어떤 외부 주소에 연결하는지 하루 동안 기록합니다.</li><li>비상 정지 버튼이 소프트웨어 없이도 동작하는지 시험합니다.</li></ol>
+<h2>운영 중에는 무엇을 봐야 하나요?</h2>
+<p>명령을 보낸 주체, 속도와 힘의 한계, 평소와 다른 움직임, 새 외부 연결을 봐야 합니다. 위험한 명령은 모터에 닿기 전에 막아야 의미가 있습니다.</p>
+<h2>싱귤래리티 RoboDR</h2>
+<a href="robodr.html">RoboDR</a>는 유니트리와 ROS 2 로봇을 위한 보안 제품입니다. 위험한 명령을 모터에 닿기 전에 막고 무슨 일이 있었는지 기록합니다. 보안 센터는 클라우드, 온프레미스, 폐쇄망에 설치할 수 있습니다. RoboDR는 안전 인증 장치가 아니므로 비상 정지 장치를 대신하지 않습니다. 싱귤래리티는 서울, 이스탄불, 미국 델라웨어에 사무소를 두고 있습니다. 한국 법인은 Singularity Korea입니다.
+<h2>자주 묻는 질문</h2>
+<h3>유니트리 로봇은 위험한가요?</h3><p>공개된 취약점이 있으므로 펌웨어를 확인하고 네트워크를 분리해야 합니다. 어떤 제조사의 로봇이든 같은 원칙이 필요합니다.</p>
+<h3>SROS2를 쓰면 충분한가요?</h3><p>SROS2는 통신 암호화와 인증에 도움이 됩니다. 그러나 정상 권한을 가진 프로그램이 위험한 명령을 보내는 경우까지 막지는 못합니다.</p>
+<h3>인터넷이 없는 현장에서도 쓸 수 있나요?</h3><p>네. RoboDR는 폐쇄망에서 동작하며, 온프레미스에서는 데이터가 고객 인프라에 남습니다.</p>
+<h3>비상 정지 버튼을 대신하나요?</h3><p>아닙니다. RoboDR는 보안 제품이며, 안전 인증을 받은 비상 정지 장치를 반드시 함께 써야 합니다.</p>
+<button class="pill solid" data-contact="demo">데모 신청</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>다음으로 볼 내용</h2></div><div class="two"><article><a href="robodr.html"><small>제품</small><h3>RoboDR</h3><p>위험한 명령을 모터에 닿기 전에 차단.</p></a></article><article><a href="ko-ot-security.html"><small>안내</small><h3>OT 보안</h3><p>로봇이 일하는 공장 네트워크 지키기.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>국가와 첨단 기술을 지키는 소버린 AI와 사이버 방어.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>제품</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>회사</b><a href="why-singularity.html">선택 이유</a><a href="why-singularity.html#industries">산업</a><a href="why-singularity.html#compare">비교</a><a href="why-singularity.html#pricing">가격</a><a href="customer-success.html">고객</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>문의하기</button><button data-contact="disclosure">취약점 신고</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>안내</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="닫기">×</button>
+    <h2 id="ct">상담 신청</h2>
+    <p>메일로도 문의할 수 있습니다: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">이름<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">기관·회사<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">업무용 이메일<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">문의 내용<select id="f-topic" name="topic"><option value="demo">데모 또는 견적</option><option value="brief">기술 자료(NDA)</option><option value="general">국가 사업</option><option value="disclosure">취약점 신고</option><option value="careers">채용</option></select></label>
+    <label for="f-msg">메시지<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">보내기</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

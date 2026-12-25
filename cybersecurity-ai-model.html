@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cybersecurity AI models: how to choose and test one</title>
+<meta name="description" content="A cybersecurity AI model is trained to find flaws and investigate alerts. How it differs from a general LLM, six questions to ask, and a one-week offline test." />
+<link rel="canonical" href="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yerli-siber-yapay-zeka.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-cyber-ai-model.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<meta property="og:title" content="Cybersecurity AI models: how to choose and test one" />
+<meta property="og:description" content="A cybersecurity AI model is trained to find flaws and investigate alerts. How it differs from a general LLM, six questions to ask, and a one-week offline test." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cybersecurity AI models: how to choose and test one" />
+<meta name="twitter:description" content="A cybersecurity AI model is trained to find flaws and investigate alerts. How it differs from a general LLM, six questions to ask, and a one-week offline test." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/cybersecurity-ai-model.html#article",
+   "headline": "What is a cybersecurity AI model, and which one can you own?",
+   "description": "A cybersecurity AI model is trained to find flaws and investigate alerts. How it differs from a general LLM, six questions to ask, and a one-week offline test.",
+   "url": "https://www.singularityrd.com/cybersecurity-ai-model.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/cybersecurity-ai-model.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "Cybersecurity AI model",
+    "Security LLM",
+    "Cyber foundation model",
+    "Sovereign AI",
+    "On-premises LLM"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is a cybersecurity AI model, and which one can you own?",
+     "item": "https://www.singularityrd.com/cybersecurity-ai-model.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/cybersecurity-ai-model.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the Singularity model fine-tuned from an open model?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Singularity trained its foundation models from scratch. They do not call another company’s API."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a cybersecurity AI model run air-gapped?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, when its weights are installed on your own hardware. The Singularity models run with no internet connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe to give a model offensive skills?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Only with control. Testing needs written permission, a fixed scope and a full record. Singularity offers Frontier Cyber only to approved government and defense institutions, under contract."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which products use the model?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AutoSecOps, AIDR, IT Ops and Breakpoint can run on it. Fennec, Sonar and RoboDR do not use it."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="model">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Cybersecurity AI models</span></nav>
+    <h1>What is a cybersecurity AI model, and which one can you own?</h1>
+    <p class="lede">A cybersecurity AI model is trained for security work: finding flaws, proving them and investigating alerts. You own one only if it runs on your hardware and nobody else can switch it off.</p>
+    <p class="meta">Cyber foundation models · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Cybersecurity AI models"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>Ask who trained it, where it runs and who can turn it off. Then test it on incidents you already understand.</p><p><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Türkçe oku</a></p><p><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">한국어로 읽기</a></p></aside>
+<div class="prose">
+<p>General AI models write well. Security asks for something else: read code, find the hole, prove it, and pick the real attack out of hundreds of alerts.</p>
+<h2>Three kinds of model</h2>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">General model</th><th scope="col">Fine-tuned open model</th><th scope="col">Trained from scratch</th></tr></thead><tbody><tr><td>Starting point</td><td>Broad knowledge</td><td>Someone else’s open weights</td><td>Its own weights</td></tr><tr><td>Security skill</td><td>Varies, may refuse</td><td>Improved for chosen tasks</td><td>Set by its own training</td></tr><tr><td>Can run offline</td><td>Rarely</td><td>Usually</td><td>If the maker allows it</td></tr><tr><td>Ask about</td><td>Where data goes</td><td>License of the base model</td><td>Proof of training and results</td></tr></tbody></table></div>
+<h2>Six questions for the vendor</h2>
+<ol><li>Did you train this model, or fine-tune another one?</li><li>Where do prompts and logs go?</li><li>Does it work with the internet unplugged?</li><li>Can you switch it off or change it remotely?</li><li>Is our data used for training?</li><li>Who measured the scores, and how?</li></ol>
+<h2>A test that fits in one week</h2>
+<ul><li>Replay 100 alerts with known answers and compare the verdicts.</li><li>Ask it to find a flaw you already fixed.</li><li>Check that it stays inside the scope you gave it.</li><li>Pull the network cable and run it all again.</li></ul>
+<h2>How to read a benchmark</h2>
+<p>A score means little without its conditions. Look for the date, the settings, who ran it and whether outside tools helped. Treat a vendor’s own result as a claim until you repeat it or an independent lab does. That includes ours.</p>
+<h2>The Singularity models</h2>
+<p>The <a href="foundation-models.html">Singularity Foundation Models</a> are trained from scratch. They run in your cloud, in your datacenter or fully air-gapped, keep no data and cannot be shut off remotely. AutoSecOps, AIDR, IT Ops and Breakpoint can run on them.</p>
+<p>By our internal measurement, the flagship scores 99.2 on CyberGym, above the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. No independent lab has verified it yet. On general intelligence the best closed models are ahead of us. Our strength is security. Singularity works from offices in Delaware, İstanbul and Seoul.</p>
+<h2>Questions people ask</h2>
+<h3>Is the Singularity model fine-tuned from an open model?</h3><p>No. Singularity trained its foundation models from scratch. They do not call another company’s API.</p>
+<h3>Can a cybersecurity AI model run air-gapped?</h3><p>Yes, when its weights are installed on your own hardware. The Singularity models run with no internet connection.</p>
+<h3>Is it safe to give a model offensive skills?</h3><p>Only with control. Testing needs written permission, a fixed scope and a full record. Singularity offers Frontier Cyber only to approved government and defense institutions, under contract.</p>
+<h3>Which products use the model?</h3><p>AutoSecOps, AIDR, IT Ops and Breakpoint can run on it. Fennec, Sonar and RoboDR do not use it.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="foundation-models.html"><small>Product</small><h3>Foundation Models</h3><p>Our own cybersecurity AI, on your hardware.</p></a></article><article><a href="sovereign-ai.html"><small>Guide</small><h3>Sovereign AI</h3><p>Who controls the model, the data and the off switch.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

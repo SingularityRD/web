@@ -16,6 +16,8 @@ Kısaca
 
 [Read in English](https://www.singularityrd.com/ai-security.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ai-agent-security.html)
+
 Eskiden yapay zekâ sadece cevap yazıyordu. Bugün ajanlar dosya siliyor, komut çalıştırıyor, e-posta gönderiyor. Yanlış bir cevap can sıkar. Yanlış bir işlem üretimi durdurur.
 
 ## İki ayrı konu: yapay zekânın güvenliği, yapay zekâ ile güvenlik
@@ -65,7 +67,7 @@ Genelde değil. Yasak, kullanımı bitirmez, telefona taşır ve görünmez yapa
 
 , yapay zekâ ajanlarının her işlemini çalışmadan önce denetler. Güvenli iş geçer, zararlı adım durur, geri alınamaz işlem bir insanı bekler. Claude Code, Codex, OpenCode, OpenClaw ve MCP araçlarıyla çalışır. Cursor ve VS Code Copilot desteği önizlemededir.
 
-Tarayıcıda ise ad, T.C. kimlik numarası, IBAN ve anahtarlar ChatGPT, Gemini, Claude ve Copilot’a gitmeden maskelenir. AIDR kendi sunucunuzda veya internetsiz ağda çalışır, bize veri gönderilmez.
+Tarayıcıda ise ad, T.C. kimlik numarası, IBAN ve anahtarlar ChatGPT, Gemini, Claude ve Copilot’a gitmeden maskelenir. AIDR bulutta, kendi sunucunuzda veya internetsiz ağda çalışır. Kendi sunucunuzda bize hiç veri gönderilmez.
 
 Kendi yapay zekâ uygulamanızı yayına almadan önce saldırıyla denemek için [Breakpoint](https://www.singularityrd.com/breakpoint.html)’e bakın. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 

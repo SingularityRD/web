@@ -16,6 +16,8 @@ A yearly pentest leaves months untested. AI fills the gap. One rule matters: a f
 
 [Türkçe oku](https://www.singularityrd.com/yapay-zeka-sizma-testi.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ai-pentest.html)
+
 A pentest is a controlled attack you agree to. The trouble is timing. The test happens once a year and the code changes every week. A hole shipped the day after the test stays open until the next one.
 
 ## Scanner, human pentest, AI pentest
@@ -34,7 +36,7 @@ A pentest is a controlled attack you agree to. The trouble is timing. The test h
 | --- | --- | --- | --- | --- |
 | What it attacks | Web apps and APIs | Internal and external networks | Internal and external attack surface, cloud | Code, web apps, APIs and AI apps |
 | Proof | Working exploit checked by a separate validator | Attack path with proof | Safe emulation of real attacks | Reproduced exploit with request and response |
-| Where it runs | Vendor platform | A host in your network, coordinated by the vendor’s service | On-premises or cloud | Your own machines, air-gapped too |
+| Where it runs | Vendor platform | A host in your network, coordinated by the vendor’s service | On-premises or cloud | Cloud, your own machines or air-gapped |
 | Source | [XBOW](https://xbow.com/platform) | [Horizon3.ai docs](https://docs.horizon3.ai/portal/test_types/internal/) | [Pentera](https://pentera.io/) | [Breakpoint page](https://www.singularityrd.com/breakpoint.html) |
 
 ## Which one should you choose?
@@ -54,7 +56,7 @@ With the right limits, yes. It must be unable to leave the written scope, have s
 
 [Breakpoint](https://www.singularityrd.com/breakpoint.html)
 
-reads your code and attacks the running app together. It counts a finding only after reproducing it, proposes a small fix and replays the same attack to check. It also tests chatbots, agents and MCP servers. It runs on your own Linux or Apple Silicon machines, air-gapped if you need it. Nothing merges without your team. Singularity has offices in Delaware, İstanbul and Seoul.
+reads your code and attacks the running app together. It counts a finding only after reproducing it, proposes a small fix and replays the same attack to check. It also tests chatbots, agents and MCP servers. It runs in the cloud or on your own Linux or Apple Silicon machines, air-gapped if you need it. Nothing merges without your team. Singularity has offices in Delaware, İstanbul and Seoul.
 
 ## Questions people ask
 

@@ -132,8 +132,8 @@
       "a": "Singularity IT Ops is an AI on-call engineer for IT incidents. It merges alerts into one incident, finds the root cause with evidence, proposes a fix from your approved catalog, applies it with approval, verifies it with health checks and records every step."
     },
     {
-      "q": "Can it run on our own servers, even air-gapped?",
-      "a": "Yes. IT Ops installs in your environment on one Linux server or Kubernetes, with no vendor-run cloud. It also runs air-gapped, with no internet, from one offline bundle with a local AI model. Passwords, names and addresses are masked before any text reaches the AI."
+      "q": "Does it run in the cloud or on our own servers?",
+      "a": "Both. IT Ops runs in the cloud or in your own environment, on one Linux server or Kubernetes. It also runs air-gapped, with no internet, from one offline bundle with a local AI model. Passwords, names and addresses are masked before any text reaches the AI."
     },
     {
       "q": "How do we stay in control of what the AI does?",

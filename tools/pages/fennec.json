@@ -2,7 +2,7 @@
   "slug": "fennec",
   "name": "Fennec",
   "title": "Fennec: fast code security scanner | Singularity",
-  "description": "Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves.",
+  "description": "Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. On-premises, your code never leaves.",
   "kicker": "Code security scanner",
   "h1": "Every line of code checked before it ships.",
   "lede": "Fennec scans your code in seconds for vulnerabilities, leaked passwords, risky open-source libraries and quantum-weak encryption. Problems are caught at the keyboard, and your code never leaves.",
@@ -104,7 +104,7 @@
     "items": [
       {
         "h": "Code never leaves",
-        "p": "Fennec runs on your developers’ laptops and on your pull requests. Your code never leaves."
+        "p": "Fennec runs on your developers’ laptops and on your pull requests. On-premises, your code never leaves."
       },
       {
         "h": "Developers decide",

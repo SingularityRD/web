@@ -16,6 +16,8 @@ Guard three things: what goes into the AI, what instructions reach it, and what 
 
 [Türkçe oku](https://www.singularityrd.com/yapay-zeka-guvenligi.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ai-agent-security.html)
+
 AI used to write answers. Now agents delete files, run commands and send mail. A wrong answer is annoying. A wrong action stops production.
 
 ## The five risks
@@ -44,7 +46,7 @@ Assume the agent will be fooled one day, and judge each command, file write and 
 | --- | --- | --- | --- |
 | Main idea | Screens prompts, answers and tool messages through an API | Finds AI use, redacts data and puts a gateway in front of MCP servers | Checks each agent action before it runs, and masks data in the browser |
 | Best fit | Teams building their own AI application | Companies already on SentinelOne | Coding agents and staff using AI chat sites |
-| Runs on your servers | Yes, self-hosted option | Yes, on-premises version | Yes, air-gapped too |
+| Runs on your servers | Yes, self-hosted option | Yes, on-premises version | Yes, or cloud, or air-gapped |
 | Source | [Lakera docs](https://docs.lakera.ai/guard) | [SentinelOne](https://www.sentinelone.com/press/sentinelone-brings-ai-security-to-on-premise-regulated-sovereign-self-hosted-and-airgapped-environments/) | [AIDR page](https://www.singularityrd.com/aidr.html) |
 
 Building a chatbot for customers? Start with a screening API. Running coding agents such as Claude Code or Codex on developer laptops? Start with action control.
@@ -55,7 +57,7 @@ Facts about other vendors come from their own public pages, linked above, as rea
 
 [AIDR](https://www.singularityrd.com/aidr.html)
 
-checks every action of Claude Code, Codex, OpenCode, OpenClaw and MCP tools before it runs. Safe work passes, harmful steps stop and irreversible ones wait for a person. Cursor and VS Code Copilot are in preview. Names, ID numbers, IBANs and keys are masked before they leave the browser. No data is sent to us. Singularity has offices in Delaware, İstanbul and Seoul.
+checks every action of Claude Code, Codex, OpenCode, OpenClaw and MCP tools before it runs. Safe work passes, harmful steps stop and irreversible ones wait for a person. Cursor and VS Code Copilot are in preview. Names, ID numbers, IBANs and keys are masked before they leave the browser. It runs in the cloud or on your own servers, where no data is sent to us. Singularity has offices in Delaware, İstanbul and Seoul.
 
 ## Questions people ask
 

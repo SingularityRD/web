@@ -16,6 +16,8 @@ Kısaca
 
 [Read in English](https://www.singularityrd.com/ot-security.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ot-security.html)
+
 OT, operasyonel teknoloji demektir: dolum hattını, trafo merkezini veya su pompasını çalıştıran sistemler. Buradaki bir saldırı veri çalmakla kalmaz, üretimi durdurur. 2025’te bir siber saldırı Jaguar Land Rover fabrikalarını yaklaşık beş hafta durdurdu.
 
 ## BT güvenliği ile OT güvenliğinin farkı
@@ -51,7 +53,7 @@ Eski bir PLC, beklemediği bir paket yüzünden durabilir. Pasif izleme, ağ ana
 
 fabrika ağının güvenlik kamerasıdır. Cihazları trafikten tanır, Modbus, S7comm, DNP3, PROFINET, OPC UA ve daha fazla endüstriyel dili okur, her komutu hedef adresine kadar kaydeder. Her olaya 0 ile 100 arasında önem puanı verir.
 
-Kendi sunucunuzda, internetsiz çalışır ve veriniz sahada kalır. Sonar trafiği engellemez, kararı ekibiniz verir. Seri protokolleri ve şifreli trafiğin içini okumaz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Merkezi bulutta veya kendi sunucunuzda çalışır. Kurum içi kurulum internetsiz çalışır ve veriniz sahada kalır. Sonar trafiği engellemez, kararı ekibiniz verir. Seri protokolleri ve şifreli trafiğin içini okumaz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

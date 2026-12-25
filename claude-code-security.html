@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code security: block dangerous commands for a team</title>
+<meta name="description" content="Use deny rules, managed settings and PreToolUse hooks to stop dangerous commands in Claude Code. What each one does, what a simple hook misses, and a checklist." />
+<link rel="canonical" href="https://www.singularityrd.com/claude-code-security.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/claude-code-security.html" />
+<meta property="og:title" content="Claude Code security: block dangerous commands for a team" />
+<meta property="og:description" content="Use deny rules, managed settings and PreToolUse hooks to stop dangerous commands in Claude Code. What each one does, what a simple hook misses, and a checklist." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Claude Code security: block dangerous commands for a team" />
+<meta name="twitter:description" content="Use deny rules, managed settings and PreToolUse hooks to stop dangerous commands in Claude Code. What each one does, what a simple hook misses, and a checklist." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/claude-code-security.html#article",
+   "headline": "How do you stop Claude Code from running dangerous commands?",
+   "description": "Use deny rules, managed settings and PreToolUse hooks to stop dangerous commands in Claude Code. What each one does, what a simple hook misses, and a checklist.",
+   "url": "https://www.singularityrd.com/claude-code-security.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/claude-code-security.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "Claude Code security",
+    "PreToolUse hook",
+    "AI coding agent security",
+    "Dangerous command blocking"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How do you stop Claude Code from running dangerous commands?",
+     "item": "https://www.singularityrd.com/claude-code-security.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/claude-code-security.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Claude Code safe to use at work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can be, with limits. Keep production credentials away from it, set the policy centrally and require a person for actions that cannot be undone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is a PreToolUse hook enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a strong starting point for one agent and known commands. It needs extra work for hidden commands, multi-step leaks, MCP tools and other agents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the agent switch the protection off?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It may try, by editing settings or scripts. Managed settings help, and the protection should block and record any change to itself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will checking every action slow developers down?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ordinary reads, edits and tests should pass without a question. Only risky steps should wait for a person."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="aidr">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Claude Code security for teams</span></nav>
+    <h1>How do you stop Claude Code from running dangerous commands?</h1>
+    <p class="lede">Combine three controls: deny rules, settings your company manages centrally, and a PreToolUse hook that checks each action before it runs. Then cover what a simple hook misses.</p>
+    <p class="meta">Coding agent security · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Claude Code security for teams"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>A hook that searches for “rm -rf” is a good start. It will not catch the same command hidden inside another one.</p></aside>
+<div class="prose">
+<p>A coding agent works with the permissions of the developer who started it. One wrong step can delete a database or push secrets to a public repository. Most of the time it is an honest mistake, not an attack.</p>
+<h2>What Claude Code gives you</h2>
+<div class="tw"><table><thead><tr><th scope="col">Control</th><th scope="col">What it does</th><th scope="col">Good for</th></tr></thead><tbody><tr><td>Permission rules</td><td>Allow, ask or deny a tool or command</td><td>Clear, known cases</td></tr><tr><td>Managed settings</td><td>Rules set by the company, not the user</td><td>The same policy on every laptop</td></tr><tr><td>PreToolUse hook</td><td>Your own check before each tool call</td><td>Logic that a rule cannot express</td></tr></tbody></table></div>
+<p>According to the <a href="https://code.claude.com/docs/en/hooks-guide">Claude Code documentation</a>, a PreToolUse hook runs before the permission mode is checked. A hook that answers “deny” blocks the call even with permission prompts switched off. Administrators can also allow only managed hooks. Details change, so check the documentation for your version.</p>
+<h2>What a simple hook misses</h2>
+<ul><li><strong>Disguise.</strong> The dangerous part can be encoded, or hidden in a script the agent wrote a minute ago.</li><li><strong>Chains.</strong> Reading a key is fine. Sending a web request is fine. Doing both is a leak.</li><li><strong>Other tools.</strong> A database can also be deleted through an MCP tool, with no shell command at all.</li><li><strong>Other agents.</strong> A Claude Code hook does not cover Codex or OpenCode.</li><li><strong>Poisoned text.</strong> A README can tell the agent what to do next.</li></ul>
+<h2>A checklist for your team</h2>
+<ol><li>Put the policy in managed settings, not in each project.</li><li>Deny production credentials on developer machines.</li><li>Ask a person before deleting, publishing, deploying or force-pushing.</li><li>Block changes to the security settings themselves.</li><li>Decide what happens when the check fails. Safe means no.</li><li>Keep a log the agent cannot edit.</li></ol>
+<h2>Where AIDR fits</h2>
+<a href="aidr.html">Singularity AIDR</a> does this for a whole company. It checks every action of Claude Code, Codex, OpenCode, OpenClaw and MCP tools before it runs. It decodes hidden commands, judges several steps as one chain and denies the call if its own check fails. Approval is given outside the agent, by a person. It runs in the cloud, on your servers or air-gapped. Singularity works from offices in Delaware, İstanbul and Seoul.
+<p>Claude Code is a product of Anthropic. Singularity is not affiliated with Anthropic.</p>
+<h2>Questions people ask</h2>
+<h3>Is Claude Code safe to use at work?</h3><p>It can be, with limits. Keep production credentials away from it, set the policy centrally and require a person for actions that cannot be undone.</p>
+<h3>Is a PreToolUse hook enough?</h3><p>It is a strong starting point for one agent and known commands. It needs extra work for hidden commands, multi-step leaks, MCP tools and other agents.</p>
+<h3>Can the agent switch the protection off?</h3><p>It may try, by editing settings or scripts. Managed settings help, and the protection should block and record any change to itself.</p>
+<h3>Will checking every action slow developers down?</h3><p>Ordinary reads, edits and tests should pass without a question. Only risky steps should wait for a person.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="aidr.html"><small>Product</small><h3>AIDR</h3><p>Every agent action, checked before it runs.</p></a></article><article><a href="secure-ai-coding-agents.html"><small>Guide</small><h3>Securing AI coding agents</h3><p>Real risks, five layers of control and a checklist.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

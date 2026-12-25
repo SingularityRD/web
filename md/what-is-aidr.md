@@ -52,7 +52,7 @@ An agent can delete a database in a second. An alert that arrives a minute later
 
 [Singularity AIDR](https://www.singularityrd.com/aidr.html)
 
-decides on your own machine, before the action runs. It covers Claude Code, Codex, OpenCode, OpenClaw and MCP tools, with Cursor and VS Code Copilot in preview. Approval lives outside the agent, so a hijacked one cannot approve itself. It runs on your servers or air-gapped, and no data is sent to us. Singularity has offices in Delaware, İstanbul and Seoul.
+decides on your own machine, before the action runs. It covers Claude Code, Codex, OpenCode, OpenClaw and MCP tools, with Cursor and VS Code Copilot in preview. Approval lives outside the agent, so a hijacked one cannot approve itself. It runs in the cloud, on your servers or air-gapped. On your servers, no data is sent to us. Singularity has offices in Delaware, İstanbul and Seoul.
 
 Other companies use the word too, CrowdStrike among them. Compare products by what they check and where they run, not by the name.
 

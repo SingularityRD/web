@@ -177,9 +177,9 @@ Its documents for IEC 62443 and the Cyber Resilience Act are an engineering self
 
 RoboDR is a security layer for robots from Singularity. It sees an attack as it begins, stops dangerous commands before they reach the motors and keeps a tamper-proof record. It supports Unitree quadruped and humanoid robots, and robots running ROS 2, the open-source robot software.
 
-### Can RoboDR run on our own servers, at a site with no internet?
+### Does RoboDR run in the cloud or on our own servers?
 
-Yes. RoboDR’s security center runs on your own servers or in your cloud, and RoboDR works at air-gapped sites, meaning sites with no internet connection. No component calls out, and your data stays on your infrastructure.
+Both. RoboDR’s security center runs in the cloud or on your own servers, and RoboDR works at air-gapped sites, meaning sites with no internet connection. On-premises, no component calls out and your data stays on your infrastructure.
 
 ### Will RoboDR take action on our robots without asking us?
 
@@ -193,7 +193,7 @@ No. RoboDR is not a safety-rated component; it complements the robot’s own saf
 
 Traditional security software protects the computer. RoboDR protects the robot. It reads the commands sent to the motors, can tell “walk” from “run”, and stops a hijacked robot without a fall. Its findings land in your existing SOC, beside your other alerts.
 
-Read more: [Robot security guide](https://www.singularityrd.com/robot-security.html) · [Türkçe rehber](https://www.singularityrd.com/robot-guvenligi.html)
+Read more: [Robot security guide](https://www.singularityrd.com/robot-security.html) · [Türkçe rehber](https://www.singularityrd.com/robot-guvenligi.html) · [한국어 안내](https://www.singularityrd.com/ko-robot-security.html)
 
 ## Every feature of RoboDR
 
@@ -272,10 +272,10 @@ For your evaluation team: 47 capabilities in 8 groups.
 
 - **Robots**: Unitree quadrupeds and humanoids, ROS 2 mobile robots and collaborative arms
 - **Platforms**: Ubuntu 20.04, 22.04 and 24.04; JetPack 5 and 6; amd64 and arm64
-- **Deployment**: On the robot, beside it, or both; security center on your servers or cloud
+- **Deployment**: On the robot, beside it, or both; security center in the cloud, on your servers or air-gapped
 - **Works with**: AutoSecOps and any OCSF-compatible SIEM, over HTTPS or Kafka
 - **Evidence for**: EU Machinery Regulation, Cyber Resilience Act, IEC 62443-4-1 and 4-2 (self-assessed)
-- **Data**: Stays on your infrastructure; works air-gapped; no component calls out
+- **Data**: On-premises, stays on your infrastructure and no component calls out
 - **Built for**: Defense, Energy and critical infrastructure, Manufacturing, Logistics, Public safety, Robot manufacturers
 - **Works with**: ROS 2, Unitree quadruped robots, Unitree humanoid robots, AutoSecOps
 

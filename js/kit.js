@@ -1,7 +1,7 @@
 /* Shared by the homepage and every inner page: helpers for the scenes, the build queue, the menu and the contact form. */
 /* Set this to the URL that should receive contact form posts (JSON).
    While it is empty, the form hands the message to the visitor's email app. */
-const TR = document.documentElement.lang === 'tr', CONTACT_ENDPOINT = '', CONTACT_EMAIL = 'anil@singularityrd.com';
+const TR = document.documentElement.lang === 'tr', KO = document.documentElement.lang === 'ko', CONTACT_ENDPOINT = '', CONTACT_EMAIL = 'anil@singularityrd.com';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const clamp01 = v => Math.max(0, Math.min(1, v)), ease = v => { v = clamp01(v); return v * v * (3 - 2 * v); }, lerp = (a, b, k) => a + (b - a) * k;
@@ -58,8 +58,8 @@ const shellCloud = (st, n, ell, o) => { const d = new Geo().geodesic([0, 0, 0], 
   $$('[data-contact]').forEach(b => b.addEventListener('click', () => { if (b.dataset.contact) $('#f-topic').value = b.dataset.contact; out.textContent = ''; dlg.showModal(); }));
   dlg.querySelector('.x').onclick = () => dlg.close(); dlg.addEventListener('click', e => e.target === dlg && dlg.close());
   form.addEventListener('submit', async e => {
-    e.preventDefault(); let ok = true;[...form.elements].forEach(f => { if (!f.name) return; const v = f.checkValidity(); f.setAttribute('aria-invalid', !v); if (!v && ok) { f.focus(); ok = false; } }); if (!ok) { out.textContent = TR ? 'Lütfen işaretli alanları kontrol edin.' : 'Please check the highlighted fields.'; return; }
-    if (!CONTACT_ENDPOINT) { const d = Object.fromEntries(new FormData(form)); out.textContent = TR ? `E-posta uygulamanız bu mesajla açılmalı. Açılmazsa ${CONTACT_EMAIL} adresine yazın.` : `Your email app should open with this message. If it does not, write to ${CONTACT_EMAIL}.`; location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent($('#f-topic').selectedOptions[0].text)}&body=${encodeURIComponent(`${d.message}\n\n${d.name}\n${d.org}\n${d.email}`)}`; return; }
-    out.textContent = TR ? 'Gönderiliyor…' : 'Sending…'; try { const r = await fetch(CONTACT_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(form))) }); if (!r.ok) throw 0; form.reset(); out.textContent = TR ? 'Aldık. Size döneceğiz.' : 'Received. We will write back to you.'; } catch { out.textContent = TR ? 'Gönderilemedi. Lütfen yeniden deneyin.' : 'That did not go through. Please try again.'; }
+    e.preventDefault(); let ok = true;[...form.elements].forEach(f => { if (!f.name) return; const v = f.checkValidity(); f.setAttribute('aria-invalid', !v); if (!v && ok) { f.focus(); ok = false; } }); if (!ok) { out.textContent = TR ? 'Lütfen işaretli alanları kontrol edin.' : KO ? '표시된 항목을 확인해 주세요.' : 'Please check the highlighted fields.'; return; }
+    if (!CONTACT_ENDPOINT) { const d = Object.fromEntries(new FormData(form)); out.textContent = TR ? `E-posta uygulamanız bu mesajla açılmalı. Açılmazsa ${CONTACT_EMAIL} adresine yazın.` : KO ? `메일 앱이 이 내용으로 열립니다. 열리지 않으면 ${CONTACT_EMAIL}로 메일을 보내 주세요.` : `Your email app should open with this message. If it does not, write to ${CONTACT_EMAIL}.`; location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent($('#f-topic').selectedOptions[0].text)}&body=${encodeURIComponent(`${d.message}\n\n${d.name}\n${d.org}\n${d.email}`)}`; return; }
+    out.textContent = TR ? 'Gönderiliyor…' : KO ? '보내는 중…' : 'Sending…'; try { const r = await fetch(CONTACT_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(form))) }); if (!r.ok) throw 0; form.reset(); out.textContent = TR ? 'Aldık. Size döneceğiz.' : KO ? '접수했습니다. 곧 답변드리겠습니다.' : 'Received. We will write back to you.'; } catch { out.textContent = TR ? 'Gönderilemedi. Lütfen yeniden deneyin.' : KO ? '보내지 못했습니다. 다시 시도해 주세요.' : 'That did not go through. Please try again.'; }
   });
 }

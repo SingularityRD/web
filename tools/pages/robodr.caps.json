@@ -102,7 +102,7 @@
     },
     {
       "k": "Deployment",
-      "v": "On the robot, beside it, or both; security center on your servers or cloud"
+      "v": "On the robot, beside it, or both; security center in the cloud, on your servers or air-gapped"
     },
     {
       "k": "Works with",
@@ -114,7 +114,7 @@
     },
     {
       "k": "Data",
-      "v": "Stays on your infrastructure; works air-gapped; no component calls out"
+      "v": "On-premises, stays on your infrastructure and no component calls out"
     }
   ],
   "top": [

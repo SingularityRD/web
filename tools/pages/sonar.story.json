@@ -117,7 +117,7 @@
     {
       "tag": "Zero intervention",
       "h": "Production never notices Sonar is there",
-      "p": "The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. Your data stays on site.",
+      "p": "The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. On-premises, your data stays on site.",
       "points": [
         "Sensors from a small industrial PC to a rack server",
         "Many sites report to one hub on your premises",
@@ -205,8 +205,8 @@
       "a": "Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence."
     },
     {
-      "q": "Can Sonar run on-premises, or on a site with no internet?",
-      "a": "Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward."
+      "q": "Does Sonar run in the cloud or on our own servers?",
+      "a": "Both. The sensor listens on site, and the central hub runs in the cloud or on your own servers, on Docker, Kubernetes or an installation image. On-premises it needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them."
     },
     {
       "q": "Can Sonar slow down or stop our production?",

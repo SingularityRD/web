@@ -6,7 +6,7 @@ lists. Nothing confidential may ever be committed: no sales or investor decks, n
 revenue, valuation or fundraising figures, no customer or pilot names, no roadmap.
 
 ## Working with the founder (Anıl)
-- He writes casual Turkish; answer in Turkish. Site copy is English, except the Turkish search guides.
+- He writes casual Turkish; answer in Turkish. Site copy is English, except the Turkish and Korean search guides.
 - The bar is "god tier": a top-tier lab's site, inspired by https://0.security/ but never a copy.
 - Copy is short and clear. A visitor should understand fast and want to buy.
 - Sell with story, not feature lists: scenes, before/after, outcomes. Full feature lists may
@@ -20,7 +20,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 
 ## What the site says (rules he set)
 - Hero and share text: "We break in first. So no one else can." Always say it is done with authorization.
-- Proof numbers: software they secured runs on 5B+ devices and is used by 1B+ people (his call).
+- Proof numbers: they found critical flaws in software that runs on 5B+ devices and is used by 1B+ people (founder, December 2026). Never write that the devices were attacked.
 - Portfolio: the Singularity Foundation Models (Cyber, General, Frontier Cyber) and seven
   products: AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar, RoboDR. Other products
   exist but stay off the site until he decides.
@@ -46,9 +46,10 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - Legal entities: Singularity Research and Development Inc. (Delaware, US); Singularity Arge
   Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. (Türkiye); Singularity Korea (South Korea).
 - `agentic-soc.html` and `secure-ai-coding-agents.html` are the search guides: useful first, one product section at the end. FAQ data must match the visible text.
-- Search guides: `tools/guides/tr.js` and `en.js`, built by `node tools/build-guides.js .` (never edit the pages by hand). One guide per
-  search. Turkish guides never name a commercial competitor (Turkish ad rules, lawyer check pending); English ones may, with the
+- Search guides: `tools/guides/*.js` (Turkish, English, Korean), built by `node tools/build-guides.js .` (never edit the pages by hand). One guide per
+  search. Turkish and Korean guides never name a commercial competitor (Turkish ad rules, lawyer check pending); English ones may, with the
   vendor's own page as source, a date and a fair "when to choose them". `yerli-agentic-soc.html` is hand-written; keep it in step with `agentic-soc.html`.
+- Every product runs in the cloud or on-premises (founder, December 2026). "Data never leaves" is said only of on-premises.
 - Offices: Delaware, İstanbul, Seoul.
 - Share image: `assets/og-v4.jpg` (every page). `<32 hex>.txt` in the root is the IndexNow key; keep it. Keep the `google-site-verification` tag in `index.html` too (Search Console).
 - SEO/GEO: canonical host is www; JSON-LD on every page; the homepage FAQPage mirrors the

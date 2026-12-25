@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CBOM and crypto inventory: the first post-quantum step</title>
+<meta name="description" content="A CBOM lists every encryption algorithm your software uses and where. How to build one in five steps, what to replace first, and what a code scan cannot see." />
+<link rel="canonical" href="https://www.singularityrd.com/crypto-inventory-cbom.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/crypto-inventory-cbom.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/kriptografik-envanter.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-crypto-inventory.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/crypto-inventory-cbom.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/crypto-inventory-cbom.html" />
+<meta property="og:title" content="CBOM and crypto inventory: the first post-quantum step" />
+<meta property="og:description" content="A CBOM lists every encryption algorithm your software uses and where. How to build one in five steps, what to replace first, and what a code scan cannot see." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="CBOM and crypto inventory: the first post-quantum step" />
+<meta name="twitter:description" content="A CBOM lists every encryption algorithm your software uses and where. How to build one in five steps, what to replace first, and what a code scan cannot see." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/crypto-inventory-cbom.html#article",
+   "headline": "How do you build a CBOM and crypto inventory?",
+   "description": "A CBOM lists every encryption algorithm your software uses and where. How to build one in five steps, what to replace first, and what a code scan cannot see.",
+   "url": "https://www.singularityrd.com/crypto-inventory-cbom.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/crypto-inventory-cbom.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "CBOM",
+    "Cryptographic inventory",
+    "Post-quantum cryptography",
+    "Crypto agility",
+    "CNSA 2.0"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How do you build a CBOM and crypto inventory?",
+     "item": "https://www.singularityrd.com/crypto-inventory-cbom.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/crypto-inventory-cbom.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does CBOM stand for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Cryptography bill of materials. It lists the encryption algorithms in a piece of software and where they are used."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is a CBOM different from an SBOM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An SBOM lists the software components. A CBOM lists the encryption inside them. Both can use the CycloneDX format."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can we scan without sending code to the cloud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Fennec’s code, secret and crypto scans run fully offline on your own machines. Only dependency checks look up the public OSV database."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we need to replace AES?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AES-256 is considered safe against known quantum attacks. Replace public-key algorithms such as RSA and elliptic curves first."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="fennec">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Crypto inventory and CBOM</span></nav>
+    <h1>How do you build a CBOM and crypto inventory?</h1>
+    <p class="lede">Scan your code and settings for RSA, elliptic curves and other quantum-weak encryption, save the result as a CBOM, then rank it by how long the data must stay secret.</p>
+    <p class="meta">Post-quantum readiness · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Crypto inventory and CBOM"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>CBOM means cryptography bill of materials. It is a list of which algorithm is used, in which file, for what.</p><p><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Türkçe oku</a></p><p><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">한국어로 읽기</a></p></aside>
+<div class="prose">
+<p>A large quantum computer could break the public-key encryption most software uses today. Attackers can store encrypted data now and open it later. If a secret must last ten years, the clock is already running.</p>
+<h2>What the deadlines say</h2>
+<p>The US plan for national security systems, CNSA 2.0, moves categories of systems to quantum-safe algorithms between 2027 and 2033 (<a href="https://www.digicert.com/blog/the-progress-toward-post-quantum-cryptography">DigiCert summary</a>). A NIST draft would stop allowing RSA and elliptic curves after 2035 (<a href="https://www.entrust.com/blog/2026/08/migrating-for-post-quantum-cryptography">Entrust summary</a>). Check the original documents for your own sector.</p>
+<h2>Build the inventory in five steps</h2>
+<ol><li><strong>Scope.</strong> Start with internet-facing systems and long-lived data.</li><li><strong>Scan.</strong> Find encryption in source code and settings.</li><li><strong>Record.</strong> Save it as a CBOM in CycloneDX format.</li><li><strong>Rank.</strong> Sort by data lifetime and exposure.</li><li><strong>Repeat.</strong> Check every new change, so the list stays true.</li></ol>
+<h2>What to replace, and with what</h2>
+<div class="tw"><table><thead><tr><th scope="col">In use today</th><th scope="col">Quantum risk</th><th scope="col">Direction</th></tr></thead><tbody><tr><td>RSA, DSA, Diffie-Hellman</td><td>High</td><td>ML-KEM, ML-DSA or a hybrid</td></tr><tr><td>Elliptic curves</td><td>High</td><td>ML-KEM, ML-DSA or a hybrid</td></tr><tr><td>AES-256</td><td>Low</td><td>Keep it</td></tr></tbody></table></div>
+<h2>What a code scan cannot see</h2>
+<p>It sees the software you write. Purchased devices, certificates and hardware security modules need their own check. Ask every supplier for a CBOM too.</p>
+<h2>How Fennec does it</h2>
+<a href="fennec.html">Fennec</a> finds quantum-weak encryption, shows the CNSA 2.0 deadline for each finding, gives a readiness score and writes a CycloneDX CBOM, in one run. The same scan finds code flaws, leaked secrets and vulnerable libraries. It runs in the cloud or on-premises, and on-premises your code never leaves. Singularity works from offices in Delaware, İstanbul and Seoul.
+<h2>Questions people ask</h2>
+<h3>What does CBOM stand for?</h3><p>Cryptography bill of materials. It lists the encryption algorithms in a piece of software and where they are used.</p>
+<h3>How is a CBOM different from an SBOM?</h3><p>An SBOM lists the software components. A CBOM lists the encryption inside them. Both can use the CycloneDX format.</p>
+<h3>Can we scan without sending code to the cloud?</h3><p>Yes. Fennec’s code, secret and crypto scans run fully offline on your own machines. Only dependency checks look up the public OSV database.</p>
+<h3>Do we need to replace AES?</h3><p>AES-256 is considered safe against known quantum attacks. Replace public-key algorithms such as RSA and elliptic curves first.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="fennec.html"><small>Product</small><h3>Fennec</h3><p>Code, secrets, libraries and crypto in one scan.</p></a></article><article><a href="ai-penetration-testing.html"><small>Guide</small><h3>AI penetration testing</h3><p>Prove which flaws an attacker can really use.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

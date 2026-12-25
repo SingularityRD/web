@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 에이전트 보안: 프롬프트 인젝션과 MCP 위험 막는 법</title>
+<meta name="description" content="AI 에이전트는 파일을 지우고 명령을 실행합니다. 프롬프트 인젝션, MCP 위험, 개인정보 유출을 막는 다섯 단계와 솔루션 선택 질문을 정리했습니다." />
+<link rel="canonical" href="https://www.singularityrd.com/ko-ai-agent-security.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/ai-security.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yapay-zeka-guvenligi.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-ai-agent-security.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/ai-security.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://www.singularityrd.com/ko-ai-agent-security.html" />
+<meta property="og:title" content="AI 에이전트 보안: 프롬프트 인젝션과 MCP 위험 막는 법" />
+<meta property="og:description" content="AI 에이전트는 파일을 지우고 명령을 실행합니다. 프롬프트 인젝션, MCP 위험, 개인정보 유출을 막는 다섯 단계와 솔루션 선택 질문을 정리했습니다." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI 에이전트 보안: 프롬프트 인젝션과 MCP 위험 막는 법" />
+<meta name="twitter:description" content="AI 에이전트는 파일을 지우고 명령을 실행합니다. 프롬프트 인젝션, MCP 위험, 개인정보 유출을 막는 다섯 단계와 솔루션 선택 질문을 정리했습니다." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ko-ai-agent-security.html#article",
+   "headline": "AI 에이전트를 어떻게 안전하게 쓸 수 있나요?",
+   "description": "AI 에이전트는 파일을 지우고 명령을 실행합니다. 프롬프트 인젝션, MCP 위험, 개인정보 유출을 막는 다섯 단계와 솔루션 선택 질문을 정리했습니다.",
+   "url": "https://www.singularityrd.com/ko-ai-agent-security.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ko-ai-agent-security.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ko-KR",
+   "about": [
+    "AI 에이전트 보안",
+    "프롬프트 인젝션",
+    "MCP 보안",
+    "AIDR",
+    "섀도 AI"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI 에이전트를 어떻게 안전하게 쓸 수 있나요?",
+     "item": "https://www.singularityrd.com/ko-ai-agent-security.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ko-ai-agent-security.html#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AIDR는 무엇의 약자인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI Detection and Response, 즉 AI 탐지 및 대응입니다. AI 에이전트와 프롬프트, 도구를 보호하는 보안 분야입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "EDR이 있으면 충분하지 않나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "EDR은 컴퓨터의 프로세스와 파일을 봅니다. AIDR는 에이전트가 왜, 무엇을 하려는지 봅니다. 함께 쓰는 것이 좋습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "프롬프트 인젝션을 완전히 막을 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "필터 하나로 완전히 막을 수는 없습니다. 그래서 속은 에이전트의 위험한 동작을 실행 직전에 멈추는 통제가 필요합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "클라우드와 온프레미스 중에서 고를 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 싱귤래리티의 모든 제품은 클라우드 또는 온프레미스로 도입할 수 있습니다. 인터넷이 없는 폐쇄망 설치도 지원합니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="aidr">
+
+<!-- nav -->
+<a class="skip" href="#main">본문으로 이동</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="주 메뉴">
+    <details><summary>제품</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC·SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI 에이전트 보안</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI 모의해킹</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI 장애 대응 엔지니어</span></a><a href="fennec.html"><b>Fennec</b><span>코드 보안 스캐너</span></a><a href="sonar.html"><b>Sonar</b><span>공장 네트워크 보안</span></a><a href="robodr.html"><b>RoboDR</b><span>로봇 보안</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>자체 사이버 보안 AI</span></a></div></details>
+    <a href="foundation-models.html">자체 AI 모델</a><a href="why-singularity.html">선택 이유</a><a href="ko-ai-soc.html">폐쇄망 AI 보안관제</a>
+  </nav>
+  <button class="pill" data-contact>문의하기</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">AI 에이전트 보안</span></nav>
+    <h1>AI 에이전트를 어떻게 안전하게 쓸 수 있나요?</h1>
+    <p class="lede">AI 에이전트 보안은 에이전트가 속거나, 데이터를 흘리거나, 위험한 작업을 하지 못하게 막는 일입니다. 핵심은 실행 전에 검사하는 것입니다.</p>
+    <p class="meta">AIDR · 안내</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="AI 에이전트 보안"><div class="wrap cols2">
+<aside><p class="post-meta">한 줄 요약</p><p>프롬프트만 걸러서는 부족합니다. 속은 에이전트의 위험한 동작을 실행 직전에 멈춰야 합니다.</p><p><a href="ai-security.html" hreflang="en" lang="en">Read in English</a></p><p><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>챗봇의 틀린 답은 불편한 정도로 끝납니다. 하지만 에이전트의 잘못된 동작은 데이터베이스를 지울 수 있습니다. 개발자가 쓰는 코딩 에이전트는 이미 파일을 고치고 명령을 실행합니다.</p>
+<h2>다섯 가지 주요 위험</h2>
+<div class="tw"><table><thead><tr><th scope="col">위험</th><th scope="col">실제 모습</th><th scope="col">첫 번째 대책</th></tr></thead><tbody><tr><td>프롬프트 인젝션</td><td>문서나 웹페이지에 숨긴 지시가 에이전트를 조종</td><td>외부 내용은 지시가 아니라 데이터로 취급</td></tr><tr><td>개인정보 유출</td><td>직원이 고객 명단을 챗봇에 붙여넣음</td><td>전송 전에 브라우저에서 가림</td></tr><tr><td>과도한 권한</td><td>에이전트가 사용자의 모든 권한으로 동작</td><td>필요한 도구만 허용</td></tr><tr><td>악성 MCP 서버</td><td>승인 후에 도구의 동작이 바뀜</td><td>변경될 때마다 다시 검사</td></tr><tr><td>섀도 AI</td><td>보안팀이 모르는 AI 사용</td><td>사용 중인 에이전트 목록 작성</td></tr></tbody></table></div>
+<h2>안전하게 쓰는 다섯 단계</h2>
+<ol><li><strong>찾기.</strong> 사내의 에이전트와 MCP 서버를 목록으로 만듭니다.</li><li><strong>줄이기.</strong> 권한과 접근 범위를 최소로 줄입니다.</li><li><strong>검사.</strong> 모든 명령과 파일 작업을 실행 전에 확인합니다.</li><li><strong>승인.</strong> 삭제, 배포, 외부 전송은 사람이 결정합니다.</li><li><strong>기록.</strong> 나중에 바꿀 수 없는 로그를 남깁니다.</li></ol>
+<h2>공급사에 물어볼 질문</h2>
+<ul><li>프롬프트만 보나요, 실제 동작도 막나요?</li><li>공격당한 에이전트가 보안 기능을 끌 수 있나요?</li><li>에이전트가 스스로 승인할 수 있나요?</li><li>판단은 어디에서 이루어지고, 무엇이 외부로 나가나요?</li><li>네트워크가 끊겨도 보호되나요?</li></ul>
+<h2>공공기관의 동향</h2>
+<p>국가정보원은 공공기관의 AI 도입을 위한 레드티밍 가이드라인을 2026년 안에 배포하겠다고 밝혔습니다(<a href="https://www.ddaily.co.kr/page/view/2026091715514837150">디지털데일리</a>). AI를 도입하기 전에 공격자 관점의 시험을 준비해 두면 좋습니다. <a href="ko-ai-pentest.html">AI 모의해킹 안내</a>를 참고하세요.</p>
+<h2>싱귤래리티 AIDR</h2>
+<a href="aidr.html">AIDR</a>는 Claude Code, Codex, OpenCode, OpenClaw와 MCP 도구의 동작을 실행 전에 검사합니다. 안전한 작업은 통과시키고, 되돌릴 수 없는 작업은 승인을 기다리게 하며, 위험한 작업은 막습니다. 승인은 에이전트 밖에서만 이루어집니다. 클라우드, 온프레미스, 폐쇄망에서 쓸 수 있고, 온프레미스에서는 싱귤래리티로 데이터가 전송되지 않습니다.
+<p>챗봇에 입력하는 이메일, 카드 번호, 비밀키도 브라우저에서 가립니다. 이름과 주소 인식은 현재 영어와 튀르키예어를 기준으로 하므로, 한국어 개인정보는 파일럿에서 먼저 확인하시기를 권합니다. 싱귤래리티는 서울, 이스탄불, 미국 델라웨어에 사무소를 두고 있습니다. 한국 법인은 Singularity Korea입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>AIDR는 무엇의 약자인가요?</h3><p>AI Detection and Response, 즉 AI 탐지 및 대응입니다. AI 에이전트와 프롬프트, 도구를 보호하는 보안 분야입니다.</p>
+<h3>EDR이 있으면 충분하지 않나요?</h3><p>EDR은 컴퓨터의 프로세스와 파일을 봅니다. AIDR는 에이전트가 왜, 무엇을 하려는지 봅니다. 함께 쓰는 것이 좋습니다.</p>
+<h3>프롬프트 인젝션을 완전히 막을 수 있나요?</h3><p>필터 하나로 완전히 막을 수는 없습니다. 그래서 속은 에이전트의 위험한 동작을 실행 직전에 멈추는 통제가 필요합니다.</p>
+<h3>클라우드와 온프레미스 중에서 고를 수 있나요?</h3><p>네. 싱귤래리티의 모든 제품은 클라우드 또는 온프레미스로 도입할 수 있습니다. 인터넷이 없는 폐쇄망 설치도 지원합니다.</p>
+<button class="pill solid" data-contact="demo">데모 신청</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>다음으로 볼 내용</h2></div><div class="two"><article><a href="aidr.html"><small>제품</small><h3>AIDR</h3><p>에이전트의 모든 동작을 실행 전에 검사.</p></a></article><article><a href="ko-ai-pentest.html"><small>안내</small><h3>AI 모의해킹</h3><p>챗봇과 에이전트를 공격자처럼 시험하기.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>국가와 첨단 기술을 지키는 소버린 AI와 사이버 방어.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>제품</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>회사</b><a href="why-singularity.html">선택 이유</a><a href="why-singularity.html#industries">산업</a><a href="why-singularity.html#compare">비교</a><a href="why-singularity.html#pricing">가격</a><a href="customer-success.html">고객</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>문의하기</button><button data-contact="disclosure">취약점 신고</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>안내</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="닫기">×</button>
+    <h2 id="ct">상담 신청</h2>
+    <p>메일로도 문의할 수 있습니다: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">이름<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">기관·회사<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">업무용 이메일<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">문의 내용<select id="f-topic" name="topic"><option value="demo">데모 또는 견적</option><option value="brief">기술 자료(NDA)</option><option value="general">국가 사업</option><option value="disclosure">취약점 신고</option><option value="careers">채용</option></select></label>
+    <label for="f-msg">메시지<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">보내기</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

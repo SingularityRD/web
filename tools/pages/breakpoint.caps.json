@@ -81,7 +81,7 @@
         "Air-gapped mode with a self-hosted model and no outbound connection",
         "Bring your own AI model, cloud or self-hosted",
         "Command line, browser console and MCP access",
-        "Code, findings and evidence stay on your machines",
+        "On-premises, code, findings and evidence stay on your machines",
         "Offline and no-telemetry modes",
         "Target credentials and model keys kept apart in restricted files"
       ]
@@ -89,11 +89,11 @@
   ],
   "specs": [
     { "k": "Tests", "v": "Source code, pull requests, web apps, APIs, AI apps, packages, containers, binaries (preview)" },
-    { "k": "Deployment", "v": "Self-hosted on Linux or Apple Silicon, shared team workspace, or fully air-gapped" },
+    { "k": "Deployment", "v": "Cloud, on-premises (Linux or Apple Silicon) or fully air-gapped; shared team workspace" },
     { "k": "AI provider", "v": "Anthropic, OpenAI, Azure OpenAI, OpenRouter or any OpenAI-compatible model you host" },
     { "k": "Outputs", "v": "PDF, HTML, JSON, Markdown and SARIF reports; GitHub Issues; AutoSecOps cases" },
     { "k": "Evidence for", "v": "PCI DSS, ISO 27001, SOC 2 and DORA work; reports are not a certification" },
-    { "k": "Data", "v": "Code, findings and evidence stay on your machines; telemetry can be turned off" }
+    { "k": "Data", "v": "On-premises, code, findings and evidence stay on your machines; telemetry can be turned off" }
   ],
   "top": [
     "Every finding proven by reproduction",

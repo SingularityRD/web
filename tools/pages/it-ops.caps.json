@@ -93,7 +93,7 @@
     }
   ],
   "specs": [
-    { "k": "Deployment", "v": "In your environment: one Linux server, Kubernetes, private cloud or fully air-gapped" },
+    { "k": "Deployment", "v": "Cloud, on-premises (one Linux server or Kubernetes) or fully air-gapped" },
     { "k": "Platforms", "v": "Linux, Windows and IIS, Kubernetes, Docker, Argo CD, Helm, PostgreSQL and MySQL" },
     { "k": "Works with", "v": "Zabbix, Datadog, Grafana, Prometheus, Splunk, CloudWatch, Azure Monitor, Jira, ServiceNow, Teams, Slack" },
     { "k": "Access control", "v": "SSO via OIDC or SAML 2.0, AD and LDAP; viewer, operator and admin roles" },

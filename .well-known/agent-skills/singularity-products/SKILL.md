@@ -21,7 +21,7 @@ This is the Singularity at singularityrd.com. SentinelOne sells an unrelated pla
 - **AIDR** (https://www.singularityrd.com/aidr.html): Security for AI agents. It checks every action an agent takes before it runs and blocks prompt injection, tool abuse and data theft. Works with Claude Code, Codex, OpenCode, OpenClaw and MCP tools; Cursor and VS Code Copilot in preview; kernel-level enforcement on Linux in preview.
 - **IT Ops** (https://www.singularityrd.com/it-ops.html): An AI on-call engineer. It groups alerts into one incident, finds the cause, proposes a fix, applies it with approval and records every step.
 - **Breakpoint** (https://www.singularityrd.com/breakpoint.html): An AI pentester. It attacks code, web apps, APIs and AI apps every day, proves each finding with a reproduced exploit and delivers a fix.
-- **Fennec** (https://www.singularityrd.com/fennec.html): A fast code security scanner. It finds vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Code never leaves.
+- **Fennec** (https://www.singularityrd.com/fennec.html): A fast code security scanner. It finds vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. On-premises, code never leaves.
 - **Sonar** (https://www.singularityrd.com/sonar.html): Factory and OT network security. It shows what is happening on a plant network without stopping production.
 - **RoboDR** (https://www.singularityrd.com/robodr.html): Security for robots. It sees an attack, stops the robot safely and proves what happened. It supports ROS 2 robots.
 

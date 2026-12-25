@@ -37,6 +37,8 @@ That is what sovereign means. No foreign cloud, no call home, no switch in someo
 
 ## Three ways we keep attackers out.
 
+[**Security for AI** We protect the models and agents you use.](https://www.singularityrd.com/security-for-ai-and-with-ai.html)[**Security with AI** We use AI to catch attackers and close the holes.](https://www.singularityrd.com/security-for-ai-and-with-ai.html)
+
 Agentic SecOps and SOC
 
 ### AutoSecOps
@@ -138,6 +140,12 @@ The only flaw you control is the one you find first.
 ### What does Singularity do?
 
 Singularity is a sovereign cyber AI company. With the owner’s written permission, we break into systems before real attackers do, close what we find, and leave our own AI on guard. We make the Singularity Foundation Models and seven security products: AutoSecOps, AIDR, IT Ops, Breakpoint, Fennec, Sonar and RoboDR.
+
+### Does Singularity secure AI, or use AI for security?
+
+Both. We protect the AI you use: AIDR checks every agent action before it runs, and Breakpoint attacks AI apps to find their holes. We also defend you with AI: AutoSecOps investigates every alarm, IT Ops repairs outages, and Breakpoint tests your systems.
+
+[See the difference](https://www.singularityrd.com/security-for-ai-and-with-ai.html)
 
 ### Does Singularity have its own AI model?
 

@@ -14,6 +14,8 @@ Kısaca
 
 Yapay zekâya üretimin anahtarını vermeyin. Araştırmayı o yapsın, düzeltmeyi sizin onayladığınız listeden seçsin, büyük adımda insan beklesin.
 
+[한국어로 읽기](https://www.singularityrd.com/ko-aiops.html)
+
 Gece üçte veritabanı yavaşlar. Beş ayrı araçtan elli alarm gelir. Nöbetçi mühendis önce hangisinin asıl sorun olduğunu bulmaya çalışır. Çoğu zaman bulmak, düzeltmekten uzun sürer.
 
 ## AIOps ne yapar?

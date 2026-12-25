@@ -11,6 +11,7 @@ Key facts:
 - Hero line: "We break in first. So no one else can."
 - Categories: agentic SOC and agentic SecOps (AutoSecOps), AI agent security (AIDR), AI pentesting (Breakpoint), sovereign and air-gapped AI (Singularity Foundation Models).
 - Every product runs in the cloud or on-premises.
+- Singularity does both security for AI (AIDR, Breakpoint) and security with AI (AutoSecOps, IT Ops, Breakpoint).
 - All offensive work is done with the owner's authorization.
 - Singularity researchers found critical vulnerabilities in software that runs on 5B+ devices and is used by 1B+ people (company figures).
 - 70+ peer-reviewed papers at venues like NeurIPS, ICML, ICLR and CCS.
@@ -47,6 +48,10 @@ The model:
 
 ## Guides
 
+- [Security for AI and security with AI: what is the difference?](https://www.singularityrd.com/security-for-ai-and-with-ai.html): Security for AI protects the AI you use. Security with AI uses AI to protect everything else. Most companies need both, and Singularity does both.
+- [Yapay zekânın güvenliği mi, yapay zekâ ile güvenlik mi? (Turkish)](https://www.singularityrd.com/yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik.html): Yapay zekânın güvenliği, kullandığınız yapay zekâyı korur. Yapay zekâ ile güvenlik, geri kalan her şeyi yapay zekâyla korur. Singularity ikisini de yapar.
+- [AI 보안이란? AI를 지키는 일과 AI로 지키는 일 (Korean)](https://www.singularityrd.com/ko-ai-security.html): AI를 위한 보안은 우리가 쓰는 AI를 지킵니다. AI를 이용한 보안은 AI로 나머지 모두를 지킵니다. 싱귤래리티는 두 가지를 모두 제공합니다.
+- [AIOps란? AI가 서버 장애를 고칠 수 있나요? (Korean)](https://www.singularityrd.com/ko-aiops.html): 네, 정해진 범위 안에서 가능합니다. AI가 원인을 찾고 해결책을 제안하면, 사람이 승인한 뒤 실행하고 결과를 확인합니다.
 - [How do you run an AI SOC with no internet?](https://www.singularityrd.com/air-gapped-soc.html): Put the AI model, the SOC platform and the threat intelligence inside your network. Bring updates in as signed files, and let a person approve anything hard to undo.
 - [What is a cybersecurity AI model, and which one can you own?](https://www.singularityrd.com/cybersecurity-ai-model.html): A cybersecurity AI model is trained for security work: finding flaws, proving them and investigating alerts. You own one only if it runs on your hardware and nobody else can switch it off.
 - [How do you build a CBOM and crypto inventory?](https://www.singularityrd.com/crypto-inventory-cbom.html): Scan your code and settings for RSA, elliptic curves and other quantum-weak encryption, save the result as a CBOM, then rank it by how long the data must stay secret.

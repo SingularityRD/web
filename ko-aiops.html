@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIOps란? 폐쇄망에서도 되는 AI 장애 대응 방법</title>
+<meta name="description" content="AIOps는 흩어진 경보를 하나로 묶고 장애 원인을 찾는 IT 운영 방식입니다. 승인 후 복구하는 방법, 폐쇄망 운영, 도입 전 확인할 질문을 정리했습니다." />
+<link rel="canonical" href="https://www.singularityrd.com/ko-aiops.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yapay-zeka-it-operasyonlari.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-aiops.html" />
+<link rel="alternate" type="application/rss+xml" title="싱귤래리티 코리아" href="https://www.singularityrd.com/rss.xml" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://www.singularityrd.com/ko-aiops.html" />
+<meta property="og:title" content="AIOps란? 폐쇄망에서도 되는 AI 장애 대응 방법" />
+<meta property="og:description" content="AIOps는 흩어진 경보를 하나로 묶고 장애 원인을 찾는 IT 운영 방식입니다. 승인 후 복구하는 방법, 폐쇄망 운영, 도입 전 확인할 질문을 정리했습니다." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AIOps란? 폐쇄망에서도 되는 AI 장애 대응 방법" />
+<meta name="twitter:description" content="AIOps는 흩어진 경보를 하나로 묶고 장애 원인을 찾는 IT 운영 방식입니다. 승인 후 복구하는 방법, 폐쇄망 운영, 도입 전 확인할 질문을 정리했습니다." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ko-aiops.html#article",
+   "headline": "AIOps란? AI가 서버 장애를 고칠 수 있나요?",
+   "description": "AIOps는 흩어진 경보를 하나로 묶고 장애 원인을 찾는 IT 운영 방식입니다. 승인 후 복구하는 방법, 폐쇄망 운영, 도입 전 확인할 질문을 정리했습니다.",
+   "url": "https://www.singularityrd.com/ko-aiops.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ko-aiops.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ko-KR",
+   "about": [
+    "AIOps",
+    "AI 장애 대응",
+    "온프레미스 AIOps",
+    "IT 운영 자동화"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AIOps란? AI가 서버 장애를 고칠 수 있나요?",
+     "item": "https://www.singularityrd.com/ko-aiops.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ko-aiops.html#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AIOps가 운영팀을 대신하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아닙니다. 반복 조사와 정해진 복구를 맡고, 중요한 결정은 운영팀이 내립니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kubernetes가 없어도 쓸 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. IT Ops는 Linux 서버 한 대에 설치할 수 있고, Windows와 Linux 서버를 지원합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "AI가 잘못된 조치를 하면 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "실행 전에 시험 실행을 하고, 실행 후 상태를 확인합니다. 확인에 실패하면 되돌리고 담당자에게 넘깁니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "기존 모니터링 도구를 바꿔야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아닙니다. IT Ops는 이미 쓰는 도구의 경보를 받아 처리합니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="itops">
+
+<!-- nav -->
+<a class="skip" href="#main">본문으로 이동</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="주 메뉴">
+    <details><summary>제품</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC·SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI 에이전트 보안</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI 모의해킹</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI 장애 대응 엔지니어</span></a><a href="fennec.html"><b>Fennec</b><span>코드 보안 스캐너</span></a><a href="sonar.html"><b>Sonar</b><span>공장 네트워크 보안</span></a><a href="robodr.html"><b>RoboDR</b><span>로봇 보안</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>자체 사이버 보안 AI</span></a></div></details>
+    <a href="foundation-models.html">자체 AI 모델</a><a href="why-singularity.html">선택 이유</a><a href="ko-ai-soc.html">폐쇄망 AI 보안관제</a>
+  </nav>
+  <button class="pill" data-contact>문의하기</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">AIOps 장애 대응</span></nav>
+    <h1>AIOps란? AI가 서버 장애를 고칠 수 있나요?</h1>
+    <p class="lede">네, 정해진 범위 안에서 가능합니다. AI가 원인을 찾고 해결책을 제안하면, 사람이 승인한 뒤 실행하고 결과를 확인합니다.</p>
+    <p class="meta">AI 장애 대응 · 안내</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="AIOps 장애 대응"><div class="wrap cols2">
+<aside><p class="post-meta">한 줄 요약</p><p>AI에게 서버를 통째로 맡기지 마세요. 미리 승인한 조치 목록 안에서만 움직이게 하세요.</p><p><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>새벽 3시에 경보 40개가 울리지만 원인은 하나일 때가 많습니다. 당직자는 원인을 찾는 데 시간을 씁니다. AIOps는 이 시간을 줄입니다.</p>
+<h2>장애 하나가 처리되는 과정</h2>
+<ol><li>여러 도구의 경보를 하나의 장애로 묶습니다.</li><li>AI가 로그, 지표, 최근 배포를 읽고 원인을 찾습니다.</li><li>증거와 함께 해결책과 되돌리기 계획을 제안합니다.</li><li>담당자가 승인합니다.</li><li>실행한 뒤 상태를 확인하고, 실패하면 되돌립니다.</li></ol>
+<h2>무엇을 맡기고 무엇을 막아야 하나요?</h2>
+<div class="tw"><table><thead><tr><th scope="col">작업</th><th scope="col">권장 방식</th></tr></thead><tbody><tr><td>로그와 지표 조회</td><td>자동, 읽기 전용</td></tr><tr><td>서비스 재시작, 임시 파일 정리</td><td>승인 후 실행</td></tr><tr><td>배포 되돌리기</td><td>승인 후 실행, 결과 확인</td></tr><tr><td>목록에 없는 명령</td><td>차단</td></tr></tbody></table></div>
+<h2>폐쇄망에서도 가능한가요?</h2>
+<p>가능합니다. 로컬 AI 모델과 오프라인 설치 파일이 필요합니다. 도입 전에 인터넷을 끊고 같은 장애를 다시 처리해 보세요.</p>
+<h2>공급사에 물어볼 질문</h2>
+<ul><li>AI가 자유롭게 명령을 만들 수 있나요, 승인된 목록만 쓰나요?</li><li>실패하면 자동으로 되돌리나요?</li><li>로그에 숨긴 지시를 AI가 따르지 않나요?</li><li>모든 자동화를 한 번에 멈출 수 있나요?</li></ul>
+<h2>싱귤래리티 IT Ops</h2>
+<a href="it-ops.html">IT Ops</a>는 경보를 하나로 묶고, 증거로 원인을 설명하며, 승인된 조치만 실행합니다. Linux, Windows, Kubernetes, 데이터베이스를 지원하고 Zabbix, Grafana, Datadog 등과 연결됩니다. 클라우드, 온프레미스, 폐쇄망에서 동작합니다. 싱귤래리티는 서울, 이스탄불, 델라웨어에 사무소를 두고 있습니다.
+<h2>자주 묻는 질문</h2>
+<h3>AIOps가 운영팀을 대신하나요?</h3><p>아닙니다. 반복 조사와 정해진 복구를 맡고, 중요한 결정은 운영팀이 내립니다.</p>
+<h3>Kubernetes가 없어도 쓸 수 있나요?</h3><p>네. IT Ops는 Linux 서버 한 대에 설치할 수 있고, Windows와 Linux 서버를 지원합니다.</p>
+<h3>AI가 잘못된 조치를 하면 어떻게 되나요?</h3><p>실행 전에 시험 실행을 하고, 실행 후 상태를 확인합니다. 확인에 실패하면 되돌리고 담당자에게 넘깁니다.</p>
+<h3>기존 모니터링 도구를 바꿔야 하나요?</h3><p>아닙니다. IT Ops는 이미 쓰는 도구의 경보를 받아 처리합니다.</p>
+<button class="pill solid" data-contact="demo">데모 신청</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>다음으로 볼 내용</h2></div><div class="two"><article><a href="it-ops.html"><small>제품</small><h3>IT Ops</h3><p>원인을 찾고, 승인받고, 복구하는 AI.</p></a></article><article><a href="ko-ai-soc.html"><small>안내</small><h3>폐쇄망 AI 보안관제</h3><p>보안 경보도 같은 방식으로 처리하기.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>국가와 첨단 기술을 지키는 소버린 AI와 사이버 방어.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>제품</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>회사</b><a href="why-singularity.html">선택 이유</a><a href="why-singularity.html#industries">산업</a><a href="why-singularity.html#compare">비교</a><a href="why-singularity.html#pricing">가격</a><a href="customer-success.html">고객</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>문의하기</button><button data-contact="disclosure">취약점 신고</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-security.html" hreflang="ko" lang="ko">AI 보안이란?</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-aiops.html" hreflang="ko" lang="ko">AIOps 장애 대응</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>안내</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="security-for-ai-and-with-ai.html">Security for AI and with AI</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik.html" hreflang="tr" lang="tr">Yapay zekâ için ve ile güvenlik</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="닫기">×</button>
+    <h2 id="ct">상담 신청</h2>
+    <p>메일로도 문의할 수 있습니다: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">이름<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">기관·회사<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">업무용 이메일<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">문의 내용<select id="f-topic" name="topic"><option value="demo">데모 또는 견적</option><option value="brief">기술 자료(NDA)</option><option value="general">국가 사업</option><option value="disclosure">취약점 신고</option><option value="careers">채용</option></select></label>
+    <label for="f-msg">메시지<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">보내기</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

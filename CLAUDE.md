@@ -50,6 +50,8 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
   search. Turkish and Korean guides never name a commercial competitor (Turkish ad rules, lawyer check pending); English ones may, with the
   vendor's own page as source, a date and a fair "when to choose them". `yerli-agentic-soc.html` is hand-written; keep it in step with `agentic-soc.html`.
 - Every product runs in the cloud or on-premises (founder, December 2026). "Data never leaves" is said only of on-premises.
+- We do both security for AI (AIDR, Breakpoint) and security with AI (AutoSecOps, IT Ops, Breakpoint). No training data poisoning scans.
+- `rss.xml` is the Korean feed for Naver: `node tools/build-rss.js .` after any change to a Korean guide.
 - Offices: Delaware, İstanbul, Seoul.
 - Share image: `assets/og-v4.jpg` (every page). `<32 hex>.txt` in the root is the IndexNow key; keep it. Keep the `google-site-verification` tag in `index.html` too (Search Console).
 - SEO/GEO: canonical host is www; JSON-LD on every page; the homepage FAQPage mirrors the

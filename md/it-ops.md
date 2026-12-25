@@ -176,9 +176,9 @@ IT Ops comes with no promised gains. We measure them with you on your own incide
 
 Singularity IT Ops is an AI on-call engineer for IT incidents. It merges alerts into one incident, finds the root cause with evidence, proposes a fix from your approved catalog, applies it with approval, verifies it with health checks and records every step.
 
-### Can it run on our own servers, even air-gapped?
+### Does it run in the cloud or on our own servers?
 
-Yes. IT Ops installs in your environment on one Linux server or Kubernetes, with no vendor-run cloud. It also runs air-gapped, with no internet, from one offline bundle with a local AI model. Passwords, names and addresses are masked before any text reaches the AI.
+Both. IT Ops runs in the cloud or in your own environment, on one Linux server or Kubernetes. It also runs air-gapped, with no internet, from one offline bundle with a local AI model. Passwords, names and addresses are masked before any text reaches the AI.
 
 ### How do we stay in control of what the AI does?
 
@@ -270,7 +270,7 @@ For your evaluation team: 48 capabilities in 8 groups.
 - Air-gapped install from one offline bundle with a local AI model
 - Secrets and personal data masked before any text reaches the AI
 
-- **Deployment**: In your environment: one Linux server, Kubernetes, private cloud or fully air-gapped
+- **Deployment**: Cloud, on-premises (one Linux server or Kubernetes) or fully air-gapped
 - **Platforms**: Linux, Windows and IIS, Kubernetes, Docker, Argo CD, Helm, PostgreSQL and MySQL
 - **Works with**: Zabbix, Datadog, Grafana, Prometheus, Splunk, CloudWatch, Azure Monitor, Jira, ServiceNow, Teams, Slack
 - **Access control**: SSO via OIDC or SAML 2.0, AD and LDAP; viewer, operator and admin roles

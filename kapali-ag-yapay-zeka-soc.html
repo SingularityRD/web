@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kapalı ağda yapay zekâ SOC nasıl kurulur?</title>
+<meta name="description" content="Kapalı ağda (air-gapped) yapay zekâ SOC için gerekenler: yerel model, çevrimdışı lisans, güncelleme taşıma, insan onayı ve donanım hesabı. Adım adım rehber." />
+<link rel="canonical" href="https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/air-gapped-soc.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-ai-soc.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/air-gapped-soc.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="tr_TR" />
+<meta property="og:url" content="https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html" />
+<meta property="og:title" content="Kapalı ağda yapay zekâ SOC nasıl kurulur?" />
+<meta property="og:description" content="Kapalı ağda (air-gapped) yapay zekâ SOC için gerekenler: yerel model, çevrimdışı lisans, güncelleme taşıma, insan onayı ve donanım hesabı. Adım adım rehber." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kapalı ağda yapay zekâ SOC nasıl kurulur?" />
+<meta name="twitter:description" content="Kapalı ağda (air-gapped) yapay zekâ SOC için gerekenler: yerel model, çevrimdışı lisans, güncelleme taşıma, insan onayı ve donanım hesabı. Adım adım rehber." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html#article",
+   "headline": "İnternete kapalı ağda yapay zekâ SOC nasıl kurulur?",
+   "description": "Kapalı ağda (air-gapped) yapay zekâ SOC için gerekenler: yerel model, çevrimdışı lisans, güncelleme taşıma, insan onayı ve donanım hesabı. Adım adım rehber.",
+   "url": "https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "tr-TR",
+   "about": [
+    "Kapalı ağda yapay zekâ SOC",
+    "Yerli agentic SOC",
+    "Kurum içi SOC",
+    "Air-gapped"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "İnternete kapalı ağda yapay zekâ SOC nasıl kurulur?",
+     "item": "https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/kapali-ag-yapay-zeka-soc.html#faq",
+   "inLanguage": "tr-TR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Yapay zekâ SOC internetsiz çalışır mı?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Evet. Model ve platform kendi sunucunuzdaysa çalışır. Tehdit istihbaratı ve güncellemeler dosyayla taşınır."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Mevcut SIEM’imizi değiştirmemiz gerekir mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. AutoSecOps kullandığınız SIEM ve EDR’dan alarmları okur ve inceler. Aracınız yoksa kendi EDR, NDR ve SIEM sensörlerimiz var."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Genel bir dil modeli bu iş için yeter mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Özet yazmak için yetebilir. Alarm incelemek için araçlara bağlanması, sınırlarının çizilmesi ve kendi alarmlarınızla test edilmesi gerekir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kurum içi ile kapalı ağ aynı şey mi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hayır. Kurum içi, yazılımın sizin sunucunuzda çalışmasıdır. Kapalı ağ ise internet bağlantısının hiç olmamasıdır."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="soc">
+
+<!-- nav -->
+<a class="skip" href="#main">İçeriğe geç</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Ana menü">
+    <details><summary>Ürünler</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC ve SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>Yapay zekâ ajanı güvenliği</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>Yapay zekâ sızma testi</span></a><a href="it-ops.html"><b>IT Ops</b><span>Yapay zekâ nöbetçi mühendis</span></a><a href="fennec.html"><b>Fennec</b><span>Kod güvenliği tarayıcısı</span></a><a href="sonar.html"><b>Sonar</b><span>Fabrika ağı güvenliği</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot güvenliği</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Kendi siber güvenlik modelimiz</span></a></div></details>
+    <a href="foundation-models.html">Yapay zekâ modelimiz</a><a href="why-singularity.html">Neden biz</a><a href="yerli-agentic-soc.html">Agentic SOC nedir?</a>
+  </nav>
+  <button class="pill" data-contact>Bize yazın</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menü"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">Kapalı ağda yapay zekâ SOC</span></nav>
+    <h1>İnternete kapalı ağda yapay zekâ SOC nasıl kurulur?</h1>
+    <p class="lede">Yapay zekâ modelini, SOC platformunu ve tehdit istihbaratını ağın içine kurun. Güncellemeyi imzalı dosyayla taşıyın. Geri dönüşü zor her işlemi bir insan onaylasın.</p>
+    <p class="meta">Air-gapped agentic SOC · rehber</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="Kapalı ağda yapay zekâ SOC"><div class="wrap cols2">
+<aside><p class="post-meta">Kısaca</p><p>Test basit: interneti kesin ve bir alarm gönderin. İnceleme yine de bitiyorsa SOC gerçekten kapalı ağda çalışıyordur.</p><p><a href="air-gapped-soc.html" hreflang="en" lang="en">Read in English</a></p><p><a href="ko-ai-soc.html" hreflang="ko" lang="ko">한국어로 읽기</a></p></aside>
+<div class="prose">
+<p>Kurum içi çalışan bir model, veri egemenliği için iyi bir başlangıçtır. Ama tek başına SOC değildir. Alarmları birleştirmek, playbook yürütmek ve bir cihazı ağdan ayırmak için modelin SIEM, EDR ve kimlik sistemlerinizle konuşması gerekir. Bu rehber o bölümü anlatıyor.</p>
+<h2>Ağın içinde neler olmalı?</h2>
+<div class="tw"><table><thead><tr><th scope="col">Parça</th><th scope="col">Ne yapar</th><th scope="col">Neyi kontrol edin</th></tr></thead><tbody><tr><td>Yerel yapay zekâ modeli</td><td>Alarmı okur, sıradaki adıma karar verir</td><td>Dışarıya hiç istek atmıyor mu?</td></tr><tr><td>SOC platformu</td><td>İnceleme, vaka ve playbook yürütür</td><td>Lisansı çevrimdışı doğruluyor mu?</td></tr><tr><td>Bağlantılar</td><td>SIEM, EDR, kimlik ve e-postayla konuşur</td><td>Yalnızca iç sistemlerle çalışabiliyor mu?</td></tr><tr><td>Tehdit istihbaratı</td><td>Bilinen saldırılarla karşılaştırır</td><td>Dosyadan yüklenebiliyor mu?</td></tr></tbody></table></div>
+<h2>Bir alarmın yolu</h2>
+<ol><li>SIEM alarmı platforma gönderir.</li><li>Ajan ilgili logları, kullanıcıyı ve cihazı sorgular.</li><li>Yerel model kanıtları okur, gerçek mi yanlış mı karar verir.</li><li>Gerçekse vaka açar ve özetini yazar.</li><li>Cihazı ayırmak gibi bir adım gerekiyorsa onay ister.</li><li>Onaylayan kişi, saat ve yapılan işlem vakaya kaydedilir.</li></ol>
+<h2>Ajanın sınırları nasıl çizilir?</h2>
+<div class="tw"><table><thead><tr><th scope="col">İşlem</th><th scope="col">Kim karar verir?</th></tr></thead><tbody><tr><td>Log sorgulama, zenginleştirme, tekrarları ayıklama</td><td>Yapay zekâ tek başına</td></tr><tr><td>Vaka açma ve özet yazma</td><td>Yapay zekâ, örnekler kontrol edilir</td></tr><tr><td>Hesap kapatma, cihazı ağdan ayırma</td><td>Önce insan onaylar</td></tr><tr><td>Güvenlik duvarı kuralı değiştirme</td><td>İnsan onaylar, geri alma planı hazırdır</td></tr></tbody></table></div>
+<p>Ajan yalnızca izin verdiğiniz araçları çağırabilmeli. Alarmın içine gizlenen bir talimat, ajana yeni yetki kazandırmamalı.</p>
+<h2>Güncelleme nasıl taşınır?</h2>
+<p>İmzalı paketi internete bağlı bir bilgisayarda indirin. İmzayı doğrulayın, dosyayı tarayın ve kurumunuzun onaylı yöntemiyle içeri taşıyın. Önce test ortamına kurun. Bu işi takvime bağlayın, yoksa istihbarat bayatlar.</p>
+<h2>Kaç GPU gerekir?</h2>
+<p>Tek bir dürüst cevap yok. Günlük alarm sayısı, alarm başına adım, model boyutu ve kabul ettiğiniz bekleme süresi belirler. Kendi alarmlarınızdan 1.000 tanesini yeniden oynatın, alarm başına süreyi ölçün ve en yoğun saate göre hesaplayın.</p>
+<h2>Denetim için hangi kayıtlar tutulmalı?</h2>
+<ul><li>Alarmın kaynağı ve geliş saati</li><li>Ajanın baktığı kanıtlar</li><li>Verdiği karar ve gerekçesi</li><li>Onaylayan kişi ve onay saati</li><li>Yapılan işlem ve sonucu</li><li>Kullanılan modelin sürümü</li></ul>
+<h2>Singularity AutoSecOps</h2>
+<a href="autosecops.html">AutoSecOps</a> bulutta, kendi sunucunuzda veya tamamen kapalı ağda çalışır. 2.000’den fazla entegrasyonu vardır, lisansı çevrimdışı doğrulanır. <a href="foundation-models.html">Singularity Foundation Models</a> gibi yerel bir modelle log ve yazışma ağınızdan çıkmaz. KVKK, BDDK ve 7545 sayılı Kanun çalışmalarınız için denetime hazır kayıt tutar. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+<h2>Sık sorulan sorular</h2>
+<h3>Yapay zekâ SOC internetsiz çalışır mı?</h3><p>Evet. Model ve platform kendi sunucunuzdaysa çalışır. Tehdit istihbaratı ve güncellemeler dosyayla taşınır.</p>
+<h3>Mevcut SIEM’imizi değiştirmemiz gerekir mi?</h3><p>Hayır. AutoSecOps kullandığınız SIEM ve EDR’dan alarmları okur ve inceler. Aracınız yoksa kendi EDR, NDR ve SIEM sensörlerimiz var.</p>
+<h3>Genel bir dil modeli bu iş için yeter mi?</h3><p>Özet yazmak için yetebilir. Alarm incelemek için araçlara bağlanması, sınırlarının çizilmesi ve kendi alarmlarınızla test edilmesi gerekir.</p>
+<h3>Kurum içi ile kapalı ağ aynı şey mi?</h3><p>Hayır. Kurum içi, yazılımın sizin sunucunuzda çalışmasıdır. Kapalı ağ ise internet bağlantısının hiç olmamasıdır.</p>
+<button class="pill solid" data-contact="demo">Demo planlayın</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Sırada ne var?</h2></div><div class="two"><article><a href="autosecops.html"><small>Ürün</small><h3>AutoSecOps</h3><p>Her alarmı kendi ağınızın içinde inceler.</p></a></article><article><a href="yerli-siber-yapay-zeka.html"><small>Rehber</small><h3>Yerli siber yapay zekâ</h3><p>Kararı veren model nasıl seçilir?</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Ülkeler ve geliştirdikleri en ileri teknolojiler için egemen yapay zekâ ve siber savunma.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Ürünler</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Şirket</b><a href="why-singularity.html">Neden biz</a><a href="why-singularity.html#industries">Sektörler</a><a href="why-singularity.html#compare">Karşılaştırma</a><a href="why-singularity.html#pricing">Fiyatlandırma</a><a href="customer-success.html">Müşteriler</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Bize yazın</button><button data-contact="disclosure">Açık bildirin</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>Rehberler</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Kapat">×</button>
+    <h2 id="ct">Konuşalım</h2>
+    <p>Ya da yazın: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Ad soyad<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Kurum<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">İş e-postası<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">Konu<select id="f-topic" name="topic"><option value="demo">Demo veya teklif</option><option value="brief">NDA ile teknik doküman</option><option value="general">Ulusal bir program</option><option value="disclosure">Bir güvenlik açığı</option><option value="careers">Ekibe katılmak</option></select></label>
+    <label for="f-msg">Mesaj<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Gönder</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

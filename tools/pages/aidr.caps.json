@@ -95,7 +95,7 @@
   "specs": [
     {
       "k": "Deployment",
-      "v": "Your own servers or air-gapped networks; local mode needs no account or network"
+      "v": "Cloud, your own servers or air-gapped networks; local mode needs no account or network"
     },
     {
       "k": "Agents",

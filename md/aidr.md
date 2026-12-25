@@ -198,9 +198,9 @@ If a user turns off AIDR’s hook, its link into the agent app, the app decides.
 
 AIDR is Singularity’s security product for AI. It masks customer data before employees send it to AI chat sites, and it checks every action of coding agents such as Claude Code, Codex, OpenCode and OpenClaw, plus MCP tools, before it runs. Every decision is logged.
 
-### Can AIDR run on our own servers or an air-gapped network?
+### Does AIDR run in the cloud or on our own servers?
 
-Yes. AIDR runs on your own servers, management console included, or on air-gapped networks with a signed offline package. Decisions are made on your machines and no data is sent to Singularity. Protection stays on without a network, and even after the license expires.
+Both. AIDR runs in the cloud, on your own servers with the management console included, or on air-gapped networks with a signed offline package. Decisions are made on your machines. On your own servers, no data is sent to Singularity. Protection stays on without a network, and even after the license expires.
 
 ### Who has the final say when AIDR holds an action?
 
@@ -214,7 +214,7 @@ No. With AIDR, safe calls such as fixing code and running tests go straight thro
 
 Bans do not work: blocked employees carry on from their phones, and the risk goes out of sight. AIDR lets staff keep using ChatGPT, Gemini, Claude and Copilot while names, Turkish ID numbers, IBANs and keys are masked before they leave the browser.
 
-Read more: [What is AIDR?](https://www.singularityrd.com/what-is-aidr.html) · [AI security tools compared](https://www.singularityrd.com/ai-security.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-guvenligi.html)
+Read more: [What is AIDR?](https://www.singularityrd.com/what-is-aidr.html) · [AI security tools compared](https://www.singularityrd.com/ai-security.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-guvenligi.html) · [Claude Code security](https://www.singularityrd.com/claude-code-security.html) · [한국어 안내](https://www.singularityrd.com/ko-ai-agent-security.html)
 
 ## Every feature of AIDR
 
@@ -292,7 +292,7 @@ For your evaluation team: 48 capabilities in 8 groups.
 - Only counts by type and site reach the console, never content
 - Refuses to install with a weak configuration
 
-- **Deployment**: Your own servers or air-gapped networks; local mode needs no account or network
+- **Deployment**: Cloud, your own servers or air-gapped networks; local mode needs no account or network
 - **Agents**: Claude Code, Codex, OpenCode, OpenClaw, MCP tools; Cursor and VS Code Copilot (preview)
 - **AI chat sites**: ChatGPT, Gemini, Claude, Copilot, Perplexity, DeepSeek, Mistral, Grok; Chrome, Edge, Firefox
 - **Mapped to**: KVKK, GDPR, EU AI Act, ISO/IEC 42001, NIST AI RMF, DORA, NIS2, OWASP LLM, MITRE ATLAS

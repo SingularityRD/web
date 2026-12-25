@@ -64,7 +64,7 @@
       "items": [
         "Install with npx, pipx, cargo or a single binary",
         "Runs on macOS, Linux and Windows",
-        "Your code never leaves your machines",
+        "On-premises, your code never leaves your machines",
         "Air-gapped install; code, secret and crypto scans run fully offline",
         "Dependency checks look up the public OSV vulnerability database",
         "Releases verified with published checksums and build attestations",
@@ -77,8 +77,8 @@
     { "k": "Languages", "v": "Major languages, including JavaScript, TypeScript, Python, Go, Java, C#, PHP, Ruby, Swift and Rust" },
     { "k": "Works with", "v": "Command line, VS Code, pre-commit, GitHub pull requests, any CI, AI coding agents, AutoSecOps" },
     { "k": "Outputs", "v": "SARIF, JSON, terminal and CycloneDX crypto bill of materials (CBOM)" },
-    { "k": "Platforms", "v": "macOS, Linux and Windows; air-gapped install available" },
-    { "k": "Data", "v": "Code never leaves; only dependency checks query the public OSV database" }
+    { "k": "Deployment", "v": "Cloud, on-premises or fully air-gapped; macOS, Linux and Windows" },
+    { "k": "Data", "v": "On-premises, code never leaves; only dependency checks query the public OSV database" }
   ],
   "top": [
     "Scans every change in seconds",

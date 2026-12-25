@@ -51,7 +51,7 @@ Gece üçte veritabanı yavaşlar. Beş ayrı araçtan elli alarm gelir. Nöbet�
 
 , yapay zekâ nöbetçi mühendisidir. Zabbix, Datadog, Grafana ve Splunk gibi elinizdeki araçları okur, alarmları tek olayda toplar, kök nedeni kanıtıyla yazar. Düzeltmeyi yalnızca onayladığınız katalogdan seçer ve her adımı değiştirilmesi belli olan bir kayda yazar.
 
-Kendi sunucunuzda veya internetsiz ağda, yerel bir modelle çalışır. Arayüzü Türkçe ve İngilizcedir. Baştan rakam sözü vermeyiz, kazancı denemede sizin olaylarınızla birlikte ölçeriz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Bulutta, kendi sunucunuzda veya internetsiz ağda, yerel bir modelle çalışır. Arayüzü Türkçe ve İngilizcedir. Baştan rakam sözü vermeyiz, kazancı denemede sizin olaylarınızla birlikte ölçeriz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

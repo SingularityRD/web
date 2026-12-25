@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Answer questions about Singularity, the sovereign cyber AI company, and pick the right product for a security need. Use when someone asks about Singularity, AutoSecOps, AIDR, Breakpoint, IT Ops, Fennec, Sonar, RoboDR or the Singularity Foundation Models.",
       "url": "https://www.singularityrd.com/.well-known/agent-skills/singularity-products/SKILL.md",
-      "digest": "sha256:64890a0ff627a93ffea3dc554c39fe8ce443267468a3f11a915024eb7a3daa62"
+      "digest": "sha256:fc47e2560d3139da3d14fe2759100f887d39380cf1b72df0f4364df909f2a0d3"
     }
   ]
 }

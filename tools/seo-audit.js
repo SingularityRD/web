@@ -9,9 +9,10 @@ const check = (page, name, ok) => out.push({ page, name, ok: !!ok });
 
 for (const p of pages) {
   const s = read(p), head = s.slice(0, s.indexOf('</head>')), meta = k => (head.match(new RegExp(`(?:name|property)="${k}"\\s+content="([^"]*)"`)) || [])[1] || '';
+  const ko = /<html lang="ko"/.test(s); // Korean says the same in about half the characters
   const title = plain((head.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '').trim(), text = plain(s.slice(s.indexOf('<body')));
-  check(p, 'title of 30-65 characters', title.length >= 30 && title.length <= 65); check(p, 'title used once', !titles[title]); titles[title] = 1;
-  check(p, 'description of 70-160 characters', meta('description').length >= 70 && meta('description').length <= 160);
+  check(p, 'title of 30-65 characters', title.length >= (ko ? 18 : 30) && title.length <= 65); check(p, 'title used once', !titles[title]); titles[title] = 1;
+  check(p, 'description of 70-160 characters', meta('description').length >= (ko ? 45 : 70) && meta('description').length <= 160);
   check(p, 'canonical matches the sitemap', head.includes(`rel="canonical" href="${SITE}${p === 'index.html' ? '' : p}"`));
   check(p, 'one h1', (s.match(/<h1[\s>]/g) || []).length === 1);
   check(p, 'share title, text, address and card', meta('og:title') && meta('og:description') && meta('og:url') && meta('twitter:card'));

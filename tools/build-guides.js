@@ -1,20 +1,29 @@
 // Builds the search guides from tools/guides/*.js:   node tools/build-guides.js .
 // A guide answers one search, first in one sentence, then in full, and ends with what our product does.
-// Turkish guides never name a competitor. English ones may, with a link to the vendor's own page and a date.
+// Turkish and Korean guides never name a competitor. English ones may, with a link to the vendor's own page and a date.
 const fs = require('fs'), path = require('path');
 const { SITE, esc, head, nav, foot } = require('./chrome.js');
 const root = process.argv[2] || '.', dir = path.join(__dirname, 'guides');
 const guides = fs.readdirSync(dir).filter(f => f.endsWith('.js')).flatMap(f => require(path.join(dir, f)));
 const W = { tr: { faq: 'Sık sorulan sorular', short: 'Kısaca', next: 'Sırada ne var?', demo: 'Demo planlayın', other: 'Read in English', g: 'rehber', prod: 'Ürün', guide: 'Rehber' }, en: { faq: 'Questions people ask', short: 'The short version', next: 'Where to go next', demo: 'Book a demo', other: 'Türkçe oku', g: 'guide', prod: 'Product', guide: 'Guide' } };
+W.ko = { faq: '자주 묻는 질문', short: '한 줄 요약', next: '다음으로 볼 내용', demo: '데모 신청', other: '', g: '안내', prod: '제품', guide: '안내' };
+// The same subject in other languages. Every page names all of its versions (hreflang).
+const GROUPS = [
+  { en: 'sovereign-ai', tr: 'yerli-yapay-zeka' }, { en: 'cybersecurity-ai-model', tr: 'yerli-siber-yapay-zeka', ko: 'ko-cyber-ai-model' },
+  { en: 'air-gapped-soc', tr: 'kapali-ag-yapay-zeka-soc', ko: 'ko-ai-soc' }, { en: 'ai-security', tr: 'yapay-zeka-guvenligi', ko: 'ko-ai-agent-security' },
+  { en: 'ai-penetration-testing', tr: 'yapay-zeka-sizma-testi', ko: 'ko-ai-pentest' }, { en: 'crypto-inventory-cbom', tr: 'kriptografik-envanter', ko: 'ko-crypto-inventory' },
+  { en: 'ot-security', tr: 'ot-guvenligi', ko: 'ko-ot-security' }, { en: 'robot-security', tr: 'robot-guvenligi', ko: 'ko-robot-security' },
+  { en: 'vulnerability-research', tr: 'guvenlik-acigi-arastirmasi' }];
+const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };
 const cell = (c, i, t) => t ? `<th scope="col">${c}</th>` : `<td>${c}</td>`;
 const block = b => typeof b === 'string' ? (b[0] === '<' ? b : `<p>${b}</p>`) : b.h ? `<h2>${b.h}</h2>` : b.ul ? `<ul>${b.ul.map(x => `<li>${x}</li>`).join('')}</ul>` : b.ol ? `<ol>${b.ol.map(x => `<li>${x}</li>`).join('')}</ol>`
   : `<div class="tw${b.t[0].length > 4 ? ' wide' : ''}"><table><thead><tr>${b.t[0].map((c, i) => cell(c, i, 1)).join('')}</tr></thead><tbody>${b.t.slice(1).map(r => `<tr>${r.map((c, i) => cell(c, i)).join('')}</tr>`).join('')}</tbody></table></div>`;
 const file = f => f.endsWith('.html') ? f : f + '.html';
 
 for (const g of guides) {
-  const w = W[g.lang], url = `${SITE}/${g.file}.html`, pair = g.pair && file(g.pair), en = g.lang === 'en' ? g.file + '.html' : pair, tr = g.lang === 'tr' ? g.file + '.html' : pair;
-  const alternates = pair ? `<link rel="alternate" hreflang="en" href="${SITE}/${en}" />\n<link rel="alternate" hreflang="tr" href="${SITE}/${tr}" />\n<link rel="alternate" hreflang="x-default" href="${SITE}/${en}" />\n` : '';
-  const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'Singularity Research and Development Inc.', url: SITE + '/' }, L = g.lang === 'tr' ? 'tr-TR' : 'en-US';
+  const w = W[g.lang], url = `${SITE}/${g.file}.html`, group = GROUPS.find(x => x[g.lang] === g.file) || {}, langs = Object.keys(group);
+  const alternates = langs.length ? langs.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}/${group[l]}.html" />\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}/${group.en}.html" />\n` : '';
+  const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'Singularity Research and Development Inc.', url: SITE + '/' }, L = { tr: 'tr-TR', ko: 'ko-KR', en: 'en-US' }[g.lang];
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'TechArticle', '@id': url + '#article', headline: g.h1, description: g.description, url, mainEntityOfPage: url, image: SITE + '/assets/og-v4.jpg', datePublished: g.date, dateModified: g.updated || g.date, inLanguage: L, about: g.about, author: { '@id': SITE + '/#organization' }, publisher: org },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Singularity', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: g.h1, item: url }] },
@@ -42,7 +51,7 @@ ${nav(g.file + '.html', g.lang)}
   </section>
 </div>
 <article class="read" data-tone="white" aria-label="${esc(g.crumb)}"><div class="wrap cols2">
-<aside><p class="post-meta">${w.short}</p><p>${g.short}</p>${pair ? `<p><a href="${pair}" hreflang="${g.lang === 'tr' ? 'en' : 'tr'}" lang="${g.lang === 'tr' ? 'en' : 'tr'}">${w.other}</a></p>` : ''}</aside>
+<aside><p class="post-meta">${w.short}</p><p>${g.short}</p>${langs.filter(l => l !== g.lang).map(l => `<p><a href="${group[l]}.html" hreflang="${l}" lang="${l}">${READ[l]}</a></p>`).join('')}</aside>
 <div class="prose">
 ${g.body.map(block).join('\n')}
 <h2>${w.faq}</h2>

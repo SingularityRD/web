@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>보안 특화 AI 모델이란? 온프레미스 소버린 LLM 선택 기준</title>
+<meta name="description" content="보안 특화 AI 모델은 취약점 분석과 경보 조사를 위해 학습한 모델입니다. 범용 LLM과의 차이, 소버린 AI 확인 질문, 폐쇄망 도입 전 시험 방법을 정리했습니다." />
+<link rel="canonical" href="https://www.singularityrd.com/ko-cyber-ai-model.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yerli-siber-yapay-zeka.html" />
+<link rel="alternate" hreflang="ko" href="https://www.singularityrd.com/ko-cyber-ai-model.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/cybersecurity-ai-model.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:url" content="https://www.singularityrd.com/ko-cyber-ai-model.html" />
+<meta property="og:title" content="보안 특화 AI 모델이란? 온프레미스 소버린 LLM 선택 기준" />
+<meta property="og:description" content="보안 특화 AI 모델은 취약점 분석과 경보 조사를 위해 학습한 모델입니다. 범용 LLM과의 차이, 소버린 AI 확인 질문, 폐쇄망 도입 전 시험 방법을 정리했습니다." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="보안 특화 AI 모델이란? 온프레미스 소버린 LLM 선택 기준" />
+<meta name="twitter:description" content="보안 특화 AI 모델은 취약점 분석과 경보 조사를 위해 학습한 모델입니다. 범용 LLM과의 차이, 소버린 AI 확인 질문, 폐쇄망 도입 전 시험 방법을 정리했습니다." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ko-cyber-ai-model.html#article",
+   "headline": "보안 특화 AI 모델, 무엇을 보고 골라야 하나요?",
+   "description": "보안 특화 AI 모델은 취약점 분석과 경보 조사를 위해 학습한 모델입니다. 범용 LLM과의 차이, 소버린 AI 확인 질문, 폐쇄망 도입 전 시험 방법을 정리했습니다.",
+   "url": "https://www.singularityrd.com/ko-cyber-ai-model.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ko-cyber-ai-model.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "ko-KR",
+   "about": [
+    "보안 특화 LLM",
+    "소버린 AI",
+    "사이버 보안 파운데이션 모델",
+    "온프레미스 LLM"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "보안 특화 AI 모델, 무엇을 보고 골라야 하나요?",
+     "item": "https://www.singularityrd.com/ko-cyber-ai-model.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ko-cyber-ai-model.html#faq",
+   "inLanguage": "ko-KR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "싱귤래리티 모델은 공개 모델을 미세조정한 것인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "아닙니다. 싱귤래리티가 처음부터 직접 학습했으며, 다른 회사의 API를 사용하지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "폐쇄망에 설치할 수 있나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "네. 고객이 보유한 하드웨어에 설치하고 인터넷 없이 실행합니다. 필요한 하드웨어 규모는 함께 산정합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "어떤 제품이 이 모델로 동작하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AutoSecOps, AIDR, IT Ops, Breakpoint입니다. Fennec, Sonar, RoboDR는 이 모델을 사용하지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "소버린 AI란 무엇인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "모델과 데이터, 그리고 끄는 권한까지 사용하는 기관이나 국가가 통제하는 AI를 뜻합니다."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="model">
+
+<!-- nav -->
+<a class="skip" href="#main">본문으로 이동</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="주 메뉴">
+    <details><summary>제품</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC·SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI 에이전트 보안</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI 모의해킹</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI 장애 대응 엔지니어</span></a><a href="fennec.html"><b>Fennec</b><span>코드 보안 스캐너</span></a><a href="sonar.html"><b>Sonar</b><span>공장 네트워크 보안</span></a><a href="robodr.html"><b>RoboDR</b><span>로봇 보안</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>자체 사이버 보안 AI</span></a></div></details>
+    <a href="foundation-models.html">자체 AI 모델</a><a href="why-singularity.html">선택 이유</a><a href="ko-ai-soc.html">폐쇄망 AI 보안관제</a>
+  </nav>
+  <button class="pill" data-contact>문의하기</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">보안 특화 AI 모델</span></nav>
+    <h1>보안 특화 AI 모델, 무엇을 보고 골라야 하나요?</h1>
+    <p class="lede">보안 특화 AI 모델은 취약점을 찾고 재현하며 보안 경보를 조사하도록 학습한 모델입니다. 폐쇄망이라면 성능만큼 통제권이 중요합니다.</p>
+    <p class="meta">소버린 AI · 안내</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="보안 특화 AI 모델"><div class="wrap cols2">
+<aside><p class="post-meta">한 줄 요약</p><p>세 가지를 확인하세요. 누가 학습했는지, 어디에서 실행되는지, 누가 끌 수 있는지입니다.</p><p><a href="cybersecurity-ai-model.html" hreflang="en" lang="en">Read in English</a></p><p><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>국내에서도 정부 주도로 보안 특화 AI 모델 개발이 진행되고 있습니다(<a href="https://news.mtn.co.kr/news-detail/2026082710584431863">MTN 보도</a>). 관심이 큰 이유는 분명합니다. 보안 데이터는 가장 민감한 정보이고, 외부 서비스가 끊기면 방어도 멈추기 때문입니다.</p>
+<h2>범용 LLM과 무엇이 다른가요?</h2>
+<div class="tw"><table><thead><tr><th scope="col">항목</th><th scope="col">범용 LLM</th><th scope="col">보안 특화 모델</th></tr></thead><tbody><tr><td>잘하는 일</td><td>글쓰기, 요약, 질의응답</td><td>취약점 분석, 재현, 경보 조사</td></tr><tr><td>평가 방법</td><td>일반 지식 시험</td><td>실제 취약점을 재현하는지 측정</td></tr><tr><td>보안 질문</td><td>거절하거나 일반론으로 답할 수 있음</td><td>승인된 범위 안에서 구체적으로 답변</td></tr><tr><td>필요한 통제</td><td>이용 정책</td><td>권한, 범위 제한, 감사 기록</td></tr></tbody></table></div>
+<h2>도입 전에 물어볼 여섯 가지</h2>
+<ol><li>모델을 직접 학습했나요, 아니면 공개 모델을 미세조정했나요?</li><li>프롬프트와 로그는 어느 서버로 가나요?</li><li>인터넷을 끊어도 동작하나요?</li><li>공급사가 원격으로 끄거나 바꿀 수 있나요?</li><li>우리 데이터가 학습에 쓰이나요?</li><li>성능 수치는 누가, 어떤 조건에서 쟀나요?</li></ol>
+<h2>일주일이면 충분한 시험</h2>
+<ul><li>이미 결론을 아는 경보 100건을 넣고 판단을 비교합니다.</li><li>예전에 고친 취약점을 다시 찾는지 봅니다.</li><li>한국어 로그와 보고서를 얼마나 정확히 다루는지 확인합니다.</li><li>네트워크 선을 뽑고 같은 시험을 반복합니다.</li></ul>
+<h2>싱귤래리티의 모델</h2>
+<a href="foundation-models.html">Singularity Foundation Models</a>는 처음부터 직접 학습한 모델입니다. 고객의 클라우드, 데이터센터, 폐쇄망에 설치할 수 있습니다. 데이터를 보관하지 않으며, 외부에서 끌 수 없습니다.
+<ul><li><strong>Singularity Cyber:</strong> 내부 모의해킹, 취약점 분석, 경보 조사.</li><li><strong>Singularity General:</strong> 문서, 분석, 코딩을 돕는 내부 비서.</li><li><strong>Frontier Cyber:</strong> 승인된 정부·국방 기관에만 계약과 감사 기록을 전제로 제공.</li></ul>
+<p>자체 측정에서 주력 모델은 CyberGym 99.2점을 기록했습니다. 2026년 7월 기준으로 공개된 GPT-5.6 Sol, GPT-5.5-Cyber, Claude Mythos 5의 결과보다 높습니다. 외부 기관의 검증은 아직 없습니다. 일반 지능에서는 최상위 모델보다 낮으며, 강점은 보안입니다. 싱귤래리티는 서울, 이스탄불, 미국 델라웨어에 사무소를 두고 있습니다. 한국 법인은 Singularity Korea입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>싱귤래리티 모델은 공개 모델을 미세조정한 것인가요?</h3><p>아닙니다. 싱귤래리티가 처음부터 직접 학습했으며, 다른 회사의 API를 사용하지 않습니다.</p>
+<h3>폐쇄망에 설치할 수 있나요?</h3><p>네. 고객이 보유한 하드웨어에 설치하고 인터넷 없이 실행합니다. 필요한 하드웨어 규모는 함께 산정합니다.</p>
+<h3>어떤 제품이 이 모델로 동작하나요?</h3><p>AutoSecOps, AIDR, IT Ops, Breakpoint입니다. Fennec, Sonar, RoboDR는 이 모델을 사용하지 않습니다.</p>
+<h3>소버린 AI란 무엇인가요?</h3><p>모델과 데이터, 그리고 끄는 권한까지 사용하는 기관이나 국가가 통제하는 AI를 뜻합니다.</p>
+<button class="pill solid" data-contact="demo">데모 신청</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>다음으로 볼 내용</h2></div><div class="two"><article><a href="foundation-models.html"><small>제품</small><h3>Foundation Models</h3><p>직접 학습한 사이버 보안 AI 모델.</p></a></article><article><a href="ko-ai-soc.html"><small>안내</small><h3>폐쇄망 AI 보안관제</h3><p>모델을 관제에 연결하는 방법.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>국가와 첨단 기술을 지키는 소버린 AI와 사이버 방어.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>제품</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>회사</b><a href="why-singularity.html">선택 이유</a><a href="why-singularity.html#industries">산업</a><a href="why-singularity.html#compare">비교</a><a href="why-singularity.html#pricing">가격</a><a href="customer-success.html">고객</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>문의하기</button><button data-contact="disclosure">취약점 신고</button><b lang="ko">한국어</b><a href="singularity-korea.html" hreflang="ko" lang="ko">싱귤래리티 코리아</a><a href="ko-ai-soc.html" hreflang="ko" lang="ko">폐쇄망 AI 보안관제</a><a href="ko-cyber-ai-model.html" hreflang="ko" lang="ko">보안 특화 AI 모델</a><a href="ko-ai-agent-security.html" hreflang="ko" lang="ko">AI 에이전트 보안</a><a href="ko-ai-pentest.html" hreflang="ko" lang="ko">AI 모의해킹</a><a href="ko-crypto-inventory.html" hreflang="ko" lang="ko">양자내성암호 전환</a><a href="ko-ot-security.html" hreflang="ko" lang="ko">OT 보안</a><a href="ko-robot-security.html" hreflang="ko" lang="ko">로봇 보안</a></div>
+    <div><b>안내</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="vulnerability-research.html">Vulnerability research</a><a href="sovereign-ai.html">Sovereign AI</a><a href="air-gapped-soc.html">Air-gapped AI SOC</a><a href="cybersecurity-ai-model.html">Cybersecurity AI models</a><a href="claude-code-security.html">Claude Code security</a><a href="prompt-injection-testing.html">Prompt injection testing</a><a href="crypto-inventory-cbom.html">CBOM and crypto inventory</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a><a href="yerli-siber-yapay-zeka.html" hreflang="tr" lang="tr">Yerli siber yapay zekâ</a><a href="kapali-ag-yapay-zeka-soc.html" hreflang="tr" lang="tr">Kapalı ağda yapay zekâ SOC</a><a href="kriptografik-envanter.html" hreflang="tr" lang="tr">Kriptografik envanter</a><a href="guvenlik-acigi-arastirmasi.html" hreflang="tr" lang="tr">Güvenlik açığı araştırması</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="닫기">×</button>
+    <h2 id="ct">상담 신청</h2>
+    <p>메일로도 문의할 수 있습니다: <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">이름<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">기관·회사<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">업무용 이메일<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">문의 내용<select id="f-topic" name="topic"><option value="demo">데모 또는 견적</option><option value="brief">기술 자료(NDA)</option><option value="general">국가 사업</option><option value="disclosure">취약점 신고</option><option value="careers">채용</option></select></label>
+    <label for="f-msg">메시지<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">보내기</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

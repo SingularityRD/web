@@ -16,6 +16,8 @@ A hijacked laptop loses data. A hijacked robot moves. The order has to be checke
 
 [Türkçe oku](https://www.singularityrd.com/robot-guvenligi.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-robot-security.html)
+
 Robots are moving into plants, warehouses and streets. Each one is a computer on wheels or legs. The difference is that this one is heavy, fast and works next to people.
 
 ## How robots get hijacked

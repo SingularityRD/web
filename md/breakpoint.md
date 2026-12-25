@@ -177,9 +177,9 @@ Reports are evidence for PCI DSS, ISO 27001, SOC 2 and DORA work, not a certific
 
 Singularity Breakpoint is an AI pentester. It attacks your code, web apps, APIs and AI apps every day, the way a real attacker would. It reports a finding only after reproducing it, proposes a fix and re-tests the fix with the same exploit.
 
-### Can it run on our own servers, even air-gapped?
+### Does it run in the cloud or on our own servers?
 
-Yes. Breakpoint installs on your own Linux or Apple Silicon machines, with the AI provider you choose. It also runs fully air-gapped, offline with a self-hosted model and no outbound connection. Code, findings and evidence stay on your machines, and telemetry can be turned off.
+Both. Breakpoint runs in the cloud or on your own Linux or Apple Silicon machines, with the AI provider you choose. It also runs fully air-gapped, with a self-hosted model and no outbound connection. On-premises, code, findings and evidence stay on your machines, and telemetry can be turned off.
 
 ### Is it safe to point an AI attacker at our systems?
 
@@ -193,7 +193,7 @@ No. Breakpoint treats a finding without a reproduction as a hypothesis, not a fi
 
 Keep the certified annual pentest where regulators require it. Breakpoint makes that test shorter and keeps you covered between tests. Its reports are evidence for PCI DSS, ISO 27001, SOC 2 and DORA work, but they are not a certification.
 
-Read more: [AI pentest tools compared](https://www.singularityrd.com/ai-penetration-testing.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-sizma-testi.html)
+Read more: [AI pentest tools compared](https://www.singularityrd.com/ai-penetration-testing.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-sizma-testi.html) · [Prompt injection testing](https://www.singularityrd.com/prompt-injection-testing.html) · [Our vulnerability research](https://www.singularityrd.com/vulnerability-research.html) · [한국어 안내](https://www.singularityrd.com/ko-ai-pentest.html)
 
 ## Every feature of Breakpoint
 
@@ -264,16 +264,16 @@ For your evaluation team: 48 capabilities in 7 groups.
 - Air-gapped mode with a self-hosted model and no outbound connection
 - Bring your own AI model, cloud or self-hosted
 - Command line, browser console and MCP access
-- Code, findings and evidence stay on your machines
+- On-premises, code, findings and evidence stay on your machines
 - Offline and no-telemetry modes
 - Target credentials and model keys kept apart in restricted files
 
 - **Tests**: Source code, pull requests, web apps, APIs, AI apps, packages, containers, binaries (preview)
-- **Deployment**: Self-hosted on Linux or Apple Silicon, shared team workspace, or fully air-gapped
+- **Deployment**: Cloud, on-premises (Linux or Apple Silicon) or fully air-gapped; shared team workspace
 - **AI provider**: Anthropic, OpenAI, Azure OpenAI, OpenRouter or any OpenAI-compatible model you host
 - **Outputs**: PDF, HTML, JSON, Markdown and SARIF reports; GitHub Issues; AutoSecOps cases
 - **Evidence for**: PCI DSS, ISO 27001, SOC 2 and DORA work; reports are not a certification
-- **Data**: Code, findings and evidence stay on your machines; telemetry can be turned off
+- **Data**: On-premises, code, findings and evidence stay on your machines; telemetry can be turned off
 - **Built for**: Banking and fintech, Insurance and capital markets, SaaS and software companies, Telecom, energy and utilities, Public sector and defense, E-commerce and retail
 - **Works with**: GitHub Actions, GitHub Issues, OpenAPI, Swagger, npm, PyPI, Cargo, AutoSecOps
 

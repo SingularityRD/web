@@ -136,8 +136,8 @@
       "a": "AIDR is Singularity’s security product for AI. It masks customer data before employees send it to AI chat sites, and it checks every action of coding agents such as Claude Code, Codex, OpenCode and OpenClaw, plus MCP tools, before it runs. Every decision is logged."
     },
     {
-      "q": "Can AIDR run on our own servers or an air-gapped network?",
-      "a": "Yes. AIDR runs on your own servers, management console included, or on air-gapped networks with a signed offline package. Decisions are made on your machines and no data is sent to Singularity. Protection stays on without a network, and even after the license expires."
+      "q": "Does AIDR run in the cloud or on our own servers?",
+      "a": "Both. AIDR runs in the cloud, on your own servers with the management console included, or on air-gapped networks with a signed offline package. Decisions are made on your machines. On your own servers, no data is sent to Singularity. Protection stays on without a network, and even after the license expires."
     },
     {
       "q": "Who has the final say when AIDR holds an action?",

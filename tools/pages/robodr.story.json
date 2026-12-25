@@ -137,8 +137,8 @@
       "a": "RoboDR is a security layer for robots from Singularity. It sees an attack as it begins, stops dangerous commands before they reach the motors and keeps a tamper-proof record. It supports Unitree quadruped and humanoid robots, and robots running ROS 2, the open-source robot software."
     },
     {
-      "q": "Can RoboDR run on our own servers, at a site with no internet?",
-      "a": "Yes. RoboDR’s security center runs on your own servers or in your cloud, and RoboDR works at air-gapped sites, meaning sites with no internet connection. No component calls out, and your data stays on your infrastructure."
+      "q": "Does RoboDR run in the cloud or on our own servers?",
+      "a": "Both. RoboDR’s security center runs in the cloud or on your own servers, and RoboDR works at air-gapped sites, meaning sites with no internet connection. On-premises, no component calls out and your data stays on your infrastructure."
     },
     {
       "q": "Will RoboDR take action on our robots without asking us?",

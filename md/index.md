@@ -33,7 +33,7 @@ Design files, fab tooling and firmware, protected from first sketch to final waf
 
 That is what sovereign means. No foreign cloud, no call home, no switch in someone else’s hand. Not even ours.
 
-## 5B+ devices run software we helped secure. 1B+ people use that software.
+## 5B+ devices run software where we found critical flaws. 1B+ people use that software.
 
 ## Three ways we keep attackers out.
 

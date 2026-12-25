@@ -26,7 +26,7 @@ Sources, per product, in `tools/pages/`:
 hand-written pages, between the `<!-- nav -->` and `<!-- foot -->` markers.
 
 ## Search guides
-`tools/guides/tr.js` and `en.js` hold one entry per guide. `node tools/build-guides.js .` writes the pages. A new guide also needs a line in
+`tools/guides/*.js` (Turkish, English, Korean) hold one entry per guide. `node tools/build-guides.js .` writes the pages. A new guide also needs a line in
 `sitemap.xml`, `llms.txt`, the `routes` list in `vercel.json` and the footer (`tools/chrome.js`, `index.html`).
 
 ## Briefs for writing content

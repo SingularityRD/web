@@ -62,7 +62,7 @@
       C.set(k < 1 ? 0 : 1, 1, k < 1 ? k : 0, k < .5 ? G : P); if (k <= 0) C.set(0, 0, 0, G); C.c.gain = lerp(lerp(1.2, 1.7, e), 4.5, k); C.c.size = lerp(.5, .62, k); one.M = G; one.alpha = (1 - S(.2, .4, p)) * (.75 + .25 * Math.sin(t * 3));
       s.dof = (1 - e) * 1.6; s.focus = .6; Object.assign(s.env, { M: P, h: .01, pl: S(.5, 1, k), wave: .04, hz: k * .7, cloud: k * .4, gi: 1 - k * .5, gp: [0, .15] }); s.post.dots = .45;
       const people = k > .45, txt = count(clamp01((people ? (p - .58) / .26 : (p - .05) / .35)), people ? 1e9 : 5e9);
-      if (num.textContent !== txt) { num.textContent = txt; lab.textContent = people ? (txt === '1' ? 'person uses that software' : 'people use that software') : txt === '1' ? 'device runs software we helped secure' : 'devices run software we helped secure'; }
+      if (num.textContent !== txt) { num.textContent = txt; lab.textContent = people ? (txt === '1' ? 'person uses that software' : 'people use that software') : txt === '1' ? 'device runs software where we found critical flaws' : 'devices run software where we found critical flaws'; }
       const o = Math.max(1 - S(.1, .4, k), S(.55, .85, k)); box.style.opacity = o; box.classList.toggle('full', txt.endsWith('+'));
     };
   });

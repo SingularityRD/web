@@ -118,7 +118,7 @@ Evidence in detail
 
 ### Production never notices Sonar is there
 
-The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. Your data stays on site.
+The production manager’s first question is about downtime. Sonar connects to a switch mirror port or a network tap and only listens. It never sends a packet to a machine, so it adds no load and no downtime risk. On-premises, your data stays on site.
 
 Zero intervention in detail
 
@@ -180,9 +180,9 @@ Anomaly detection needs a few weeks of your traffic. The first weeks are a learn
 
 Sonar is Singularity’s passive security monitoring for factory and other industrial (OT, operational technology) networks. It works like a security camera for the plant network: it maps every device, reads industrial protocols such as Modbus and DNP3, alerts on suspicious activity and keeps packet-level evidence.
 
-### Can Sonar run on-premises, or on a site with no internet?
+### Does Sonar run in the cloud or on our own servers?
 
-Yes. Sonar runs on your own servers, on Docker, Kubernetes or an installation image, and needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them; nothing flows outward.
+Both. The sensor listens on site, and the central hub runs in the cloud or on your own servers, on Docker, Kubernetes or an installation image. On-premises it needs no internet connection. At air-gapped sites, threat intelligence and rules are loaded from offline files. Packets and files stay on the sensor that captured them.
 
 ### Can Sonar slow down or stop our production?
 
@@ -196,7 +196,7 @@ No. Sonar monitors, scores and alerts; it does not block traffic or close ports.
 
 A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator.
 
-Read more: [OT security tools compared](https://www.singularityrd.com/ot-security.html) · [Türkçe rehber](https://www.singularityrd.com/ot-guvenligi.html)
+Read more: [OT security tools compared](https://www.singularityrd.com/ot-security.html) · [Türkçe rehber](https://www.singularityrd.com/ot-guvenligi.html) · [한국어 안내](https://www.singularityrd.com/ko-ot-security.html)
 
 ## Every feature of Sonar
 
@@ -271,12 +271,12 @@ For your evaluation team: 48 capabilities in 7 groups.
 - Encrypted console and sensor-to-hub traffic
 - Local accounts, LDAP or single sign-on (SSO)
 
-- **Deployment**: Passive site sensors, on-premises hub, air-gapped option
+- **Deployment**: Passive site sensors; hub in the cloud, on-premises or air-gapped
 - **Hardware**: Sensor from 4 cores, 8 GB RAM; hub from 8 cores, 24 GB RAM
 - **Works with**: SIEM and SOC tools, AutoSecOps, MISP, STIX/TAXII, REST API
 - **Evidence for**: Incident reporting under Türkiye’s Law No. 7545, audits and insurers
 - **Access control**: Local accounts, LDAP or SSO; encrypted console and sensor traffic
-- **Data**: Packets and files stay on the sensor; nothing flows outward
+- **Data**: Packets and files stay on the sensor; on-premises, nothing flows outward
 - **Built for**: Manufacturing plants, Energy and grid, Oil, gas and water, Building and rail, Defense and public sector
 - **Works with**: Modbus, DNP3, S7comm, EtherNet/IP, OPC UA, IEC 104, AutoSecOps
 

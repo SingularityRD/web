@@ -134,8 +134,8 @@
       "a": "Singularity Breakpoint is an AI pentester. It attacks your code, web apps, APIs and AI apps every day, the way a real attacker would. It reports a finding only after reproducing it, proposes a fix and re-tests the fix with the same exploit."
     },
     {
-      "q": "Can it run on our own servers, even air-gapped?",
-      "a": "Yes. Breakpoint installs on your own Linux or Apple Silicon machines, with the AI provider you choose. It also runs fully air-gapped, offline with a self-hosted model and no outbound connection. Code, findings and evidence stay on your machines, and telemetry can be turned off."
+      "q": "Does it run in the cloud or on our own servers?",
+      "a": "Both. Breakpoint runs in the cloud or on your own Linux or Apple Silicon machines, with the AI provider you choose. It also runs fully air-gapped, with a self-hosted model and no outbound connection. On-premises, code, findings and evidence stay on your machines, and telemetry can be turned off."
     },
     {
       "q": "Is it safe to point an AI attacker at our systems?",

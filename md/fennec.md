@@ -1,12 +1,12 @@
 ---
 title: "Fennec: fast code security scanner | Singularity"
-description: "Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. Your code never leaves."
+description: "Fennec scans your code for vulnerabilities, leaked secrets, risky dependencies and quantum-weak crypto in seconds. On-premises, your code never leaves."
 url: https://www.singularityrd.com/fennec.html
 ---
 
 # Fennec: Code security scanner. Security checks fast enough that nobody turns them off.
 
-Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves.
+Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. On-premises, your code never leaves.
 
 [Book a demo](https://calendly.com/anill-yagiz/singularity)[Watch it happen](https://www.singularityrd.com/fennec.html#story)
 
@@ -43,7 +43,7 @@ Fri 15:00
 
 ## It hears the mistake before you ship it.
 
-Seconds per change, on the laptop and on the pull request. Your code never leaves.
+Seconds per change, on the laptop and on the pull request. On-premises, your code never leaves.
 
 Fennec, an example
 
@@ -175,9 +175,9 @@ Some rules are heuristic. Fennec labels every rule by tier, publishes its known 
 
 Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline.
 
-### Can Fennec run on-premises or in an air-gapped network?
+### Does Fennec run in the cloud or on-premises?
 
-Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database.
+Both. On-premises, Fennec runs on your own macOS, Linux and Windows machines and your code never leaves them. It can also run in the cloud, for example in your CI pipeline. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database.
 
 ### Who decides what blocks a build and what gets ignored?
 
@@ -191,7 +191,7 @@ No. Fennec scans in seconds, fast enough to run before every commit, and shows o
 
 Fennec tests every rule against vulnerable code and against look-alike safe code, which must produce zero findings. Each rule is labeled by tier so you can tune noise, and in the pilot Fennec’s accuracy is measured again on your own code.
 
-Read more: [Türkçe rehber](https://www.singularityrd.com/kod-guvenligi-taramasi.html)
+Read more: [Türkçe rehber](https://www.singularityrd.com/kod-guvenligi-taramasi.html) · [CBOM and crypto inventory](https://www.singularityrd.com/crypto-inventory-cbom.html) · [Türkçe: kriptografik envanter](https://www.singularityrd.com/kriptografik-envanter.html) · [한국어 안내](https://www.singularityrd.com/ko-crypto-inventory.html)
 
 ## Every feature of Fennec
 
@@ -247,7 +247,7 @@ For your evaluation team: 38 capabilities in 6 groups.
 
 - Install with npx, pipx, cargo or a single binary
 - Runs on macOS, Linux and Windows
-- Your code never leaves your machines
+- On-premises, your code never leaves your machines
 - Air-gapped install; code, secret and crypto scans run fully offline
 - Dependency checks look up the public OSV vulnerability database
 - Releases verified with published checksums and build attestations
@@ -257,8 +257,8 @@ For your evaluation team: 38 capabilities in 6 groups.
 - **Languages**: Major languages, including JavaScript, TypeScript, Python, Go, Java, C#, PHP, Ruby, Swift and Rust
 - **Works with**: Command line, VS Code, pre-commit, GitHub pull requests, any CI, AI coding agents, AutoSecOps
 - **Outputs**: SARIF, JSON, terminal and CycloneDX crypto bill of materials (CBOM)
-- **Platforms**: macOS, Linux and Windows; air-gapped install available
-- **Data**: Code never leaves; only dependency checks query the public OSV database
+- **Deployment**: Cloud, on-premises or fully air-gapped; macOS, Linux and Windows
+- **Data**: On-premises, code never leaves; only dependency checks query the public OSV database
 - **Built for**: Software and SaaS companies, Banks and fintech, Defense and public sector, Telecom and e-commerce, Software agencies, AI-assisted teams
 - **Works with**: Command line, VS Code, Pre-commit checks, Pull requests, Docker, Terraform, Nginx, AutoSecOps
 

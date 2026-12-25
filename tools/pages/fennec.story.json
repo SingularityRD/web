@@ -3,7 +3,7 @@
   "hook": {
     "kicker": "Code security scanner",
     "h1": "Security checks fast enough that nobody turns them off",
-    "lede": "Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. Your code never leaves."
+    "lede": "Fennec scans every change in seconds for security bugs, leaked secrets, vulnerable libraries and quantum-weak encryption. One tool, on every laptop and pull request. On-premises, your code never leaves."
   },
   "stake": {
     "value": "39 million",
@@ -136,8 +136,8 @@
       "a": "Fennec is Singularity’s code security scanner: in seconds it checks your code for security bugs, leaked secrets, vulnerable open-source libraries, risky configuration and quantum-weak encryption, on developer laptops, in pull requests and in any CI pipeline."
     },
     {
-      "q": "Can Fennec run on-premises or in an air-gapped network?",
-      "a": "Yes. Fennec runs on your own machines, on macOS, Linux and Windows, and your code never leaves them. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database."
+      "q": "Does Fennec run in the cloud or on-premises?",
+      "a": "Both. On-premises, Fennec runs on your own macOS, Linux and Windows machines and your code never leaves them. It can also run in the cloud, for example in your CI pipeline. An air-gapped install is available. Code, secret and crypto scans run fully offline; only dependency checks look up the public OSV vulnerability database."
     },
     {
       "q": "Who decides what blocks a build and what gets ignored?",

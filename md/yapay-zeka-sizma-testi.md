@@ -16,6 +16,8 @@ Yılda bir yapılan testin arasındaki aylar boş kalır. Yapay zekâ o boşluğ
 
 [Read in English](https://www.singularityrd.com/ai-penetration-testing.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ai-pentest.html)
+
 Sızma testi, sisteminize sizin izninizle yapılan kontrollü bir saldırıdır. Sorun şu: test yılda bir yapılır, kod ise her hafta değişir. Testten bir gün sonra yayına alınan açık, bir sonraki teste kadar orada durur.
 
 ## Zafiyet taraması, klasik sızma testi ve yapay zekâ ile test
@@ -62,7 +64,7 @@ Sohbet botları ve ajanlar yeni bir saldırı yüzeyidir. Klasik test çoğu zam
 
 , kodunuza, web uygulamanıza, API’lerinize ve yapay zekâ uygulamalarınıza her sürümde saldıran yapay zekâ sızma test uzmanıdır. Bir açığı ancak yeniden üretebildiğinde bulgu sayar. Düzeltmeyi önerir ve aynı saldırıyla tekrar dener.
 
-Kendi Linux veya Apple Silicon makinenizde çalışır. Kendi modelinizle, internete hiç bağlanmadan da kurulabilir. Kapsam dışındaki adresleri reddeder ve ekibiniz onaylamadan hiçbir kodu birleştirmez.
+Bulutta veya kendi Linux ya da Apple Silicon makinenizde çalışır. Kendi modelinizle, internete hiç bağlanmadan da kurulabilir. Kapsam dışındaki adresleri reddeder ve ekibiniz onaylamadan hiçbir kodu birleştirmez.
 
 Breakpoint, mevzuatın istediği yetkili sızma testinin yerine geçmez. O testi kısaltır ve iki test arasındaki süreyi kapatır. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 

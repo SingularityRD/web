@@ -110,3 +110,4 @@
 .fin .two article{background:rgb(255 255 255/.05);box-shadow:inset 0 0 0 1px rgb(255 255 255/.1)}.fin .two p{color:var(--ice)}.fin .two small{color:var(--azure)}
 @media(min-width:901px){.doc #lead h1{font-size:clamp(36px,4vw,66px);max-width:44vw}}
 @media(max-width:900px){.cmp th,.cmp td{padding:16px 10px;font-size:15px}.cmp .us{position:sticky;right:0}.prose td:first-child,.prose th:first-child{position:sticky;left:0;background:#fff;min-width:96px;padding-right:12px}.prose table{min-width:620px}.prose .wide table{min-width:860px}}
+:lang(ko){font-family:Inter,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:break-word}html:lang(ko) #lead h1,html:lang(ko) h2{letter-spacing:-.02em;line-height:1.22}.foot2 .cols b:not(:first-child){margin-top:26px}

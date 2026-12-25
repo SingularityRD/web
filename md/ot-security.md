@@ -16,6 +16,8 @@ See first, separate second, block last. Passive monitoring sends nothing to a ma
 
 [Türkçe oku](https://www.singularityrd.com/ot-guvenligi.html)
 
+[한국어로 읽기](https://www.singularityrd.com/ko-ot-security.html)
+
 OT means operational technology: the systems that run a filling line, a substation or a water pump. An attack here does more than steal data. In 2025 one stopped Jaguar Land Rover’s factories for about five weeks.
 
 ## IT and OT are not the same job
@@ -42,7 +44,7 @@ OT means operational technology: the systems that run a filling line, a substati
 |   | Nozomi Networks | Claroty | Dragos | Singularity Sonar |
 | --- | --- | --- | --- | --- |
 | Listening | Passive sensors, suited to sites that ban active queries | Passive, with optional safe queries | Passive, with optional active collection | Passive only |
-| Where it runs | On-premises console or vendor cloud | On-premises or cloud | On-premises or hybrid | On your premises, air-gapped too |
+| Where it runs | On-premises console or vendor cloud | On-premises or cloud | On-premises or hybrid | Cloud, on-premises or air-gapped |
 | Known for | Sensors in many forms, many sites | Wide coverage beyond the plant | Industrial threat intelligence | Command-level record with raw packets |
 | Source | [Nozomi](https://www.nozominetworks.com/platform/guardian) | [Claroty](https://claroty.com/platform/passive-monitoring) | [Dragos](https://www.dragos.com/cybersecurity-platform/) | [Sonar page](https://www.singularityrd.com/sonar.html) |
 

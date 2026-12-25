@@ -13,6 +13,7 @@ const GROUPS = [
   { en: 'air-gapped-soc', tr: 'kapali-ag-yapay-zeka-soc', ko: 'ko-ai-soc' }, { en: 'ai-security', tr: 'yapay-zeka-guvenligi', ko: 'ko-ai-agent-security' },
   { en: 'ai-penetration-testing', tr: 'yapay-zeka-sizma-testi', ko: 'ko-ai-pentest' }, { en: 'crypto-inventory-cbom', tr: 'kriptografik-envanter', ko: 'ko-crypto-inventory' },
   { en: 'ot-security', tr: 'ot-guvenligi', ko: 'ko-ot-security' }, { en: 'robot-security', tr: 'robot-guvenligi', ko: 'ko-robot-security' },
+  { en: 'security-for-ai-and-with-ai', tr: 'yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik', ko: 'ko-ai-security' }, { tr: 'yapay-zeka-it-operasyonlari', ko: 'ko-aiops' },
   { en: 'vulnerability-research', tr: 'guvenlik-acigi-arastirmasi' }];
 const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };
 const cell = (c, i, t) => t ? `<th scope="col">${c}</th>` : `<td>${c}</td>`;
@@ -22,7 +23,8 @@ const file = f => f.endsWith('.html') ? f : f + '.html';
 
 for (const g of guides) {
   const w = W[g.lang], url = `${SITE}/${g.file}.html`, group = GROUPS.find(x => x[g.lang] === g.file) || {}, langs = Object.keys(group);
-  const alternates = langs.length ? langs.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}/${group[l]}.html" />\n`).join('') + `<link rel="alternate" hreflang="x-default" href="${SITE}/${group.en}.html" />\n` : '';
+  const alternates = langs.length ? langs.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}/${group[l]}.html" />\n`).join('') + (group.en ? `<link rel="alternate" hreflang="x-default" href="${SITE}/${group.en}.html" />\n` : '') : '';
+  const feed = g.lang === 'ko' ? `<link rel="alternate" type="application/rss+xml" title="싱귤래리티 코리아" href="${SITE}/rss.xml" />\n` : '';
   const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'Singularity Research and Development Inc.', url: SITE + '/' }, L = { tr: 'tr-TR', ko: 'ko-KR', en: 'en-US' }[g.lang];
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'TechArticle', '@id': url + '#article', headline: g.h1, description: g.description, url, mainEntityOfPage: url, image: SITE + '/assets/og-v4.jpg', datePublished: g.date, dateModified: g.updated || g.date, inLanguage: L, about: g.about, author: { '@id': SITE + '/#organization' }, publisher: org },
@@ -31,7 +33,7 @@ for (const g of guides) {
   const html = `<!doctype html>
 <html lang="${g.lang}">
 <head>
-${head({ ...g, file: g.file + '.html', share: g.title, type: 'article', alternates })}
+${head({ ...g, file: g.file + '.html', share: g.title, type: 'article', alternates: alternates + feed })}
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 1)}
 </script>

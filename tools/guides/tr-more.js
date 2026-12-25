@@ -1,5 +1,5 @@
 const date = '2026-12-25', lang = 'tr';
-const SIRKET = 'Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.';
+const SIRKET = 'Singularity, <a href="yerli-siber-yapay-zeka.html">yerli siber yapay zekâ</a> geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.';
 module.exports = [
 { file: 'kapali-ag-yapay-zeka-soc', lang, date, scene: 'soc', crumb: 'Kapalı ağda yapay zekâ SOC', kicker: 'Air-gapped agentic SOC',
   title: 'Kapalı ağda yapay zekâ SOC nasıl kurulur?', h1: 'İnternete kapalı ağda yapay zekâ SOC nasıl kurulur?',
@@ -24,9 +24,9 @@ module.exports = [
   next: [['autosecops', 'AutoSecOps', 'Her alarmı kendi ağınızın içinde inceler.'], ['yerli-siber-yapay-zeka', 'Yerli siber yapay zekâ', 'Kararı veren model nasıl seçilir?', 1]] },
 
 { file: 'yerli-siber-yapay-zeka', lang, date, scene: 'model', crumb: 'Yerli siber yapay zekâ', kicker: 'Siber güvenlik modeli',
-  title: 'Yerli siber yapay zekâ: model, ürün ve seçim rehberi', h1: 'Yerli siber yapay zekâ var mı, nasıl seçilir?',
-  description: 'Yerli siber yapay zekâ, açık bulan ve alarm inceleyen, kontrolü sizde olan modeldir. Genel dil modelinden farkı, altı soru ve bir haftalık kapalı ağ testi.',
-  lede: 'Evet, var. Singularity siber güvenlik için kendi yapay zekâ modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.',
+  title: 'Yerli siber yapay zekâ | Singularity’nin kendi modeli', h1: 'Yerli siber yapay zekâ var mı, nasıl seçilir?',
+  description: 'Singularity, siber güvenlik için kendi modelini sıfırdan eğiten yerli siber yapay zekâ şirketidir. Kapalı ağda çalışır. Nasıl seçilir ve test edilir?',
+  lede: 'Evet, var. Yerli siber yapay zekâ şirketi Singularity, siber güvenlik için kendi modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.',
   short: 'Üç soru sorun: Modeli kim eğitti? Nerede çalışıyor? Kim kapatabilir? Sonra sonucunu bildiğiniz olaylarla test edin.',
   about: ['Yerli siber yapay zekâ', 'Yerli siber güvenlik yapay zekâ modeli', 'Siber güvenlik LLM', 'Egemen yapay zekâ'],
   body: ['Türkiye’de kurum içi yapay zekâ platformları ve genel amaçlı Türkçe dil modelleri var. Siber güvenlik için ise ayrı bir beceri gerekir: kod okumak, açığı bulup kanıtlamak ve yüzlerce alarm içinden gerçek saldırıyı seçmek.',

@@ -1,5 +1,5 @@
 const date = '2026-12-25', lang = 'tr';
-const SIRKET = 'İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).';
+const SIRKET = 'Singularity, <a href="yerli-siber-yapay-zeka.html">yerli siber yapay zekâ</a> geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).';
 const YERLI = ['Singularity’nin Türkiye’de şirketi var mı?', 'Evet. İstanbul’daki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofisler Delaware (ABD) ve Seul’dedir (Güney Kore).'];
 module.exports = [
 { file: 'yerli-yapay-zeka', lang, date, scene: 'model', crumb: 'Yerli yapay zekâ rehberi', kicker: 'Egemen yapay zekâ',

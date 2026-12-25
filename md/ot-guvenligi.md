@@ -53,7 +53,7 @@ Eski bir PLC, beklemediği bir paket yüzünden durabilir. Pasif izleme, ağ ana
 
 fabrika ağının güvenlik kamerasıdır. Cihazları trafikten tanır, Modbus, S7comm, DNP3, PROFINET, OPC UA ve daha fazla endüstriyel dili okur, her komutu hedef adresine kadar kaydeder. Her olaya 0 ile 100 arasında önem puanı verir.
 
-Merkezi bulutta veya kendi sunucunuzda çalışır. Kurum içi kurulum internetsiz çalışır ve veriniz sahada kalır. Sonar trafiği engellemez, kararı ekibiniz verir. Seri protokolleri ve şifreli trafiğin içini okumaz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Merkezi bulutta veya kendi sunucunuzda çalışır. Kurum içi kurulum internetsiz çalışır ve veriniz sahada kalır. Sonar trafiği engellemez, kararı ekibiniz verir. Seri protokolleri ve şifreli trafiğin içini okumaz. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

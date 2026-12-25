@@ -69,7 +69,7 @@ Genelde değil. Yasak, kullanımı bitirmez, telefona taşır ve görünmez yapa
 
 Tarayıcıda ise ad, T.C. kimlik numarası, IBAN ve anahtarlar ChatGPT, Gemini, Claude ve Copilot’a gitmeden maskelenir. AIDR bulutta, kendi sunucunuzda veya internetsiz ağda çalışır. Kendi sunucunuzda bize hiç veri gönderilmez.
 
-Kendi yapay zekâ uygulamanızı yayına almadan önce saldırıyla denemek için [Breakpoint](https://www.singularityrd.com/breakpoint.html)’e bakın. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Kendi yapay zekâ uygulamanızı yayına almadan önce saldırıyla denemek için [Breakpoint](https://www.singularityrd.com/breakpoint.html)’e bakın. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

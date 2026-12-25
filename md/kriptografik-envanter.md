@@ -48,7 +48,11 @@ Tek cümle yeter: “Şifrelememizin yüzde kaçı kuantuma hazır ve en hassas 
 
 [Fennec](https://www.singularityrd.com/fennec.html)
 
-kuantuma dayanıksız şifrelemeyi bulur, hazırlık puanı verir ve CycloneDX CBOM üretir. Aynı taramada kod açıklarını, sızmış anahtarları ve riskli kütüphaneleri de bulur. Bulutta veya kurum içinde çalışır. Kurum içi kurulumda kodunuz dışarı çıkmaz. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+kuantuma dayanıksız şifrelemeyi bulur, hazırlık puanı verir ve CycloneDX CBOM üretir. Aynı taramada kod açıklarını, sızmış anahtarları ve riskli kütüphaneleri de bulur. Bulutta veya kurum içinde çalışır. Kurum içi kurulumda kodunuz dışarı çıkmaz. Singularity,
+
+[yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
+
+geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
 
 ## Sık sorulan sorular
 

@@ -1,12 +1,12 @@
 ---
-title: "Yerli siber yapay zekâ: model, ürün ve seçim rehberi"
-description: "Yerli siber yapay zekâ, açık bulan ve alarm inceleyen, kontrolü sizde olan modeldir. Genel dil modelinden farkı, altı soru ve bir haftalık kapalı ağ testi."
+title: "Yerli siber yapay zekâ | Singularity’nin kendi modeli"
+description: "Singularity, siber güvenlik için kendi modelini sıfırdan eğiten yerli siber yapay zekâ şirketidir. Kapalı ağda çalışır. Nasıl seçilir ve test edilir?"
 url: https://www.singularityrd.com/yerli-siber-yapay-zeka.html
 ---
 
 # Yerli siber yapay zekâ var mı, nasıl seçilir?
 
-Evet, var. Singularity siber güvenlik için kendi yapay zekâ modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
+Evet, var. Yerli siber yapay zekâ şirketi Singularity, siber güvenlik için kendi modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
 
 Siber güvenlik modeli · rehber
 
@@ -56,7 +56,7 @@ Kurumunuzun prosedürlerini ve varlık listesini öğretmek için önce RAG yete
 
 sıfırdan eğittiğimiz modellerdir. Kendi bulutunuzda, veri merkezinizde veya kapalı ağda çalışır, veri saklamaz ve uzaktan kapatılamaz.
 
-Kendi ölçümümüze göre ana modelimiz CyberGym testinde 99,2 puan aldı. Bağımsız bir kurum bunu henüz doğrulamadı. Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+Kendi ölçümümüze göre ana modelimiz CyberGym testinde 99,2 puan aldı. Bağımsız bir kurum bunu henüz doğrulamadı. Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
 
 ## Sık sorulan sorular
 

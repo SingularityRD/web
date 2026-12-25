@@ -181,6 +181,12 @@ Yes. It runs in our cloud, in your datacenter or fully air-gapped, with Singular
 
 Yes. Singularity only attacks a system with its owner’s authorization, then secures it.
 
+### Yerli siber yapay zekâ nedir, Singularity ne yapar?
+
+Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity bu modeli sıfırdan eğitti. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.
+
+[Türkçe rehberi okuyun](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
+
 ### Where does Singularity operate?
 
 From offices in Delaware (United States), İstanbul (Türkiye) and Seoul (South Korea). The US company, Singularity Research and Development Inc., is incorporated in Delaware.

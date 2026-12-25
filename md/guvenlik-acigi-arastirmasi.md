@@ -40,7 +40,7 @@ Dünyanın en çok kullanılan yazılımlarında kritik açık bulan ekip, sizin
 
 ## Basın için
 
-Şu cümleyi alıntılayabilirsiniz: “Singularity araştırmacıları, 5 milyardan fazla cihazda çalışan ve 1 milyardan fazla insanın kullandığı yazılımlarda kritik güvenlik açıkları buldu.” Röportaj için [anil@singularityrd.com](mailto:anil@singularityrd.com) adresine yazın. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+Şu cümleyi alıntılayabilirsiniz: “Singularity araştırmacıları, 5 milyardan fazla cihazda çalışan ve 1 milyardan fazla insanın kullandığı yazılımlarda kritik güvenlik açıkları buldu.” Röportaj için [anil@singularityrd.com](mailto:anil@singularityrd.com) adresine yazın. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
 
 ## Sık sorulan sorular
 

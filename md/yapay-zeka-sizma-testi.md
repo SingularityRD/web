@@ -66,7 +66,7 @@ Sohbet botları ve ajanlar yeni bir saldırı yüzeyidir. Klasik test çoğu zam
 
 Bulutta veya kendi Linux ya da Apple Silicon makinenizde çalışır. Kendi modelinizle, internete hiç bağlanmadan da kurulabilir. Kapsam dışındaki adresleri reddeder ve ekibiniz onaylamadan hiçbir kodu birleştirmez.
 
-Breakpoint, mevzuatın istediği yetkili sızma testinin yerine geçmez. O testi kısaltır ve iki test arasındaki süreyi kapatır. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Breakpoint, mevzuatın istediği yetkili sızma testinin yerine geçmez. O testi kısaltır ve iki test arasındaki süreyi kapatır. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

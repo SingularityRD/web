@@ -214,6 +214,8 @@ No. With AIDR, safe calls such as fixing code and running tests go straight thro
 
 Bans do not work: blocked employees carry on from their phones, and the risk goes out of sight. AIDR lets staff keep using ChatGPT, Gemini, Claude and Copilot while names, Turkish ID numbers, IBANs and keys are masked before they leave the browser.
 
+Read more: [What is AIDR?](https://www.singularityrd.com/what-is-aidr.html) · [AI security tools compared](https://www.singularityrd.com/ai-security.html) · [Türkçe rehber](https://www.singularityrd.com/yapay-zeka-guvenligi.html)
+
 ## Every feature of AIDR
 
 For your evaluation team: 48 capabilities in 8 groups.

@@ -51,7 +51,7 @@
       "dest": "/md/index.md"
     },
     {
-      "src": "^/(why-singularity|customer-success|blog-cybench|blog-runtime-security|blog-security-operations|blog-edr-telemetry-benchmark|autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|agentic-soc|secure-ai-coding-agents|yerli-agentic-soc|index)\\.html$",
+      "src": "^/(why-singularity|customer-success|blog-cybench|blog-runtime-security|blog-security-operations|blog-edr-telemetry-benchmark|autosecops|aidr|it-ops|breakpoint|fennec|sonar|robodr|foundation-models|agentic-soc|secure-ai-coding-agents|yerli-agentic-soc|what-is-aidr|sovereign-ai|ai-security|ai-penetration-testing|ot-security|robot-security|agentic-soc-tools|singularity-vs-sentinelone|yerli-yapay-zeka|yapay-zeka-guvenligi|yapay-zeka-sizma-testi|kod-guvenligi-taramasi|ot-guvenligi|robot-guvenligi|yapay-zeka-it-operasyonlari|index)\\.html$",
       "has": [
         {
           "type": "header",

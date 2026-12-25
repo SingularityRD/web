@@ -196,6 +196,8 @@ No. Sonar monitors, scores and alerts; it does not block traffic or close ports.
 
 A firewall sees traffic pass but keeps no record of which device sent which command. Sonar records every command down to its target address, flags devices missing from your inventory and stores raw packets, so you can prove what happened to an auditor, insurer or regulator.
 
+Read more: [OT security tools compared](https://www.singularityrd.com/ot-security.html) · [Türkçe rehber](https://www.singularityrd.com/ot-guvenligi.html)
+
 ## Every feature of Sonar
 
 For your evaluation team: 48 capabilities in 7 groups.

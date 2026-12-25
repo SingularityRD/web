@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is AIDR? AI detection and response explained</title>
+<meta name="description" content="AIDR stands for AI detection and response: security that watches AI agents, prompts and tools, and stops harm. How it differs from EDR, and how to choose one." />
+<link rel="canonical" href="https://www.singularityrd.com/what-is-aidr.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/what-is-aidr.html" />
+<meta property="og:title" content="What is AIDR? AI detection and response explained" />
+<meta property="og:description" content="AIDR stands for AI detection and response: security that watches AI agents, prompts and tools, and stops harm. How it differs from EDR, and how to choose one." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What is AIDR? AI detection and response explained" />
+<meta name="twitter:description" content="AIDR stands for AI detection and response: security that watches AI agents, prompts and tools, and stops harm. How it differs from EDR, and how to choose one." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/what-is-aidr.html#article",
+   "headline": "What is AIDR (AI detection and response)?",
+   "description": "AIDR stands for AI detection and response: security that watches AI agents, prompts and tools, and stops harm. How it differs from EDR, and how to choose one.",
+   "url": "https://www.singularityrd.com/what-is-aidr.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/what-is-aidr.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "AIDR",
+    "AI detection and response",
+    "AI agent runtime security"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is AIDR (AI detection and response)?",
+     "item": "https://www.singularityrd.com/what-is-aidr.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/what-is-aidr.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does AIDR stand for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "AI detection and response. It is a security category that protects AI agents, prompts, models and tools. Singularity AIDR is our product in that category."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is AIDR the same as EDR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. EDR protects laptops and servers by watching processes and files. AIDR protects AI agents by checking their prompts, tool calls and actions. They work side by side."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do we need AIDR if staff only use ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The risk there is data leaving. Singularity AIDR masks names, ID numbers, IBANs and keys in the browser before they reach the site."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is AIDR the same as AI agent runtime security?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "They overlap. Runtime security means controlling the agent while it runs, and that is the core of AIDR. AIDR also covers finding AI tools and keeping the record."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="aidr">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">What is AIDR?</span></nav>
+    <h1>What is AIDR (AI detection and response)?</h1>
+    <p class="lede">AIDR stands for AI detection and response. It watches the AI a company uses, spots attacks and mistakes, and stops the harmful step.</p>
+    <p class="meta">AI detection and response · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="What is AIDR?"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>EDR protects the computer. AIDR protects the AI working on it. The AI is what gets protected, not the thing doing the detecting.</p></aside>
+<div class="prose">
+<p>The name causes confusion. AIDR is not “detection powered by AI”. It is detection and response <em>for</em> AI: agents, prompts, models and the tools they call.</p>
+<h2>AIDR, EDR and XDR side by side</h2>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">EDR</th><th scope="col">XDR</th><th scope="col">AIDR</th></tr></thead><tbody><tr><td>Protects</td><td>Laptops and servers</td><td>Endpoint, network, identity and cloud together</td><td>AI agents, chat tools and MCP servers</td></tr><tr><td>Watches</td><td>Processes and files</td><td>Signals from many tools</td><td>Prompts, tool calls and actions</td></tr><tr><td>Typical catch</td><td>Malware</td><td>An attack crossing systems</td><td>A tricked agent about to delete a database</td></tr><tr><td>Blind spot</td><td>Why the agent did it</td><td>What the prompt said</td><td>Threats with no AI involved</td></tr></tbody></table></div>
+<p>You need AIDR next to EDR, not instead of it. When a coding agent runs a command, EDR sees an ordinary developer tool at work. Only AIDR knows that a hidden line in a web page asked for it.</p>
+<h2>What an AIDR should do</h2>
+<ol><li><strong>Find.</strong> List every agent, AI tool and MCP server in use.</li><li><strong>Watch.</strong> Read each action together with the reason behind it.</li><li><strong>Decide.</strong> Allow, block or ask a person, before the action runs.</li><li><strong>Mask.</strong> Keep personal data and keys out of public AI sites.</li><li><strong>Record.</strong> Keep proof that nobody can edit later.</li></ol>
+<h2>Detection alone is too late</h2>
+<p>An agent can delete a database in a second. An alert that arrives a minute later only explains the loss. So ask one question first: does it decide before the action runs, or after?</p>
+<h2>Questions to ask an AIDR vendor</h2>
+<ul><li>Which agents do you support today, and which are in preview?</li><li>Do you check actions, or only prompts?</li><li>Can a hijacked agent switch you off?</li><li>Who gives approval, and can the agent give it to itself?</li><li>Where are decisions made, and what leaves our network?</li><li>What happens to protection when the network is down?</li></ul>
+<h2>Singularity AIDR</h2>
+<a href="aidr.html">Singularity AIDR</a> decides on your own machine, before the action runs. It covers Claude Code, Codex, OpenCode, OpenClaw and MCP tools, with Cursor and VS Code Copilot in preview. Approval lives outside the agent, so a hijacked one cannot approve itself. It runs on your servers or air-gapped, and no data is sent to us. Singularity has offices in Delaware, İstanbul and Seoul.
+<p>Other companies use the word too, CrowdStrike among them. Compare products by what they check and where they run, not by the name.</p>
+<h2>Questions people ask</h2>
+<h3>What does AIDR stand for?</h3><p>AI detection and response. It is a security category that protects AI agents, prompts, models and tools. Singularity AIDR is our product in that category.</p>
+<h3>Is AIDR the same as EDR?</h3><p>No. EDR protects laptops and servers by watching processes and files. AIDR protects AI agents by checking their prompts, tool calls and actions. They work side by side.</p>
+<h3>Do we need AIDR if staff only use ChatGPT?</h3><p>The risk there is data leaving. Singularity AIDR masks names, ID numbers, IBANs and keys in the browser before they reach the site.</p>
+<h3>Is AIDR the same as AI agent runtime security?</h3><p>They overlap. Runtime security means controlling the agent while it runs, and that is the core of AIDR. AIDR also covers finding AI tools and keeping the record.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="aidr.html"><small>Product</small><h3>AIDR</h3><p>Every agent action, checked before it runs.</p></a></article><article><a href="blog-runtime-security.html"><small>Guide</small><h3>AI agent runtime security</h3><p>What to see, what to stop, whose identity it is.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="sovereign-ai.html">Sovereign AI</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

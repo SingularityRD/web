@@ -5,6 +5,7 @@
 Key facts:
 
 - Legal name: Singularity Research and Development Inc. Incorporated in Delaware, USA. Founded in 2024.
+- Offices: Delaware (United States), İstanbul (Türkiye) and Seoul (South Korea).
 - Sister companies: Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. in Türkiye, and Singularity Korea in South Korea.
 - Founder and CEO: Muhammet Anıl Yağız.
 - Hero line: "We break in first. So no one else can."
@@ -48,6 +49,21 @@ The model:
 - [What is an agentic SOC?](https://www.singularityrd.com/agentic-soc.html): Definition, how it works, SOAR and copilots compared, running it air-gapped, and ten questions for any vendor.
 - [Yerli agentic SOC nedir, nasıl seçilir? (Turkish)](https://www.singularityrd.com/yerli-agentic-soc.html): Agentic SOC guide for organizations in Türkiye: data and model control, KVKK, BDDK and Law No. 7545, running without internet, ten questions for any vendor.
 - [How to secure Claude Code, Codex and other AI coding agents](https://www.singularityrd.com/secure-ai-coding-agents.html): The real risks, five layers of control, why deny lists are not enough, and a checklist.
+- [Yerli yapay zekâ nedir, siber güvenlikte neden şart? (Turkish)](https://www.singularityrd.com/yerli-yapay-zeka.html): Yerli yapay zekâ, modelin nerede çalıştığını, verinin nereye gittiğini ve fişi kimin çekebileceğini sizin belirlediğiniz yapay zekâdır.
+- [Yapay zekâ güvenliği nedir, nasıl sağlanır? (Turkish)](https://www.singularityrd.com/yapay-zeka-guvenligi.html): Yapay zekâ güvenliği, kurumda kullanılan yapay zekâ araçlarını ve ajanlarını kandırılmaya, veri sızdırmaya ve zararlı iş yapmaya karşı korumaktır.
+- [Yapay zekâ ile sızma testi nedir, nasıl çalışır? (Turkish)](https://www.singularityrd.com/yapay-zeka-sizma-testi.html): Yapay zekâ ile sızma testi, yazılı izninizle sisteminize gerçek bir saldırgan gibi saldıran, bulduğu açığı kanıtlayan ve düzeltme öneren yapay zekâ testidir.
+- [Kod güvenliği taraması nedir, nasıl seçilir? (Turkish)](https://www.singularityrd.com/kod-guvenligi-taramasi.html): Kod güvenliği taraması, kaynak kodu çalıştırmadan okuyup güvenlik açıklarını, unutulan şifreleri ve riskli kütüphaneleri yayından önce bulan testtir.
+- [OT güvenliği nedir, üretimi durdurmadan nasıl sağlanır? (Turkish)](https://www.singularityrd.com/ot-guvenligi.html): OT güvenliği, makineleri çalıştıran PLC, SCADA ve endüstriyel ağları, üretimi durdurmadan siber saldırıya karşı korumaktır.
+- [Robot siber güvenliği nedir, robotlar nasıl korunur? (Turkish)](https://www.singularityrd.com/robot-guvenligi.html): Robot siber güvenliği, bir robotun yalnızca yetkili kişilerden emir almasını, ele geçirilirse güvenle durmasını ve olan biteni kanıtlamasını sağlamaktır.
+- [AIOps nedir, yapay zekâ BT arızasını nasıl çözer? (Turkish)](https://www.singularityrd.com/yapay-zeka-it-operasyonlari.html): AIOps, dağınık BT alarmlarını tek olayda toplayan, kök nedeni kanıtıyla bulan ve onayınızla düzelten yapay zekâ destekli BT operasyonudur.
+- [What is sovereign AI, and why does security need it?](https://www.singularityrd.com/sovereign-ai.html): Sovereign AI is artificial intelligence whose model, data and off switch stay under your own control.
+- [What is AI security, and which tools do it?](https://www.singularityrd.com/ai-security.html): AI security protects the AI tools and agents a company uses from being tricked, leaking data or doing harm.
+- [What is AI penetration testing, and which tool fits?](https://www.singularityrd.com/ai-penetration-testing.html): AI penetration testing is an AI that attacks your systems with your written permission, proves what it finds and suggests the fix.
+- [Agentic SOC tools compared: which one fits you?](https://www.singularityrd.com/agentic-soc-tools.html): Most agentic SOC tools do similar work. The real differences are which security stack they expect and where the AI runs.
+- [Singularity or SentinelOne Singularity? Two companies, one word](https://www.singularityrd.com/singularity-vs-sentinelone.html): Singularity is an independent cyber AI company. The Singularity Platform is a product line of SentinelOne. The two are not related.
+- [What is OT security, and how do you start safely?](https://www.singularityrd.com/ot-security.html): OT security protects the controllers, SCADA systems and networks that run machines, without stopping production.
+- [What is robot cybersecurity, and how do you protect a robot?](https://www.singularityrd.com/robot-security.html): Robot cybersecurity makes sure a robot takes orders only from the right people, stops safely if hijacked, and can prove what happened.
+- [What is AIDR (AI detection and response)?](https://www.singularityrd.com/what-is-aidr.html): AIDR stands for AI detection and response. It watches the AI a company uses, spots attacks and mistakes, and stops the harmful step.
 
 ## Research
 

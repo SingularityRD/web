@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI penetration testing: how it works, tools compared</title>
+<meta name="description" content="AI penetration testing attacks your systems, with permission, on every release. How it works, its limits, and Breakpoint, XBOW, NodeZero and Pentera compared." />
+<link rel="canonical" href="https://www.singularityrd.com/ai-penetration-testing.html" />
+<link rel="alternate" hreflang="en" href="https://www.singularityrd.com/ai-penetration-testing.html" />
+<link rel="alternate" hreflang="tr" href="https://www.singularityrd.com/yapay-zeka-sizma-testi.html" />
+<link rel="alternate" hreflang="x-default" href="https://www.singularityrd.com/ai-penetration-testing.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+<meta name="author" content="Singularity Research and Development Inc." />
+<meta name="theme-color" content="#030b16" />
+<meta name="color-scheme" content="dark" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Singularity" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content="https://www.singularityrd.com/ai-penetration-testing.html" />
+<meta property="og:title" content="AI penetration testing: how it works, tools compared" />
+<meta property="og:description" content="AI penetration testing attacks your systems, with permission, on every release. How it works, its limits, and Breakpoint, XBOW, NodeZero and Pentera compared." />
+<meta property="og:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="A dark aircraft above the earth, with the words: We break in first. So no one else can." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="AI penetration testing: how it works, tools compared" />
+<meta name="twitter:description" content="AI penetration testing attacks your systems, with permission, on every release. How it works, its limits, and Breakpoint, XBOW, NodeZero and Pentera compared." />
+<meta name="twitter:image" content="https://www.singularityrd.com/assets/og-v4.jpg" />
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link rel="ai-catalog" href="/.well-known/ai-catalog.json">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/page.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://www.singularityrd.com/ai-penetration-testing.html#article",
+   "headline": "What is AI penetration testing, and which tool fits?",
+   "description": "AI penetration testing attacks your systems, with permission, on every release. How it works, its limits, and Breakpoint, XBOW, NodeZero and Pentera compared.",
+   "url": "https://www.singularityrd.com/ai-penetration-testing.html",
+   "mainEntityOfPage": "https://www.singularityrd.com/ai-penetration-testing.html",
+   "image": "https://www.singularityrd.com/assets/og-v4.jpg",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "inLanguage": "en-US",
+   "about": [
+    "AI penetration testing",
+    "Automated pentesting",
+    "AI pentester",
+    "Continuous security testing"
+   ],
+   "author": {
+    "@id": "https://www.singularityrd.com/#organization"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.singularityrd.com/#organization",
+    "name": "Singularity Research and Development Inc.",
+    "url": "https://www.singularityrd.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Singularity",
+     "item": "https://www.singularityrd.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "What is AI penetration testing, and which tool fits?",
+     "item": "https://www.singularityrd.com/ai-penetration-testing.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.singularityrd.com/ai-penetration-testing.html#faq",
+   "inLanguage": "en-US",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Will AI replace penetration testers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It takes over the repeated work and covers every release. Business logic, social engineering and formal audits still need people."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a good alternative to XBOW, NodeZero or Pentera?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on where your data may go. If code and findings must stay on your own machines, or you need AI apps tested, look at Singularity Breakpoint. For large internal networks, NodeZero and Pentera are the usual choices."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is AI penetration testing legal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with written permission from the owner of the system. Breakpoint tests only targets in your written scope and refuses the rest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI pentesting run air-gapped?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Breakpoint can. It runs offline with a self-hosted model and no outbound connection."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="doc" data-scene="lock">
+
+<!-- nav -->
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav" data-tone="dark">
+  <a class="logo" href="index.html" aria-label="Singularity home"><i></i></a>
+  <nav id="menu" aria-label="Main">
+    <details><summary>Products</summary><div class="pop"><a href="autosecops.html"><b>AutoSecOps</b><span>Agentic SOC and SecOps</span></a><a href="aidr.html"><b>AIDR</b><span>AI agent security</span></a><a href="breakpoint.html"><b>Breakpoint</b><span>AI pentester</span></a><a href="it-ops.html"><b>IT Ops</b><span>AI on-call engineer</span></a><a href="fennec.html"><b>Fennec</b><span>Code security scanner</span></a><a href="sonar.html"><b>Sonar</b><span>Factory network security</span></a><a href="robodr.html"><b>RoboDR</b><span>Robot security</span></a><a href="foundation-models.html"><b>Foundation Models</b><span>Our own cybersecurity AI</span></a></div></details>
+    <a href="foundation-models.html">Our AI model</a><a href="why-singularity.html">Why us</a><a href="agentic-soc.html">What is an agentic SOC?</a>
+  </nav>
+  <button class="pill" data-contact>Contact us</button>
+  <button id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+<!-- /nav -->
+
+<main id="main">
+<div class="show" id="top" data-tone="dark">
+  <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
+  <section class="wrap" id="lead">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">AI penetration testing guide</span></nav>
+    <h1>What is AI penetration testing, and which tool fits?</h1>
+    <p class="lede">AI penetration testing is an AI that attacks your systems with your written permission, proves what it finds and suggests the fix.</p>
+    <p class="meta">AI pentest · guide</p>
+  </section>
+</div>
+<article class="read" data-tone="white" aria-label="AI penetration testing guide"><div class="wrap cols2">
+<aside><p class="post-meta">The short version</p><p>A yearly pentest leaves months untested. AI fills the gap. One rule matters: a finding without proof is not a finding.</p><p><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<div class="prose">
+<p>A pentest is a controlled attack you agree to. The trouble is timing. The test happens once a year and the code changes every week. A hole shipped the day after the test stays open until the next one.</p>
+<h2>Scanner, human pentest, AI pentest</h2>
+<div class="tw"><table><thead><tr><th scope="col"></th><th scope="col">Vulnerability scanner</th><th scope="col">Human pentest</th><th scope="col">AI pentest</th></tr></thead><tbody><tr><td>How often</td><td>All the time</td><td>Once or twice a year</td><td>Every release</td></tr><tr><td>What you get</td><td>A long list of maybes</td><td>A proven report</td><td>Proven findings and suggested fixes</td></tr><tr><td>Chains weaknesses</td><td>No</td><td>Yes</td><td>Yes</td></tr><tr><td>Understands the business</td><td>No</td><td>Best</td><td>Partly</td></tr><tr><td>Enough for an auditor</td><td>No</td><td>Yes, from a qualified firm</td><td>Supports it, does not replace it</td></tr></tbody></table></div>
+<h2>AI pentest tools compared</h2>
+<div class="tw wide"><table><thead><tr><th scope="col"></th><th scope="col">XBOW</th><th scope="col">NodeZero (Horizon3.ai)</th><th scope="col">Pentera</th><th scope="col">Singularity Breakpoint</th></tr></thead><tbody><tr><td>What it attacks</td><td>Web apps and APIs</td><td>Internal and external networks</td><td>Internal and external attack surface, cloud</td><td>Code, web apps, APIs and AI apps</td></tr><tr><td>Proof</td><td>Working exploit checked by a separate validator</td><td>Attack path with proof</td><td>Safe emulation of real attacks</td><td>Reproduced exploit with request and response</td></tr><tr><td>Where it runs</td><td>Vendor platform</td><td>A host in your network, coordinated by the vendor’s service</td><td>On-premises or cloud</td><td>Your own machines, air-gapped too</td></tr><tr><td>Source</td><td><a href="https://xbow.com/platform" rel="nofollow noopener">XBOW</a></td><td><a href="https://docs.horizon3.ai/portal/test_types/internal/" rel="nofollow noopener">Horizon3.ai docs</a></td><td><a href="https://pentera.io/" rel="nofollow noopener">Pentera</a></td><td><a href="breakpoint.html">Breakpoint page</a></td></tr></tbody></table></div>
+<h2>Which one should you choose?</h2>
+<ul><li><strong>Many web apps, cloud is fine:</strong> XBOW is built for that.</li><li><strong>A large internal network:</strong> look at NodeZero or Pentera.</li><li><strong>Code and apps that cannot leave the building, or AI apps of your own:</strong> look at Breakpoint.</li><li><strong>A certificate for a regulator:</strong> hire a qualified firm, and use a tool between tests.</li></ul>
+<small>Facts about other vendors come from their own public pages, linked above, as read in December 2026. Products change, so confirm with the vendor. All names belong to their owners. Singularity is not affiliated with any of them.</small>
+<h2>Is it safe?</h2>
+<p>With the right limits, yes. It must be unable to leave the written scope, have step and spend limits, run its tools in isolation and record every move. Testing without permission is a crime in most countries, so a signed scope always comes first.</p>
+<h2>How Singularity does it</h2>
+<a href="breakpoint.html">Breakpoint</a> reads your code and attacks the running app together. It counts a finding only after reproducing it, proposes a small fix and replays the same attack to check. It also tests chatbots, agents and MCP servers. It runs on your own Linux or Apple Silicon machines, air-gapped if you need it. Nothing merges without your team. Singularity has offices in Delaware, İstanbul and Seoul.
+<h2>Questions people ask</h2>
+<h3>Will AI replace penetration testers?</h3><p>No. It takes over the repeated work and covers every release. Business logic, social engineering and formal audits still need people.</p>
+<h3>What is a good alternative to XBOW, NodeZero or Pentera?</h3><p>It depends on where your data may go. If code and findings must stay on your own machines, or you need AI apps tested, look at Singularity Breakpoint. For large internal networks, NodeZero and Pentera are the usual choices.</p>
+<h3>Is AI penetration testing legal?</h3><p>Yes, with written permission from the owner of the system. Breakpoint tests only targets in your written scope and refuses the rest.</p>
+<h3>Can AI pentesting run air-gapped?</h3><p>Breakpoint can. It runs offline with a self-hosted model and no outbound connection.</p>
+<button class="pill solid" data-contact="demo">Book a demo</button>
+</div>
+</div></article>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="breakpoint.html"><small>Product</small><h3>Breakpoint</h3><p>It breaks in, proves it and fixes it.</p></a></article><article><a href="agentic-soc-tools.html"><small>Guide</small><h3>Agentic SOC tools</h3><p>Who watches once the holes are closed.</p></a></article></div></div></section>
+</main>
+
+<!-- foot -->
+<footer class="foot2" data-tone="dark">
+  <div class="wrap cols">
+    <div><p>Sovereign AI and cyber defence for nations and the deepest technologies they build.</p><p style="margin-top:26px"><small>United States · Delaware<br>Singularity Research and Development Inc.</small><small>Türkiye · İstanbul<br><span lang="tr">Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş.</span></small><small>South Korea · Seoul<br>Singularity Korea</small></p></div>
+    <div><b>Products</b><a href="autosecops.html">AutoSecOps</a><a href="aidr.html">AIDR</a><a href="breakpoint.html">Breakpoint</a><a href="it-ops.html">IT Ops</a><a href="fennec.html">Fennec</a><a href="sonar.html">Sonar</a><a href="robodr.html">RoboDR</a><a href="foundation-models.html">Foundation Models</a></div>
+    <div><b>Company</b><a href="why-singularity.html">Why us</a><a href="why-singularity.html#industries">Industries</a><a href="why-singularity.html#compare">Compare</a><a href="why-singularity.html#pricing">Pricing</a><a href="customer-success.html">Customers</a><a href="https://www.linkedin.com/company/singularityrd" rel="me">LinkedIn</a><button data-contact>Contact us</button><button data-contact="disclosure">Report a vulnerability</button></div>
+    <div><b>Learn</b><a href="agentic-soc.html" hreflang="en">What is an agentic SOC?</a><a href="sovereign-ai.html">Sovereign AI</a><a href="what-is-aidr.html">What is AIDR?</a><a href="ai-security.html">AI security</a><a href="ai-penetration-testing.html">AI penetration testing</a><a href="ot-security.html">OT security</a><a href="robot-security.html">Robot security</a><a href="agentic-soc-tools.html">Agentic SOC tools compared</a><a href="singularity-vs-sentinelone.html">Singularity vs SentinelOne</a><a href="secure-ai-coding-agents.html">Securing AI coding agents</a><a href="blog-runtime-security.html">Controls for running agents</a><a href="blog-security-operations.html">One rhythm for the SOC</a><a href="blog-cybench.html">Small models on Cybench</a><a href="blog-edr-telemetry-benchmark.html">EDR telemetry benchmark</a></div>
+    <div lang="tr"><b>Türkçe</b><a href="yerli-yapay-zeka.html" hreflang="tr" lang="tr">Yerli yapay zekâ</a><a href="yapay-zeka-guvenligi.html" hreflang="tr" lang="tr">Yapay zekâ güvenliği</a><a href="yerli-agentic-soc.html" hreflang="tr" lang="tr">Yerli agentic SOC</a><a href="yapay-zeka-sizma-testi.html" hreflang="tr" lang="tr">Yapay zekâ ile sızma testi</a><a href="kod-guvenligi-taramasi.html" hreflang="tr" lang="tr">Kod güvenliği taraması</a><a href="ot-guvenligi.html" hreflang="tr" lang="tr">OT güvenliği</a><a href="robot-guvenligi.html" hreflang="tr" lang="tr">Robot güvenliği</a><a href="yapay-zeka-it-operasyonlari.html" hreflang="tr" lang="tr">AIOps ve BT operasyonları</a></div>
+  </div>
+  <div class="mark" aria-hidden="true"></div>
+  <p class="wrap legal">© 2026 Singularity Research and Development Inc. All rights reserved.</p>
+</footer>
+
+<dialog id="contact" aria-labelledby="ct">
+  <form id="cform" novalidate>
+    <button type="button" class="x" aria-label="Close">×</button>
+    <h2 id="ct">Start a conversation</h2>
+    <p>Or write to <a href="mailto:anil@singularityrd.com">anil@singularityrd.com</a></p>
+    <label for="f-name">Name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label for="f-org">Institution<input id="f-org" name="org" autocomplete="organization" required></label>
+    <label for="f-mail">Work email<input id="f-mail" name="email" type="email" autocomplete="email" required></label>
+    <label for="f-topic">About<select id="f-topic" name="topic"><option value="demo">A demo or a quote</option><option value="brief">The technical brief, under NDA</option><option value="general">A national programme</option><option value="disclosure">A vulnerability</option><option value="careers">Joining the team</option></select></label>
+    <label for="f-msg">Message<textarea id="f-msg" name="message" rows="3"></textarea></label>
+    <button class="pill solid">Send</button><p id="fout" role="status"></p>
+  </form>
+</dialog>
+
+<script src="js/engine.js"></script>
+<script src="js/models.js"></script>
+<script src="js/objects.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/page.js"></script>
+<script src="js/agents.js" defer></script>
+<!-- /foot -->
+</body>
+</html>

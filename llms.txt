@@ -10,6 +10,7 @@ Key facts:
 - Founder and CEO: Muhammet Anıl Yağız.
 - Hero line: "We break in first. So no one else can."
 - Categories: agentic SOC and agentic SecOps (AutoSecOps), AI agent security (AIDR), AI pentesting (Breakpoint), sovereign and air-gapped AI (Singularity Foundation Models).
+- In Turkish: Singularity, siber güvenlik için kendi modelini sıfırdan eğiten yerli siber yapay zekâ şirketidir.
 - Every product runs in the cloud or on-premises.
 - Singularity does both security for AI (AIDR, Breakpoint) and security with AI (AutoSecOps, IT Ops, Breakpoint).
 - All offensive work is done with the owner's authorization.

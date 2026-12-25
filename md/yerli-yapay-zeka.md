@@ -62,7 +62,7 @@ sıfırdan eğittiğimiz yapay zekâ modelleridir. Başka bir şirketin servisin
 
 Kendi ölçümümüze göre ana modelimiz siber güvenlik testi CyberGym’de 99,2 puan aldı. Bu, Temmuz 2026 itibarıyla GPT-5.6 Sol, GPT-5.5-Cyber ve Claude Mythos 5 için yayımlanan sonuçların üzerindedir. Bağımsız bir kurum bu ölçümü henüz doğrulamadı. Genel zekâda ise en üstte değiliz, gücümüz siber güvenlikte.
 
-Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

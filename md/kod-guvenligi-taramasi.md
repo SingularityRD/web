@@ -50,7 +50,7 @@ Kod yazan yapay zekâ araçları hızlıdır, ama eski ve hatalı örnekleri de 
 
 kodu, sırları, bağımlılıkları, yapılandırmayı ve kuantuma dayanıksız şifrelemeyi tek seferde, saniyeler içinde tarar. Komut satırında, VS Code’da, pull request’lerde ve her CI hattında çalışır. Kuantum hazırlık puanı ve CycloneDX biçiminde kripto envanteri verir.
 
-Bulutta veya kurum içinde çalışır. Kurum içi kurulumda kodunuz makinenizden çıkmaz. Kod, sır ve kripto taraması tamamen internetsiz çalışır. Yalnızca bağımlılık kontrolü, herkese açık OSV açık veritabanına bakar. Bazı kurallar tahmine dayanır, bu yüzden sıfır yanlış alarm sözü vermeyiz. Doğruluğu denemede sizin kodunuzda ölçeriz. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Bulutta veya kurum içinde çalışır. Kurum içi kurulumda kodunuz makinenizden çıkmaz. Kod, sır ve kripto taraması tamamen internetsiz çalışır. Yalnızca bağımlılık kontrolü, herkese açık OSV açık veritabanına bakar. Bazı kurallar tahmine dayanır, bu yüzden sıfır yanlış alarm sözü vermeyiz. Doğruluğu denemede sizin kodunuzda ölçeriz. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

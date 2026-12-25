@@ -74,7 +74,11 @@ bulutta, kendi sunucunuzda veya tamamen kapalı ağda çalışır. 2.000’den f
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
-gibi yerel bir modelle log ve yazışma ağınızdan çıkmaz. KVKK, BDDK ve 7545 sayılı Kanun çalışmalarınız için denetime hazır kayıt tutar. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+gibi yerel bir modelle log ve yazışma ağınızdan çıkmaz. KVKK, BDDK ve 7545 sayılı Kanun çalışmalarınız için denetime hazır kayıt tutar. Singularity,
+
+[yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
+
+geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
 
 ## Sık sorulan sorular
 

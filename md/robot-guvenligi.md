@@ -58,7 +58,7 @@ motora giden her komutu okur, geçirir, sınırlar veya reddeder. Yabancı bir g
 
 Tehlikeli komutları kurallar otomatik sınırlar. Robotu duraklatmak, güvenli duruma almak veya geri almak ise iki kişinin onayını ister. Her olay, sonradan değiştirilemeyen bir kara kutuya yazılır.
 
-Güvenlik merkezi bulutta veya kendi sunucunuzda çalışır. RoboDR emniyet sertifikalı bir bileşen değildir. Robotun kendi emniyet sistemini tamamlar, yerine geçmez. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
+Güvenlik merkezi bulutta veya kendi sunucunuzda çalışır. RoboDR emniyet sertifikalı bir bileşen değildir. Robotun kendi emniyet sistemini tamamlar, yerine geçmez. Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
 ## Sık sorulan sorular
 

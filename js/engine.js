@@ -249,17 +249,18 @@ const BLIT = `#version 300 es
 precision highp float; uniform sampler2D s; uniform vec2 px; out vec4 o; void main(){ o=texture(s,gl_FragCoord.xy*px); }`;
 const FILM = `#version 300 es
 precision highp float; uniform sampler2D s,b; uniform vec2 px; uniform float t,cs,expo,flash,dots,bloom; uniform vec3 cI; out vec4 o;
-float h(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
+float rnd(uvec3 v){ v=v*1664525u+1013904223u; v.x+=v.y*v.z; v.y+=v.z*v.x; v.z+=v.x*v.y; v^=v>>16u; v.x+=v.y*v.z; v.y+=v.z*v.x; return float((v.x^v.y)>>8u)/16777216.; }
 void main(){
   vec2 u=gl_FragCoord.xy*px, d=(u-.5); float r2=dot(d,d); vec2 ab=d*r2*.009;
   vec3 c=vec3(texture(s,u+ab).r,texture(s,u).g,texture(s,u-ab).b)+texture(b,u).rgb*bloom;
   c*=expo*(1.-r2*.55); c+=flash*(cI*1.6+.25);
   c=(c*(2.51*c+.03))/(c*(2.43*c+.59)+.14); c=pow(clamp(c,0.,1.),vec3(1./2.2));
-  float L=max(c.r,max(c.g,c.b)); vec2 q=floor(gl_FragCoord.xy/cs);
-  float n=h(q+17.*floor(t*2.5+h(q)*9.));
-  float g=step(n,L*L*.9+L*.12); vec3 tint=c/max(L,.03);
-  c=mix(c, tint*g*mix(.62,1.,L)+c*.35*(1.-g), dots*(1.-smoothstep(.8,1.,L)*.7));
-  o=vec4(c+(h(gl_FragCoord.xy+t)-.5)/180.,1.);
+  /* film: deeper shadows and a fine, soft grain. Both change smoothly with brightness, so a glow never shows an edge */
+  float L=max(c.r,max(c.g,c.b)), P=clamp(L*L*.9+L*.12,0.,1.); vec3 tint=c/max(L,.03);
+  c=mix(c, tint*P*mix(.62,1.,L)+c*.35*(1.-P), dots*(1.-smoothstep(.6,1.,L)*.7));
+  uvec2 q=uvec2(gl_FragCoord.xy/cs); uint f=uint(t*12.);
+  c*=1.+(rnd(uvec3(q,f))+rnd(uvec3(q,f+7919u))-1.)*.16*dots*(1.-L*.6);
+  o=vec4(c+(rnd(uvec3(gl_FragCoord.xy,f+31u))-.5)/128.,1.);
 }`;
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;

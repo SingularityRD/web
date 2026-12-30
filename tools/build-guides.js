@@ -14,6 +14,7 @@ const GROUPS = [
   { en: 'ai-penetration-testing', tr: 'yapay-zeka-sizma-testi', ko: 'ko-ai-pentest' }, { en: 'crypto-inventory-cbom', tr: 'kriptografik-envanter', ko: 'ko-crypto-inventory' },
   { en: 'ot-security', tr: 'ot-guvenligi', ko: 'ko-ot-security' }, { en: 'robot-security', tr: 'robot-guvenligi', ko: 'ko-robot-security' },
   { en: 'security-for-ai-and-with-ai', tr: 'yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik', ko: 'ko-ai-security' }, { tr: 'yapay-zeka-it-operasyonlari', ko: 'ko-aiops' },
+  { en: 'blog-singularity-frontier', tr: 'blog-singularity-frontier-tr' },
   { en: 'vulnerability-research', tr: 'guvenlik-acigi-arastirmasi' }];
 const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };
 const cell = (c, i, t) => t ? `<th scope="col">${c}</th>` : `<td>${c}</td>`;
@@ -27,8 +28,8 @@ for (const g of guides) {
   const feed = g.lang === 'ko' ? `<link rel="alternate" type="application/rss+xml" title="싱귤래리티 코리아" href="${SITE}/rss.xml" />\n` : '';
   const org = { '@type': 'Organization', '@id': SITE + '/#organization', name: 'Singularity Research and Development Inc.', url: SITE + '/' }, L = { tr: 'tr-TR', ko: 'ko-KR', en: 'en-US' }[g.lang];
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'TechArticle', '@id': url + '#article', headline: g.h1, description: g.description, url, mainEntityOfPage: url, image: SITE + '/assets/og-v4.jpg', datePublished: g.date, dateModified: g.updated || g.date, inLanguage: L, about: g.about, author: { '@id': SITE + '/#organization' }, publisher: org },
-    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Singularity', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: g.h1, item: url }] },
+    { '@type': g.type || 'TechArticle', '@id': url + '#article', headline: g.h1, description: g.description, url, mainEntityOfPage: url, image: SITE + '/assets/og-v4.jpg', datePublished: g.date, dateModified: g.updated || g.date, inLanguage: L, about: g.about, author: { '@id': SITE + '/#organization' }, publisher: org },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Singularity', item: SITE + '/' }, ...(g.parent ? [{ '@type': 'ListItem', position: 2, name: g.parent[1], item: `${SITE}/${g.parent[0]}` }] : []), { '@type': 'ListItem', position: g.parent ? 3 : 2, name: g.h1, item: url }] },
     { '@type': 'FAQPage', '@id': url + '#faq', inLanguage: L, mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
   const html = `<!doctype html>
 <html lang="${g.lang}">
@@ -46,10 +47,10 @@ ${nav(g.file + '.html', g.lang)}
 <div class="show" id="top" data-tone="dark">
   <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
   <section class="wrap" id="lead">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><span aria-current="page">${esc(g.crumb)}</span></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i>${g.parent ? `<a href="${g.parent[0]}">${g.parent[1]}</a><i>/</i>` : ''}<span aria-current="page">${esc(g.crumb)}</span></nav>
     <h1>${esc(g.h1)}</h1>
     <p class="lede">${esc(g.lede)}</p>
-    <p class="meta">${esc(g.kicker)} · ${w.g}</p>
+    <p class="meta">${g.meta ? esc(g.meta) : `${esc(g.kicker)} · ${w.g}`}</p>
   </section>
 </div>
 <article class="read" data-tone="white" aria-label="${esc(g.crumb)}"><div class="wrap cols2">

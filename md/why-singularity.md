@@ -77,6 +77,18 @@ Paid closed models, each at medium reasoning effort: Artificial Analysis Intelli
 
 ## Read the research.
 
+Model release
+
+### Introducing Singularity Frontier
+
+Thirteen tests, every score published, the weak ones too.
+
+Research
+
+### Critical flaws in software a billion people use
+
+What we found, and how we report it.
+
 Benchmark
 
 ### Small models reach the Cybench frontier

@@ -1,38 +1,89 @@
 ---
-title: "Introducing Singularity Frontier | Model release"
-description: "Singularity Frontier is our most capable model. See its results on 16 tests of security, reasoning, coding and Turkish, with 95% intervals and limits."
+title: "Singularity Frontier: the brain of the AI SOC"
+description: "Singularity Frontier is the model behind AutoSecOps. In one day it found flaws in software on hundreds of millions of devices. See what it does in a SOC."
 url: https://www.singularityrd.com/blog-singularity-frontier.html
 ---
 
-# Introducing Singularity Frontier
+# The brain of the AI SOC
 
-Our most capable model yet. It reasons, writes code and works in Turkish and English, and it can run inside your own building.
+Meet Singularity Frontier. In a single day it found vulnerabilities in software that runs on hundreds of millions of devices. Now it works the night shift in your SOC.
 
 Singularity Research Team · December 30, 2026 · Model release
 
 The short version
 
-Sixteen tests, three runs each. We publish every score we measured, the weak ones too, with its margin of error.
+The model behind AutoSecOps. It investigates every alert, shows its evidence and asks before the big steps.
 
 [Türkçe oku](https://www.singularityrd.com/blog-singularity-frontier-tr.html)
 
-Today we are introducing Singularity Frontier, the newest member of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html). It is one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html). We built it for organizations that need a strong model and cannot send their data to someone else’s cloud.
+We gave it one day. By the end of it, Singularity Frontier had found vulnerabilities in software that runs on hundreds of millions of devices.
 
-Security work needs more than security knowledge. An analyst reads long reports, follows strict instructions, writes code, does arithmetic and explains the result to people who are not engineers. So we tested the whole range, not only the part we are known for.
+Attackers will soon have models that can do the same. Some already do. The question is who gets there first, and what is awake on your side when they arrive.
 
-## Results
+Attackers do not sleep. Now your defense does not either.
+
+Today we are introducing Singularity Frontier, the newest of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) and one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html). We designed it for the AI SOC, the security operations center where AI agents do the investigating and people make the decisions. It is the brain of [AutoSecOps](https://www.singularityrd.com/autosecops.html).
+
+## Saturday, 03:12
+
+Someone at a bank clicks a link in an email and types a password into a fake page. The alert goes off. In most companies, nobody will look at it before Monday.
+
+1. **It reads.** The email, the link, the sender, the last sign-ins. In Turkish or in English.
+2. **It asks the next question.** Who else received this? Did anyone else type a password? Is that account doing something new?
+3. **It proves it.** Each conclusion comes with the evidence next to it, so your analyst can check it in a minute.
+4. **It acts, inside your rules.** The email leaves every inbox. Suspending an account waits for a person to say yes.
+5. **It writes the story.** By morning there is one case, start to finish, instead of five tools and a guess.
+
+## What it does in a SOC
+
+- **Alert triage.** It opens every alert, not only the ones someone has time for, and separates the noise from the attack.
+- **Phishing.** It follows the link, finds everyone who got the email and prepares the clean-up.
+- **Stolen accounts.** It connects a strange sign-in to the email that caused it.
+- **Suspicious files and scripts.** It reads the code and says in plain words what it would do.
+- **Investigation.** It gathers the evidence across your tools and puts events in order.
+- **Reports and handover.** It writes the case for the next shift, and a short version for management.
+
+## Why this model fits the job
+
+A SOC does not need a model that chats well. It needs one that follows the playbook, reads code, reasons in steps and understands the language your people write in. So that is what we measured.
+
+| In the SOC | What we tested | Score |
+| --- | --- | --- |
+| Follow the playbook exactly | IFEval, strict | 98.5 |
+| Read an incident | Cyberbench | 100.0 |
+| Take a program apart | BinaryAudit | 100.0 |
+| Write a script that works | HumanEval | 97.0 |
+| Reason step by step | MATH-500 | 98.0 |
+| Resist a false claim | TruthfulQA, mc1 | 96.8 |
+| Understand a Turkish email | Belebele, Turkish | 89.1 |
+
+The two security sets are small, so read them as a good sign, not a final answer.
+
+## Next to the best closed and open models
+
+We set our scores beside the highest published ones we found for each test, one closed model and one open-weight model.
+
+| Test | Closed model | Open model | Singularity Frontier |
+| --- | --- | --- | --- |
+| IFEval | GPT-5: 95.4 | LFM3-1.7B: 96.7 | 98.5 |
+| HumanEval | Claude Mythos 5: 98.8 | DeepSeek V4 Pro: 97.8 | 97.0 |
+| AIME | GPT-5.2: 99.0 | GLM-4.7: 95.0 | 93.3 |
+| MMLU-Pro, English | Gemini 3 Pro: 90.0 | Intern-S2-397B: 89.8 | 82.7 |
+| GPQA Diamond | GPT-6.2 Astra: 96.8 | Kimi K3.1 Pro: 94.2 | 79.8 |
+
+It leads on following instructions, stays close on code and is behind on general knowledge and graduate science. For a SOC, we care most about the first part: a model that does exactly what the playbook says, inside your building.
+
+Singularity: our own measurement. Others: published by third parties, read in December 2026 (llm-stats, GenAIList, presenc.ai, Artificial Analysis, llmlearner, benchleader). Test conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only. For some tests, newer models have no published score.
+
+## You keep the switch
+
+Singularity Frontier runs in the cloud, on your own servers or in a network with no internet connection. On your own servers, your logs and files stay inside, and nobody can switch the model off from outside. Every step is recorded. People make the decisions that matter.
+
+## All the results
 
 Dot: percent correct, average of three runs. Line: 95% confidence interval. The axis starts at 50.
 
-## What stands out
-
-- **It follows instructions.** 98.5 on the strict version of IFEval, where an answer counts only if every rule in the request is met.
-- **It reasons through mathematics.** 98.0 on MATH-500 and 93.3 on the AIME 2024 and 2025 competition problems.
-- **It writes working code.** 97.0 on HumanEval.
-- **Its expert knowledge holds in Turkish.** 82.0 on MMLU-Pro in Turkish, against 82.7 in English. The difference is well inside the margin of error.
-- **It is strong in security.** It solved every task we ran in Cyberbench, BinaryAudit and a 9-task subset of CyberGym level 1. These are small sets, so read them as a good sign, not a final answer.
-
-## Every number
+See all sixteen tests as a table
 
 | Benchmark | What it tests | 95% interval | Score |
 | --- | --- | --- | --- |
@@ -55,32 +106,34 @@ Dot: percent correct, average of three runs. Line: 95% confidence interval. The 
 
 ## How we measured
 
-- Each score is the average of three runs.
-- The interval shows how far the true score could be, given the number of questions. We used the 95% Wilson interval.
+- Each score is the average of three runs. The interval is the 95% Wilson interval.
 - IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions. CyberGym level 1 was run on only 9 tasks, so it is not the full CyberGym score.
 - These are our own measurements. No independent lab has verified them yet.
-- We show no other company’s scores here, because we did not run their models under the same conditions.
+- The device count is our own figure for how widely the software is used. It does not mean those devices were attacked. Our [research page](https://www.singularityrd.com/vulnerability-research.html) explains how we report what we find.
 
 ## Where it falls short
 
-- **English reading.** 73.2 on Belebele in English, below its own 89.1 in Turkish. This is its lowest score.
-- **Turkish law.** 77.3 on TRLawBench. It can help a lawyer search and draft. It cannot replace one.
-- **Expert knowledge.** About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. Check facts that matter.
-- **Public tests.** Questions that are open to everyone can end up in training data, for any model. Your own test on your own work tells you more.
+- **English reading.** 73.2 on Belebele in English, its lowest score.
+- **Turkish law.** 77.3 on TRLawBench. It helps a lawyer. It cannot replace one.
+- **Expert knowledge.** About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. This is why it shows its evidence and why a person approves the big steps.
 
-## Built to stay with you
+## Give it your worst night
 
-Singularity Frontier runs in the cloud, on your own servers or in a network with no internet connection. On your own servers, prompts and files stay inside, and nobody can switch the model off from outside. Important decisions stay with your people.
-
-## Try it on your own work
-
-Bring us ten tasks you already know the answers to. We will run them with you and look at the results together, the wrong ones included. Singularity works from offices in Delaware, İstanbul and Seoul.
+Bring us the alerts from your hardest shift, the ones you already know the answers to. We will run them with you and look at every verdict together, the wrong ones included. Singularity works from offices in Delaware, İstanbul and Seoul.
 
 ## Questions people ask
 
 ### What is Singularity Frontier?
 
-It is the most capable general model in the Singularity Foundation Models family. It handles reasoning, code, documents and security analysis in Turkish and English.
+It is the AI model behind AutoSecOps, Singularity’s agentic SOC. It investigates alerts, reads code and documents, and writes reports in Turkish and English.
+
+### What is an AI SOC?
+
+It is a security operations center where AI agents investigate the alerts and people approve the important steps. It is also called an agentic SOC.
+
+### Does it replace SOC analysts?
+
+No. It takes the repetitive work and prepares the evidence. People decide on the big steps.
 
 ### Can Singularity Frontier run on our own servers?
 
@@ -98,12 +151,12 @@ Use the contact button on this page. We start with a test on your own tasks.
 
 Product
 
-### Foundation Models
+### AutoSecOps
 
-The whole family and where it runs.
+The agentic SOC that runs on this model.
 
 Guide
 
-### Cybersecurity AI models
+### What is an agentic SOC?
 
-How to choose and test one yourself.
+How it works and how to choose one.

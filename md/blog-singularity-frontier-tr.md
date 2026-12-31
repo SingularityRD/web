@@ -1,20 +1,26 @@
 ---
-title: "Singularity Frontier: Türkiye’nin ilk sınır model denemesi"
-description: "Türkiye’nin yapay zekâsı Singularity Frontier ile tanışın. Güvenlik, matematik, kodlama ve Türkçe alanlarında 16 testin sonuçları, hata payları ve sınırları."
+title: "AI SOC’un beyni: Singularity Frontier"
+description: "AutoSecOps’un modeli Singularity Frontier, bir günde yüz milyonlarca cihazda kullanılan yazılımlarda açıklar buldu. AI SOC’ta ne yaptığını görün."
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
-# Singularity Frontier’ı tanıtıyoruz
+# AI SOC’un beyni
 
-Bugüne kadarki en yetenekli modelimiz. Akıl yürütür, kod yazar, Türkçe ve İngilizce çalışır. Kendi binanızın içinde de çalışabilir.
+Singularity Frontier ile tanışın. Yalnızca bir günde, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları buldu. Şimdi SOC’unuzda gece nöbetinde.
 
 Singularity Araştırma Ekibi · 30 Aralık 2026 · Model duyurusu
 
 Kısaca
 
-On altı test, her biri üç kez. Ölçtüğümüz her puanı, zayıf olanları da, hata payıyla yayımlıyoruz.
+AutoSecOps’un arkasındaki model. Her alarmı inceler, kanıtını gösterir, büyük adımlardan önce size sorar.
 
 [Read in English](https://www.singularityrd.com/blog-singularity-frontier.html)
+
+Ona bir gün verdik. Gün bittiğinde Singularity Frontier, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları bulmuştu.
+
+Saldırganların elinde de aynısını yapabilen modeller olacak. Bir kısmında şimdiden var. Asıl soru, önce kimin bulacağı ve onlar geldiğinde sizin tarafta kimin uyanık olduğu.
+
+Saldırgan uyumuyor. Artık savunmanız da uyumuyor.
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
@@ -22,23 +28,72 @@ ailesinin en yeni üyesi Singularity Frontier’ı tanıtıyoruz. Ona
 
 [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html)
 
-diyoruz: Türkçe çalışır, Türkçe testlerle ölçülür ve kontrolü sizde kalır. Bildiğimiz kadarıyla Türkiye’nin ilk sınır (frontier) model denemesidir. Onu, güçlü bir modele ihtiyacı olan ama verisini başkasının bulutuna gönderemeyen kurumlar için geliştirdik.
+diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi. Onu AI SOC için tasarladık: araştırmayı yapay zekâ ajanlarının yaptığı, kararı insanın verdiği güvenlik merkezi için.
 
-Güvenlik işi yalnızca güvenlik bilgisi istemez. Bir analist uzun raporlar okur, talimatlara harfiyen uyar, kod yazar, hesap yapar ve sonucu mühendis olmayan birine anlatır. Bu yüzden yalnızca bilindiğimiz alanı değil, hepsini ölçtük.
+[AutoSecOps](https://www.singularityrd.com/autosecops.html)
 
-## Sonuçlar
+’un beyni bu model.
+
+## Cumartesi, 03.12
+
+Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını sahte bir sayfaya yazıyor. Alarm çalıyor. Çoğu şirkette pazartesiden önce kimse bakmayacak.
+
+1. **Okuyor.** E-postayı, bağlantıyı, göndereni ve son girişleri. Türkçe de olsa İngilizce de.
+2. **Sıradaki soruyu soruyor.** Bu e-posta başka kime geldi? Parolasını yazan başka biri var mı? Bu hesap alışılmadık bir şey yapıyor mu?
+3. **Kanıtlıyor.** Her sonucun yanında kanıtı duruyor. Analistiniz bir dakikada kontrol ediyor.
+4. **Kurallarınızın içinde harekete geçiyor.** E-posta bütün kutulardan kalkıyor. Hesabı askıya almak için bir insanın “evet” demesini bekliyor.
+5. **Hikâyeyi yazıyor.** Sabah beş ayrı araç ve bir tahmin yerine, baştan sona tek bir vaka var.
+
+## AI SOC’ta ne iş yapar?
+
+- **Alarm inceleme.** Yalnızca vakit kalanları değil, her alarmı açar. Gürültüyü saldırıdan ayırır.
+- **Oltalama (phishing).** Bağlantıyı takip eder, e-postayı alan herkesi bulur, temizliği hazırlar.
+- **Çalınan hesaplar.** Garip bir girişi, ona yol açan e-postaya bağlar.
+- **Şüpheli dosya ve betikler.** Kodu okur ve ne yapacağını sade bir dille anlatır.
+- **Olay araştırma.** Araçlarınızdaki kanıtları toplar ve olayları sıraya koyar.
+- **Rapor ve nöbet devri.** Vakayı sonraki ekip için yazar, yönetim için de kısa bir özet çıkarır.
+
+## Bu işe neden uygun?
+
+SOC’un güzel sohbet eden bir modele ihtiyacı yok. Kurala harfiyen uyan, kod okuyan, adım adım düşünen ve ekibinizin yazdığı dili anlayan bir modele ihtiyacı var. Biz de bunları ölçtük.
+
+| SOC’taki iş | Neyle ölçtük | Puan |
+| --- | --- | --- |
+| Kurala harfiyen uymak | IFEval, katı | 98,5 |
+| Bir olayı okumak | Cyberbench | 100,0 |
+| Bir programın içini açmak | BinaryAudit | 100,0 |
+| Çalışan betik yazmak | HumanEval | 97,0 |
+| Adım adım düşünmek | MATH-500 | 98,0 |
+| Yanlış bilgiye kanmamak | TruthfulQA, mc1 | 96,8 |
+| Türkçe e-postayı anlamak | Belebele, Türkçe | 89,1 |
+
+İki siber güvenlik testi küçük kümelerdir. Kesin sonuç değil, iyi bir işaret olarak okuyun.
+
+## En iyi kapalı ve açık modellerin yanında
+
+Puanlarımızı, her test için bulduğumuz en yüksek yayımlanmış puanların yanına koyduk: bir kapalı model, bir açık model.
+
+| Test | Kapalı model | Açık model | Singularity Frontier |
+| --- | --- | --- | --- |
+| IFEval | GPT-5: 95,4 | LFM3-1.7B: 96,7 | 98,5 |
+| HumanEval | Claude Mythos 5: 98,8 | DeepSeek V4 Pro: 97,8 | 97,0 |
+| AIME | GPT-5.2: 99,0 | GLM-4.7: 95,0 | 93,3 |
+| MMLU-Pro, İngilizce | Gemini 3 Pro: 90,0 | Intern-S2-397B: 89,8 | 82,7 |
+| GPQA Diamond | GPT-6.2 Astra: 96,8 | Kimi K3.1 Pro: 94,2 | 79,8 |
+
+Talimata uymada önde, kodda onlara yakın, genel bilgide ve lisansüstü fende geride. SOC için en çok ilkini önemsiyoruz: kuralda ne yazıyorsa harfiyen yapan ve sizin binanızda çalışan bir model.
+
+Singularity: kendi ölçümümüz. Diğerleri: üçüncü tarafların yayımladığı puanlar, Aralık 2026’da okundu (llm-stats, GenAIList, presenc.ai, Artificial Analysis, llmlearner, benchleader). Test koşulları farklı, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar. Bazı testlerde daha yeni modellerin yayımlanmış puanı yok.
+
+## Düğme sizin elinizde
+
+Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda çalışır. Kendi sunucunuzda loglarınız ve dosyalarınız içeride kalır, modeli dışarıdan kimse kapatamaz. Her adım kayda geçer. Önemli kararı insan verir.
+
+## Bütün sonuçlar
 
 Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-## Öne çıkanlar
-
-- **Talimata uyuyor.** IFEval’in katı sürümünde 98,5. Bu testte istekteki her kural sağlanmazsa cevap sayılmaz.
-- **Matematikte akıl yürütüyor.** MATH-500’de 98,0. AIME 2024 ve 2025 yarışma sorularında 93,3.
-- **Çalışan kod yazıyor.** HumanEval’de 97,0.
-- **Uzmanlık bilgisi Türkçede de duruyor.** MMLU-Pro’da Türkçe 82,0, İngilizce 82,7. Aradaki fark hata payının içinde.
-- **Siber güvenlikte güçlü.** Cyberbench’te, BinaryAudit’te ve CyberGym level 1’in 9 görevlik alt kümesinde çalıştırdığımız her görevi çözdü. Bunlar küçük kümeler, kesin sonuç değil iyi bir işaret olarak okuyun.
-
-## Bütün rakamlar
+On altı testin hepsini tablo olarak görün
 
 | Test | Alan | Yüzde 95 aralık | Puan |
 | --- | --- | --- | --- |
@@ -61,26 +116,20 @@ Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzd
 
 ## Nasıl ölçtük?
 
-- Her puan üç çalıştırmanın ortalamasıdır.
-- Aralık, soru sayısına göre gerçek puanın nerede olabileceğini gösterir. Yüzde 95 Wilson aralığını kullandık.
+- Her puan üç çalıştırmanın ortalamasıdır. Aralık, yüzde 95 Wilson aralığıdır.
 - IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle çalıştırıldı. CyberGym level 1 yalnızca 9 görevle çalıştırıldı, yani tam CyberGym puanı değildir.
 - Bunlar kendi ölçümlerimizdir. Bağımsız bir kurum henüz doğrulamadı.
-- Başka şirketlerin puanlarını koymadık, çünkü onların modellerini aynı koşullarda çalıştırmadık.
+- Cihaz sayısı, yazılımın ne kadar yaygın olduğuna dair kendi hesabımızdır. Bu cihazların saldırıya uğradığı anlamına gelmez. Açıkları nasıl bildirdiğimizi [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html) anlattık.
 
 ## Nerede zorlanıyor?
 
-- **İngilizce okuma.** Belebele’de İngilizce 73,2. Kendi Türkçe puanı olan 89,1’in altında ve en düşük sonucu bu.
-- **Türk hukuku.** TRLawBench’te 77,3. Bir avukatın araştırma yapmasına ve taslak yazmasına yardım eder, yerini alamaz.
-- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Önemli bilgiyi kontrol edin.
-- **Herkese açık testler.** Açık sorular her modelin eğitim verisine karışmış olabilir. Kendi işinizle yapacağınız test size daha çok şey söyler.
+- **İngilizce okuma.** Belebele’de İngilizce 73,2. En düşük sonucu bu.
+- **Türk hukuku.** TRLawBench’te 77,3. Bir avukata yardım eder, yerini alamaz.
+- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Kanıtını göstermesi ve büyük adımları insanın onaylaması bu yüzden şart.
 
-## Sizinle kalmak için yapıldı
+## En kötü gecenizi getirin
 
-Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda çalışır. Kendi sunucunuzda yazdıklarınız ve dosyalarınız içeride kalır, modeli dışarıdan kimse kapatamaz. Önemli kararlar sizin ekibinizde kalır.
-
-## Kendi işinizle deneyin
-
-Cevabını bildiğiniz on görev getirin. Birlikte çalıştıralım ve sonuçlara, yanlışlar dahil, birlikte bakalım. Singularity’nin İstanbul, Delaware ve Seul’de ofisleri var.
+En zor nöbetinizin alarmlarını, cevabını zaten bildiklerinizi getirin. Birlikte çalıştıralım ve her karara, yanlışlar dahil, birlikte bakalım. Singularity’nin İstanbul, Delaware ve Seul’de ofisleri var.
 
 ## Sık sorulan sorular
 
@@ -90,7 +139,15 @@ Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe
 
 ### Singularity Frontier nedir?
 
-Singularity Foundation Models ailesindeki en yetenekli genel modeldir. Türkçe ve İngilizce akıl yürütme, kod, belge ve güvenlik analizi yapar.
+Singularity’nin agentic SOC ürünü AutoSecOps’un yapay zekâ modelidir. Alarmları inceler, kod ve belge okur, Türkçe ve İngilizce rapor yazar.
+
+### AI SOC nedir?
+
+Alarmları yapay zekâ ajanlarının incelediği, önemli adımları insanın onayladığı güvenlik operasyon merkezidir. Agentic SOC da denir.
+
+### SOC analistlerinin yerini alır mı?
+
+Hayır. Tekrar eden işi üstlenir ve kanıtı hazırlar. Büyük adımlara insan karar verir.
 
 ### Kendi sunucumuzda çalışır mı?
 
@@ -108,12 +165,12 @@ Bu sayfadaki iletişim düğmesini kullanın. Kendi görevlerinizle yapılan bir
 
 Ürün
 
-### Foundation Models
+### AutoSecOps
 
-Bütün aile ve nerede çalıştığı.
+Bu modelle çalışan agentic SOC.
 
 Rehber
 
-### Yerli siber yapay zekâ
+### Yerli agentic SOC
 
-Model nasıl seçilir ve test edilir?
+Nedir, nasıl seçilir?

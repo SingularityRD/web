@@ -4,7 +4,7 @@ description: "Singularity Frontier is the model behind AutoSecOps. In one day it
 url: https://www.singularityrd.com/blog-singularity-frontier.html
 ---
 
-# The brain of the AI SOC
+# Singularity Frontier: the brain of the AI SOC
 
 Meet Singularity Frontier. In a single day it found vulnerabilities in software that runs on hundreds of millions of devices. Now it works the night shift in your SOC.
 
@@ -23,6 +23,14 @@ Attackers will soon have models that can do the same. Some already do. The quest
 Attackers do not sleep. Now your defense does not either.
 
 Today we are introducing Singularity Frontier, the newest of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) and one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html). We designed it for the AI SOC, the security operations center where AI agents do the investigating and people make the decisions. It is the brain of [AutoSecOps](https://www.singularityrd.com/autosecops.html).
+
+## It looks for what someone hid
+
+Imagine a program with a secret door built into it. You do not get the source code, only the finished program. Find the door, or say honestly that there is none. This is [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/), a public test made by Quesma.
+
+When Quesma introduced the test, it wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: hidden doors, code that wakes up on a certain date, and clean programs where the right answer is “nothing here”.
+
+The two numbers were not measured the same way, so do not read them as a ranking. The tasks and their answers are public, and no independent lab has repeated our run yet.
 
 ## Saturday, 03:12
 
@@ -43,21 +51,41 @@ Someone at a bank clicks a link in an email and types a password into a fake pag
 - **Investigation.** It gathers the evidence across your tools and puts events in order.
 - **Reports and handover.** It writes the case for the next shift, and a short version for management.
 
-## Why this model fits the job
+## Security, measured
 
-A SOC does not need a model that chats well. It needs one that follows the playbook, reads code, reasons in steps and understands the language your people write in. So that is what we measured.
+Three tests, three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran. The sets are small, so read this as a good sign, not a final answer.
 
-| In the SOC | What we tested | Score |
-| --- | --- | --- |
-| Follow the playbook exactly | IFEval, strict | 98.5 |
-| Read an incident | Cyberbench | 100.0 |
-| Take a program apart | BinaryAudit | 100.0 |
-| Write a script that works | HumanEval | 97.0 |
-| Reason step by step | MATH-500 | 98.0 |
-| Resist a false claim | TruthfulQA, mc1 | 96.8 |
-| Understand a Turkish email | Belebele, Turkish | 89.1 |
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
-The two security sets are small, so read them as a good sign, not a final answer.
+## It does what you tell it
+
+In a SOC, creative is dangerous. The model has to follow the playbook word for word and not fall for a false claim.
+
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
+
+## It reasons step by step
+
+An investigation is a chain of small conclusions. Mathematics is a good way to test whether the chain holds.
+
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
+
+## It writes and reads code
+
+It writes the script that cleans up the machine, and explains the one the attacker left behind.
+
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
+
+## It works in your language
+
+Attackers write to your people in their own language. The model reads Turkish better than English in our test, and its expert knowledge is almost the same in both.
+
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
+
+## It knows the world outside security
+
+It is a general model, so we tested science and law as well. It is good at school-level science and weaker at graduate level.
+
+Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
 ## Next to the leading closed and open models
 
@@ -80,8 +108,6 @@ Singularity: our own measurement. Others: published by third parties, read in De
 Singularity Frontier runs in the cloud, on your own servers or in a network with no internet connection. On your own servers, your logs and files stay inside, and nobody can switch the model off from outside. Every step is recorded. People make the decisions that matter.
 
 ## All the results
-
-Dot: percent correct, average of three runs. Line: 95% confidence interval. The axis starts at 50.
 
 See all sixteen tests as a table
 

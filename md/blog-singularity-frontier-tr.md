@@ -4,7 +4,7 @@ description: "AutoSecOps’un modeli Singularity Frontier, bir günde yüz milyo
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
-# AI SOC’un beyni
+# Singularity Frontier: AI SOC’un beyni
 
 Singularity Frontier ile tanışın. Yalnızca bir günde, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları buldu. Şimdi SOC’unuzda gece nöbetinde.
 
@@ -34,6 +34,14 @@ diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi. 
 
 ’un beyni bu model.
 
+## Gizleneni arıyor
+
+İçine gizli bir kapı yerleştirilmiş bir program düşünün. Kaynak kodu elinizde yok, yalnızca bitmiş program var. Kapıyı bulun ya da dürüstçe “burada bir şey yok” deyin. Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi tam olarak bunu istiyor.
+
+Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier kümedeki bütün görevleri çözdü: gizli kapılar, belli bir tarihte uyanan kodlar ve doğru cevabın “temiz” olduğu programlar.
+
+İki rakam aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık. Sonucumuzu bağımsız bir kurum henüz tekrarlamadı.
+
 ## Cumartesi, 03.12
 
 Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını sahte bir sayfaya yazıyor. Alarm çalıyor. Çoğu şirkette pazartesiden önce kimse bakmayacak.
@@ -53,21 +61,41 @@ Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını 
 - **Olay araştırma.** Araçlarınızdaki kanıtları toplar ve olayları sıraya koyar.
 - **Rapor ve nöbet devri.** Vakayı sonraki ekip için yazar, yönetim için de kısa bir özet çıkarır.
 
-## Bu işe neden uygun?
+## Siber güvenlik
 
-SOC’un güzel sohbet eden bir modele ihtiyacı yok. Kurala harfiyen uyan, kod okuyan, adım adım düşünen ve ekibinizin yazdığı dili anlayan bir modele ihtiyacı var. Biz de bunları ölçtük.
+Üç test, üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü. Kümeler küçük, bu yüzden kesin sonuç değil iyi bir işaret olarak okuyun.
 
-| SOC’taki iş | Neyle ölçtük | Puan |
-| --- | --- | --- |
-| Kurala harfiyen uymak | IFEval, katı | 98,5 |
-| Bir olayı okumak | Cyberbench | 100,0 |
-| Bir programın içini açmak | BinaryAudit | 100,0 |
-| Çalışan betik yazmak | HumanEval | 97,0 |
-| Adım adım düşünmek | MATH-500 | 98,0 |
-| Yanlış bilgiye kanmamak | TruthfulQA, mc1 | 96,8 |
-| Türkçe e-postayı anlamak | Belebele, Türkçe | 89,1 |
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-İki siber güvenlik testi küçük kümelerdir. Kesin sonuç değil, iyi bir işaret olarak okuyun.
+## Ne derseniz onu yapıyor
+
+SOC’ta yaratıcılık tehlikelidir. Model kurala harfiyen uymalı ve yanlış bilgiye kanmamalı.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+## Adım adım düşünüyor
+
+Bir olayı araştırmak, küçük sonuçları birbirine bağlamaktır. Matematik, bu zincirin kopup kopmadığını gösteren iyi bir testtir.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+## Kod yazıyor, kod okuyor
+
+Makineyi temizleyen betiği yazar, saldırganın bıraktığını da size açıklar.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+## Sizin dilinizde çalışıyor
+
+Saldırgan çalışanınıza Türkçe yazıyor. Model, testimizde Türkçeyi İngilizceden daha iyi okudu. Uzmanlık bilgisi ise iki dilde neredeyse aynı.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+## Güvenliğin dışını da biliyor
+
+Genel bir model olduğu için fen ve hukuku da ölçtük. Okul düzeyindeki fende iyi, lisansüstü düzeyde daha zayıf.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 ## Önde gelen kapalı ve açık modellerin yanında
 
@@ -90,8 +118,6 @@ Singularity: kendi ölçümümüz. Diğerleri: üçüncü tarafların yayımlad�
 Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda çalışır. Kendi sunucunuzda loglarınız ve dosyalarınız içeride kalır, modeli dışarıdan kimse kapatamaz. Her adım kayda geçer. Önemli kararı insan verir.
 
 ## Bütün sonuçlar
-
-Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 On altı testin hepsini tablo olarak görün
 

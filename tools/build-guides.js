@@ -31,6 +31,7 @@ for (const g of guides) {
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': g.type || 'TechArticle', '@id': url + '#article', headline: g.h1, description: g.description, url, mainEntityOfPage: url, image: SITE + '/assets/og-v4.jpg', datePublished: g.date, dateModified: g.updated || g.date, inLanguage: L, about: g.about, author: { '@id': SITE + '/#organization' }, publisher: org },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Singularity', item: SITE + '/' }, ...(g.parent ? [{ '@type': 'ListItem', position: 2, name: g.parent[1], item: `${SITE}/${g.parent[0]}` }] : []), { '@type': 'ListItem', position: g.parent ? 3 : 2, name: g.h1, item: url }] },
+    ...(g.items ? [{ '@type': 'ItemList', '@id': url + '#list', name: g.h1, itemListElement: g.items.map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, url: /^https/.test(u) ? u : `${SITE}/${u}` })) }] : []),
     { '@type': 'FAQPage', '@id': url + '#faq', inLanguage: L, mainEntity: g.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }] };
   const html = `<!doctype html>
 <html lang="${g.lang}">

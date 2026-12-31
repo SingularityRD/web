@@ -1,5 +1,5 @@
 ---
-title: "Türkiye’nin yapay zekâsı: Singularity Frontier"
+title: "Türkiye’nin yapay zekası: Singularity Frontier"
 description: "Türkiye’nin yapay zekâsı Singularity Frontier: Türkçe ve İngilizce akıl yürütür, kod yazar, kendi sunucunuzda çalışır. Test sonuçları ve sınırları."
 url: https://www.singularityrd.com/turkiyenin-yapay-zekasi.html
 ---
@@ -61,7 +61,7 @@ Modelimiz, bir günlük çalışmada yüz milyonlarca cihazda kullanılan yazıl
 
 ## Türkiye’de başka hangi modeller var?
 
-TÜBİTAK’ın BİLGE’si Türkçe için geliştirilen genel amaçlı bir model ailesidir. Üniversiteler ve şirketler de Türkçe modeller yayımlıyor. Bu iyi bir şey: ülkenin tek bir modele değil, güçlü bir ekosisteme ihtiyacı var. Singularity Frontier’ın farkı büyüklüğü ve siber güvenlikten gelmesidir.
+TÜBİTAK’ın BİLGE’si Türkçe için geliştirilen genel amaçlı bir model ailesidir. Üniversiteler ve şirketler de Türkçe modeller yayımlıyor. Hepsine [Türkçe yapay zekâ modelleri](https://www.singularityrd.com/turkce-yapay-zeka-modelleri.html) listesinde baktık. Bu iyi bir şey: ülkenin tek bir modele değil, güçlü bir ekosisteme ihtiyacı var. Singularity Frontier’ın farkı büyüklüğü ve siber güvenlikten gelmesidir.
 
 ## Orta Doğu ve Kuzey Afrika’da güçlü bir model
 

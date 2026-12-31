@@ -2,8 +2,8 @@
 // The model size is confidential: never write it. So no "largest", only "one of the largest". Never "largest in MENA".
 const date = '2026-12-30';
 module.exports = [
-{ file: 'turkiyenin-yapay-zekasi', lang: 'tr', date, scene: 'model', crumb: 'Türkiye’nin yapay zekâsı', kicker: 'Türkiye ve yapay zekâ',
-  title: 'Türkiye’nin yapay zekâsı: Singularity Frontier', h1: 'Türkiye’nin yapay zekâsı',
+{ file: 'turkiyenin-yapay-zekasi', lang: 'tr', date, updated: '2026-12-31', scene: 'model', crumb: 'Türkiye’nin yapay zekâsı', kicker: 'Türkiye ve yapay zekâ',
+  title: 'Türkiye’nin yapay zekası: Singularity Frontier', h1: 'Türkiye’nin yapay zekâsı',
   description: 'Türkiye’nin yapay zekâsı Singularity Frontier: Türkçe ve İngilizce akıl yürütür, kod yazar, kendi sunucunuzda çalışır. Test sonuçları ve sınırları.',
   lede: 'Singularity Frontier, Türkiye’nin en büyük yapay zekâ modellerinden biri ve bildiğimiz kadarıyla ilk sınır model denemesi. Performansıyla Orta Doğu ve Kuzey Afrika’nın da güçlü modellerinden biri.',
   short: 'Türkçe ve İngilizce çalışır. Bulutta, kendi sunucunuzda veya internetsiz ağda.',
@@ -17,7 +17,7 @@ module.exports = [
     { t: [['Model', 'CyberGym, çözülen yüzde'], ['Singularity', '100'], ['GPT-5.5-Cyber', '85,6'], ['GPT-5.6 Sol', '84,5'], ['Claude Mythos 5', '83,8']] },
     'Singularity: kendi ölçümümüz, küçük örneklem (9/9 görev), Kasım 2026. Diğerleri: üreticilerinin yayımladığı sonuçlar (OpenAI, Haziran 2026; BenchLM, 22 Aralık 2026). Koşullar birebir aynı olmayabilir. Genel zekâda ise önde değiliz: kendi tahminimiz 44, GPT-6 Astra 52, Claude Opus 5.5 48 (Artificial Analysis v5, orta düzey, Kasım 2026).',
     { h: 'Bir günde ne buldu?' }, 'Modelimiz, bir günlük çalışmada yüz milyonlarca cihazda kullanılan yazılımlarda güvenlik açıkları buldu. Cihaz sayısı, yazılımın yaygınlığına dair kendi hesabımızdır. Bu cihazların saldırıya uğradığı anlamına gelmez. Açıkları nasıl bildirdiğimizi <a href="guvenlik-acigi-arastirmasi.html">araştırma sayfamızda</a> anlattık.',
-    { h: 'Türkiye’de başka hangi modeller var?' }, 'TÜBİTAK’ın BİLGE’si Türkçe için geliştirilen genel amaçlı bir model ailesidir. Üniversiteler ve şirketler de Türkçe modeller yayımlıyor. Bu iyi bir şey: ülkenin tek bir modele değil, güçlü bir ekosisteme ihtiyacı var. Singularity Frontier’ın farkı büyüklüğü ve siber güvenlikten gelmesidir.',
+    { h: 'Türkiye’de başka hangi modeller var?' }, 'TÜBİTAK’ın BİLGE’si Türkçe için geliştirilen genel amaçlı bir model ailesidir. Üniversiteler ve şirketler de Türkçe modeller yayımlıyor. Hepsine <a href="turkce-yapay-zeka-modelleri.html">Türkçe yapay zekâ modelleri</a> listesinde baktık. Bu iyi bir şey: ülkenin tek bir modele değil, güçlü bir ekosisteme ihtiyacı var. Singularity Frontier’ın farkı büyüklüğü ve siber güvenlikten gelmesidir.',
     { h: 'Orta Doğu ve Kuzey Afrika’da güçlü bir model' }, 'Singularity Frontier, performansıyla bölgenin (MENA) güçlü modellerinden biridir. Kendi ölçümümüzde matematikte 98,0, Python kodlamada 98,2 ve talimata uymada 99,5 puan aldı.', 'Körfez’de daha büyük modeller duyuruldu, ama büyüklük tek başına kaliteyi göstermez. Bölgedeki diğer modelleri aynı koşullarda çalıştırmadığımız için sıralama vermiyoruz. Kararınızı kendi işinizle yapacağınız teste göre verin.',
     { h: 'Kimler için?' },
     { ul: ['<strong>Kamu ve savunma:</strong> internete kapalı ağda çalışan bir modele ihtiyacı olanlar.', '<strong>Bankalar ve sigorta:</strong> müşteri verisini dışarı çıkarmadan yapay zekâ kullanmak isteyenler.', '<strong>Sağlık, enerji ve sanayi:</strong> hassas belgeleri ve sistemleri olanlar.', '<strong>Güvenlik ekipleri:</strong> açık bulan ve alarm inceleyen <a href="yerli-siber-yapay-zeka.html">yerli siber yapay zekâ</a> arayanlar.'] },

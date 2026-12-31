@@ -115,3 +115,5 @@
 .prose h2[id]{scroll-margin-top:110px}.prose h2[id]:not(:first-child){font-size:clamp(32px,3.2vw,52px);margin-top:88px}.toc{display:grid;gap:10px;margin:18px 0;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}.cols2 aside .toc a{text-decoration:none;color:var(--ink);font-weight:500}.cols2 aside .toc a:hover{color:var(--cobalt)}.prose sup{font-size:.65em;color:var(--cobalt)}
 /* model comparison: every column stays on a phone screen */
 .prose .vs table{min-width:0}@media(max-width:900px){.prose .vs table{table-layout:fixed;font-size:15px}.prose .vs th,.prose .vs td{padding:13px 8px 13px 0;min-width:0}.prose .vs th:first-child{width:38%}.prose .vs th:last-child{width:24%}.prose .vs th:last-child,.prose .vs td:last-child{padding-right:0}.prose .vs th{font-size:13px;line-height:1.35}.prose .vs small{font-size:13px;line-height:1.35}}
+/* text tables: columns of about the same width on a phone */
+@media(max-width:900px){.prose .even th:first-child{width:32%}.prose .even th:last-child{width:auto}.prose .even th,.prose .even td{overflow-wrap:anywhere}}

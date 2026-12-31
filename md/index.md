@@ -181,6 +181,12 @@ Yes. It runs in our cloud, in your datacenter or fully air-gapped, with Singular
 
 Yes. Singularity only attacks a system with its owner’s authorization, then secures it.
 
+### Türkçe yapay zekâ modeliniz var mı?
+
+Evet. Singularity Frontier, Türkçe ve İngilizce çalışan genel amaçlı yapay zekâ modelimizdir. Özellikle güvenlik ekiplerinin işi için eğittik. Bulutta, kendi sunucunuzda veya internete kapalı ağda çalışır.
+
+[Türkçe yapay zekâ modelleri](https://www.singularityrd.com/turkce-yapay-zeka-modelleri.html) · [Singularity Frontier](https://www.singularityrd.com/blog-singularity-frontier-tr.html)
+
 ### Yerli siber yapay zekâ nedir, Singularity ne yapar?
 
 Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity, Türkiye’nin siber yapay zekâsı için kendi modelini geliştirdi. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.

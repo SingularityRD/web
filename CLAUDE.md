@@ -27,6 +27,7 @@ revenue, valuation or fundraising figures, no customer or pilot names, no roadma
 - Only AutoSecOps, AIDR, IT Ops and Breakpoint run on the model. Never write that all seven do.
 - The homepage has a scene for our own cyber AI model (`#model`). In benchmark copy, name the
   compared models and the date; no undated superlatives.
+- Never write the size (parameter count) of Singularity Frontier, and never call it the largest (founder, December 2026).
 - Benchmarks are internal measurements and are labelled that way. Do not add new reference
   models or benchmarks without him.
 - Artificial Analysis card: paid closed models only (Claude Opus, Sonnet, Haiku; GPT Sol,

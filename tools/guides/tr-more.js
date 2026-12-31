@@ -26,7 +26,7 @@ module.exports = [
 { file: 'yerli-siber-yapay-zeka', lang, date, scene: 'model', crumb: 'Yerli siber yapay zekâ', kicker: 'Siber güvenlik modeli',
   title: 'Yerli siber yapay zekâ | Singularity’nin kendi modeli', h1: 'Yerli siber yapay zekâ var mı, nasıl seçilir?',
   description: 'Singularity, siber güvenlik için kendi modelini sıfırdan eğiten yerli siber yapay zekâ şirketidir. Kapalı ağda çalışır. Nasıl seçilir ve test edilir?',
-  lede: 'Evet, var. Yerli siber yapay zekâ şirketi Singularity, siber güvenlik için kendi modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.',
+  lede: 'Evet, var. Singularity, Türkiye’nin siber yapay zekâsını kendi modelini sıfırdan eğiterek geliştirdi. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.',
   short: 'Üç soru sorun: Modeli kim eğitti? Nerede çalışıyor? Kim kapatabilir? Sonra sonucunu bildiğiniz olaylarla test edin.',
   about: ['Yerli siber yapay zekâ', 'Yerli siber güvenlik yapay zekâ modeli', 'Siber güvenlik LLM', 'Egemen yapay zekâ'],
   body: ['Türkiye’de kurum içi yapay zekâ platformları ve genel amaçlı Türkçe dil modelleri var. Siber güvenlik için ise ayrı bir beceri gerekir: kod okumak, açığı bulup kanıtlamak ve yüzlerce alarm içinden gerçek saldırıyı seçmek.',

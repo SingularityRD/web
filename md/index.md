@@ -183,9 +183,9 @@ Yes. Singularity only attacks a system with its owner’s authorization, then se
 
 ### Yerli siber yapay zekâ nedir, Singularity ne yapar?
 
-Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity bu modeli sıfırdan eğitti. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.
+Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity, Türkiye’nin siber yapay zekâsını sıfırdan eğitti. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.
 
-[Türkçe rehberi okuyun](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
+[Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) · [Türkçe rehberi okuyun](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
 
 ### Where does Singularity operate?
 

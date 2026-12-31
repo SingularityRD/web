@@ -14,11 +14,12 @@ const GROUPS = [
   { en: 'ai-penetration-testing', tr: 'yapay-zeka-sizma-testi', ko: 'ko-ai-pentest' }, { en: 'crypto-inventory-cbom', tr: 'kriptografik-envanter', ko: 'ko-crypto-inventory' },
   { en: 'ot-security', tr: 'ot-guvenligi', ko: 'ko-ot-security' }, { en: 'robot-security', tr: 'robot-guvenligi', ko: 'ko-robot-security' },
   { en: 'security-for-ai-and-with-ai', tr: 'yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik', ko: 'ko-ai-security' }, { tr: 'yapay-zeka-it-operasyonlari', ko: 'ko-aiops' },
+  { en: 'ai-model-turkiye', tr: 'turkiyenin-yapay-zekasi' },
   { en: 'blog-singularity-frontier', tr: 'blog-singularity-frontier-tr' },
   { en: 'vulnerability-research', tr: 'guvenlik-acigi-arastirmasi' }];
 const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };
 const cell = (c, i, t) => t ? `<th scope="col">${c}</th>` : `<td>${c}</td>`;
-const block = b => typeof b === 'string' ? (b[0] === '<' ? b : `<p>${b}</p>`) : b.h ? `<h2>${b.h}</h2>` : b.ul ? `<ul>${b.ul.map(x => `<li>${x}</li>`).join('')}</ul>` : b.ol ? `<ol>${b.ol.map(x => `<li>${x}</li>`).join('')}</ol>`
+const block = b => typeof b === 'string' ? (b[0] === '<' ? b : `<p>${b}</p>`) : b.h ? `<h2${b.id ? ` id="${b.id}"` : ''}>${b.h}</h2>` : b.ul ? `<ul>${b.ul.map(x => `<li>${x}</li>`).join('')}</ul>` : b.ol ? `<ol>${b.ol.map(x => `<li>${x}</li>`).join('')}</ol>`
   : `<div class="tw${b.t[0].length > 4 ? ' wide' : ''}"><table><thead><tr>${b.t[0].map((c, i) => cell(c, i, 1)).join('')}</tr></thead><tbody>${b.t.slice(1).map(r => `<tr>${r.map((c, i) => cell(c, i)).join('')}</tr>`).join('')}</tbody></table></div>`;
 const file = f => f.endsWith('.html') ? f : f + '.html';
 
@@ -54,7 +55,7 @@ ${nav(g.file + '.html', g.lang)}
   </section>
 </div>
 <article class="read" data-tone="white" aria-label="${esc(g.crumb)}"><div class="wrap cols2">
-<aside><p class="post-meta">${w.short}</p><p>${g.short}</p>${langs.filter(l => l !== g.lang).map(l => `<p><a href="${group[l]}.html" hreflang="${l}" lang="${l}">${READ[l]}</a></p>`).join('')}</aside>
+<aside><p class="post-meta">${w.short}</p><p>${g.short}</p>${g.toc ? `<nav class="toc" aria-label="${g.lang === 'tr' ? 'Bu sayfada' : 'On this page'}">${g.body.filter(b => b.id).map(b => `<a href="#${b.id}">${b.h}</a>`).join('')}</nav>` : ''}${langs.filter(l => l !== g.lang).map(l => `<p><a href="${group[l]}.html" hreflang="${l}" lang="${l}">${READ[l]}</a></p>`).join('')}</aside>
 <div class="prose">
 ${g.body.map(block).join('\n')}
 <h2>${w.faq}</h2>

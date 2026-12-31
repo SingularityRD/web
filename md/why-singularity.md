@@ -79,9 +79,9 @@ Paid closed models, each at medium reasoning effort: Artificial Analysis Intelli
 
 Model release
 
-### Introducing Singularity Frontier
+### Singularity Frontier: the brain of the AI SOC
 
-Thirteen tests, every score published, the weak ones too.
+The model behind AutoSecOps, what it does on a night shift, and every test score.
 
 Research
 

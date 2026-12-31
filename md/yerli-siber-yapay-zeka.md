@@ -6,7 +6,7 @@ url: https://www.singularityrd.com/yerli-siber-yapay-zeka.html
 
 # Yerli siber yapay zekâ var mı, nasıl seçilir?
 
-Evet, var. Yerli siber yapay zekâ şirketi Singularity, siber güvenlik için kendi modelini sıfırdan eğitti. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
+Evet, var. Singularity, Türkiye’nin siber yapay zekâsını kendi modelini sıfırdan eğiterek geliştirdi. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
 
 Siber güvenlik modeli · rehber
 

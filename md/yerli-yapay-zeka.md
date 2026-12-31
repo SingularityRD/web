@@ -6,7 +6,7 @@ url: https://www.singularityrd.com/yerli-yapay-zeka.html
 
 # Yerli yapay zekâ nedir, siber güvenlikte neden şart?
 
-Yerli yapay zekâ, modelin nerede çalıştığını, verinin nereye gittiğini ve fişi kimin çekebileceğini sizin belirlediğiniz yapay zekâdır.
+Yerli yapay zekâ, modelin nerede çalıştığını, verinin nereye gittiğini ve fişi kimin çekebileceğini sizin belirlediğiniz yapay zekâdır. Singularity, Türkiye’nin yapay zekâsını bu anlayışla geliştiriyor.
 
 Egemen yapay zekâ · rehber
 
@@ -41,7 +41,9 @@ En hızlı test üçüncüsüdür. Ağ kablosunu çekin ve bir soru sorun. Cevap
 
 ## Genel dil modeli mi, alanında uzman model mi?
 
-Türkiye’de TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri var. Bunlar yazı yazmak, özetlemek ve soru cevaplamak için geliştirilir. Siber güvenlik ise başka bir iştir: model kod okumalı, bir açığı bulup kanıtlamalı ve yüzlerce alarmın arasından gerçek saldırıyı seçebilmelidir. Bunun için o alanda eğitilmiş bir model gerekir.
+[Türkiye’nin yapay zekâ modelleri](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html)
+
+arasında TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri var. Bunlar yazı yazmak, özetlemek ve soru cevaplamak için geliştirilir. Siber güvenlik ise başka bir iştir: model kod okumalı, bir açığı bulup kanıtlamalı ve yüzlerce alarmın arasından gerçek saldırıyı seçebilmelidir. Bunun için o alanda eğitilmiş bir model gerekir.
 
 ## Siber güvenlikte neden yerli model gerekir?
 

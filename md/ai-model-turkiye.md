@@ -36,7 +36,7 @@ We say “attempt” on purpose. To our knowledge, no other model of this scale 
 | Expert knowledge, English (MMLU-Pro) | 82.7 |
 | Expert knowledge, Turkish (MMLU-Pro) | 82.0 |
 
-These are our own measurements, averaged over three runs. No independent lab has verified them yet. All sixteen results, the weak ones too, are in the [release post](https://www.singularityrd.com/blog-singularity-frontier.html).
+These are our own measurements, averaged over three runs. No independent lab has verified them yet. All fifteen results, the weak ones too, are in the [release post](https://www.singularityrd.com/blog-singularity-frontier.html).
 
 ## Next to the expensive closed models
 
@@ -104,7 +104,7 @@ Guide
 
 ### Introducing Singularity Frontier
 
-All sixteen results.
+All fifteen results.
 
 Guide
 

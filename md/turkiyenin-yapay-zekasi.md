@@ -36,7 +36,7 @@ Biz buna bilerek “deneme” diyoruz. Bildiğimiz kadarıyla Türkiye’den bu 
 | Türkçe uzmanlık bilgisi (MMLU-Pro) | 82,0 |
 | Türk hukuku (TRLawBench) | 77,3 |
 
-Puanlar kendi ölçümümüzdür ve üç çalıştırmanın ortalamasıdır. Bağımsız bir kurum henüz doğrulamadı. On altı testin tamamı, zayıf olanlar dahil, [duyuru yazısında](https://www.singularityrd.com/blog-singularity-frontier-tr.html).
+Puanlar kendi ölçümümüzdür ve üç çalıştırmanın ortalamasıdır. Bağımsız bir kurum henüz doğrulamadı. On beş testin tamamı, zayıf olanlar dahil, [duyuru yazısında](https://www.singularityrd.com/blog-singularity-frontier-tr.html).
 
 ## Pahalı kapalı modellerle kıyas
 
@@ -108,7 +108,7 @@ Rehber
 
 ### Singularity Frontier duyurusu
 
-On altı testin bütün sonuçları.
+On beş testin bütün sonuçları.
 
 Rehber
 

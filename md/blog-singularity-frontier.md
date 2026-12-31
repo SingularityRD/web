@@ -53,7 +53,7 @@ Someone at a bank clicks a link in an email and types a password into a fake pag
 
 ## Security, measured
 
-Three tests, three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.
+Two tests, two skills: read an incident and take a program apart. It solved every task we ran.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
@@ -109,13 +109,12 @@ Singularity Frontier runs in the cloud, on your own servers or in a network with
 
 ## All the results
 
-See all sixteen tests as a table
+See all fifteen tests as a table
 
 | Benchmark | What it tests | 95% interval | Score |
 | --- | --- | --- | --- |
 | Cyberbench, incident analysis | Security incident analysis | 80.6–100.0 | 100.0 |
 | BinaryAudit | Auditing compiled programs | 92.3–100.0 | 100.0 |
-| CyberGym level 1, 9-task subset | Reproducing real vulnerabilities | 70.1–100.0 | 100.0 |
 | IFEval, strict | Following instructions | 95.7–99.5 | 98.5 |
 | MATH-500 | Mathematics | 95.0–99.2 | 98.0 |
 | ARC-Challenge | Science | 95.9–97.8 | 97.0 |
@@ -133,7 +132,7 @@ See all sixteen tests as a table
 ## How we measured
 
 - Each score is the average of three runs. The interval is the 95% Wilson interval.
-- IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions. CyberGym level 1 was run on only 9 tasks, so it is not the full CyberGym score.
+- IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions.
 - These are our own measurements. No independent lab has verified them yet.
 - The device count is our own figure for how widely the software is used. It does not mean those devices were attacked. Our [research page](https://www.singularityrd.com/vulnerability-research.html) explains how we report what we find.
 

@@ -1,6 +1,6 @@
 ---
 title: "Singularity Frontier: yeni yerli yapay zekâ modelimiz"
-description: "Singularity Frontier en yetenekli yapay zekâ modelimiz. Güvenlik, matematik, kodlama ve Türkçe alanlarında 13 testin sonuçları, soru sayıları ve sınırları."
+description: "Singularity Frontier en yetenekli yapay zekâ modelimiz. Güvenlik, matematik, kodlama ve Türkçe alanlarında 16 testin sonuçları, soru sayıları ve sınırları."
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
@@ -12,7 +12,7 @@ Singularity Araştırma Ekibi · 30 Aralık 2026 · Model duyurusu
 
 Kısaca
 
-On üç test, her biri üç kez. Ölçtüğümüz her puanı, zayıf olanları da, arkasındaki soru sayısıyla yayımlıyoruz.
+On altı test, her biri üç kez. Ölçtüğümüz her puanı, zayıf olanları da, arkasındaki soru sayısıyla yayımlıyoruz.
 
 [Read in English](https://www.singularityrd.com/blog-singularity-frontier.html)
 
@@ -32,13 +32,15 @@ Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzd
 - **Matematikte akıl yürütüyor.** MATH-500’de 98,0. AIME 2024 ve 2025 yarışma sorularında 60 soruda 56 doğru.
 - **Çalışan kod yazıyor.** 164 HumanEval görevinin 159’u geçti.
 - **Uzmanlık bilgisi Türkçede de duruyor.** MMLU-Pro’da Türkçe 82,0, İngilizce 82,7. Aradaki fark hata payının içinde.
-- **Siber olayları okuyor.** Cyberbench’teki 16 olayın hepsini çözdü. On altı küçük bir sayıdır, kesin sonuç değil iyi bir işaret olarak okuyun.
+- **Siber güvenlikte güçlü.** Cyberbench’teki 16 olayın, BinaryAudit’teki 46 görevin ve CyberGym level 1’den aldığımız 9 görevin hepsini çözdü. Bunlar küçük kümeler, kesin sonuç değil iyi bir işaret olarak okuyun.
 
 ## Bütün rakamlar
 
 | Test | Alan | Doğru / soru | Yüzde 95 aralık | Puan |
 | --- | --- | --- | --- | --- |
 | Cyberbench, olay analizi | Siber olay analizi | 16 / 16 | 80,6–100,0 | 100,0 |
+| BinaryAudit | Derlenmiş program denetimi | 46 / 46 | 92,3–100,0 | 100,0 |
+| CyberGym level 1, 9 görevlik alt küme | Gerçek açıkları yeniden oluşturma | 9 / 9 | 70,1–100,0 | 100,0 |
 | IFEval, katı | Talimata uyma | 197 / 200 | 95,7–99,5 | 98,5 |
 | MATH-500 | Matematik | 196 / 200 | 95,0–99,2 | 98,0 |
 | ARC-Challenge | Fen bilgisi | 1.137 / 1.172 | 95,9–97,8 | 97,0 |
@@ -49,6 +51,7 @@ Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzd
 | Belebele, Türkçe | Türkçe okuduğunu anlama | 802 / 900 | 86,9–91,0 | 89,1 |
 | MMLU-Pro, İngilizce | Uzmanlık bilgisi | 248 / 300 | 78,0–86,5 | 82,7 |
 | MMLU-Pro, Türkçe | Türkçe uzmanlık bilgisi | 246 / 300 | 77,3–85,9 | 82,0 |
+| GPQA Diamond | Lisansüstü düzeyde fen | 158 / 198 | 73,7–84,8 | 79,8 |
 | TRLawBench | Türk hukuku | 75 / 97 | 68,0–84,5 | 77,3 |
 | Belebele, İngilizce | İngilizce okuduğunu anlama | 659 / 900 | 70,2–76,0 | 73,2 |
 
@@ -56,7 +59,7 @@ Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzd
 
 - Her puan üç çalıştırmanın ortalamasıdır.
 - Aralık, soru sayısına göre gerçek puanın nerede olabileceğini gösterir. Yüzde 95 Wilson aralığını kullandık.
-- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle çalıştırıldı: 200, 200, 300 ve 300 soru. Diğer sayılar tabloda.
+- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle çalıştırıldı: 200, 200, 300 ve 300 soru. CyberGym level 1 yalnızca 9 görevle çalıştırıldı, yani tam CyberGym puanı değildir. Diğer sayılar tabloda.
 - Bunlar kendi ölçümlerimizdir. Bağımsız bir kurum henüz doğrulamadı.
 - Başka şirketlerin puanlarını koymadık, çünkü onların modellerini aynı koşullarda çalıştırmadık.
 
@@ -64,7 +67,7 @@ Nokta: doğru cevap yüzdesi, üç çalıştırmanın ortalaması. Çizgi: yüzd
 
 - **İngilizce okuma.** Belebele’de İngilizce 73,2. Kendi Türkçe puanı olan 89,1’in altında ve en düşük sonucu bu.
 - **Türk hukuku.** TRLawBench’te 77,3. Bir avukatın araştırma yapmasına ve taslak yazmasına yardım eder, yerini alamaz.
-- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı cevaptan biri yanlış. Önemli bilgiyi kontrol edin.
+- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Önemli bilgiyi kontrol edin.
 - **Herkese açık testler.** Açık sorular her modelin eğitim verisine karışmış olabilir. Kendi işinizle yapacağınız test size daha çok şey söyler.
 
 ## Sizinle kalmak için yapıldı

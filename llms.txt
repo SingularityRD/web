@@ -93,7 +93,7 @@ The model:
 ## Research
 
 - [Research blog](https://www.singularityrd.com/blog.html): The index of research posts. It redirects to the research section of Why Singularity.
-- [Introducing Singularity Frontier](https://www.singularityrd.com/blog-singularity-frontier.html): Release post of our most capable general model. Thirteen tests, three runs each, internal measurement: MATH-500 98.0, HumanEval 97.0, MMLU-Pro 82.7 in English and 82.0 in Turkish.
+- [Introducing Singularity Frontier](https://www.singularityrd.com/blog-singularity-frontier.html): Release post of our most capable general model. Sixteen tests, three runs each, internal measurement: MATH-500 98.0, HumanEval 97.0, MMLU-Pro 82.7 in English and 82.0 in Turkish.
 - [Singularity Frontier’ı tanıtıyoruz (Turkish)](https://www.singularityrd.com/blog-singularity-frontier-tr.html): Aynı duyurunun Türkçesi.
 - [Small security models reach the Cybench frontier](https://www.singularityrd.com/blog-cybench.html): A 25-model Cybench evaluation. Singularity-3B scores 72, internal measurement.
 - [Singularity AutoSecOps EDR ranks #1 in Linux and Windows telemetry benchmarks](https://www.singularityrd.com/blog-edr-telemetry-benchmark.html): How the AutoSecOps EDR ranked #1 in Singularity's own Linux and Windows telemetry evaluation.

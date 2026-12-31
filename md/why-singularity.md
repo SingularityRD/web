@@ -81,7 +81,7 @@ Model release
 
 ### Introducing Singularity Frontier
 
-Thirteen tests, every score published, the weak ones too.
+Sixteen tests, every score published, the weak ones too.
 
 Research
 

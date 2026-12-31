@@ -6,13 +6,13 @@ url: https://www.singularityrd.com/turkce-yapay-zeka-modelleri.html
 
 # Türkçe yapay zekâ modelleri: hangisi ne işe yarar?
 
-Türkçe yapay zekâ modeli, Türkçeyi anlayan ve Türkçe yazan yapay zekâdır. Türkiye’den çıkan modeller arasında kurumlar için Singularity Frontier, geliştiriciler için TÜBİTAK’ın BİLGE ailesi, araştırma için üniversitelerin açık modelleri var.
+Türkçe yapay zekâ modeli, Türkçeyi anlayan ve Türkçe yazan yapay zekâdır. Singularity Frontier hem günlük kurum işlerinde hem siber güvenlikte güçlü, genel amaçlı bir modeldir. Geliştiriciler için TÜBİTAK’ın BİLGE ailesi, araştırma için üniversitelerin açık modelleri var.
 
 Türkçe ve yapay zekâ · rehber
 
 Kısaca
 
-Güvenlik ve kurum işi için Singularity Frontier. Kendi uygulamanızı geliştirmek için BİLGE. Araştırma için TURNA ve Turkish-Gemma.
+Hem genel kullanım hem siber güvenlik için Singularity Frontier. Kendi uygulamanızı geliştirmek için BİLGE. Araştırma için TURNA ve Turkish-Gemma.
 
 Bu listeyi Singularity hazırladı ve ilk sıradaki model bizim. Bu yüzden her modelin yanına kaynağını koyduk. Şirketlerin ticari modellerini değerlendirmedik, yalnızca kamu kurumlarının ve üniversitelerin modellerini ekledik. Bilgiler 31 Aralık 2026 tarihlidir.
 
@@ -20,14 +20,14 @@ Bu listeyi Singularity hazırladı ve ilk sıradaki model bizim. Bu yüzden her 
 
 | Model | Ne için? | Nasıl kullanılır? |
 | --- | --- | --- |
-| [Singularity Frontier](https://www.singularityrd.com/blog-singularity-frontier-tr.html) Singularity | Genel amaçlı; özellikle siber güvenlik ve SOC iş akışları | AutoSecOps içinde: bulutta, kendi sunucunuzda veya kapalı ağda |
+| [Singularity Frontier](https://www.singularityrd.com/blog-singularity-frontier-tr.html) Singularity | Genel kullanım ve siber güvenlik: yazı, analiz, kod, alarm inceleme | AutoSecOps içinde: bulutta, kendi sunucunuzda veya kapalı ağda |
 | [BİLGE](https://huggingface.co/BILGEM-AI) TÜBİTAK BİLGEM | Türkçe temel model, metin arama ve çeviri | Açık ağırlıklı; indirip kendi uygulamanızı kurarsınız |
 | [Turkish-Gemma-9b](https://huggingface.co/ytu-ce-cosmos/Turkish-Gemma-9b-v0.1) Yıldız Teknik Üniversitesi, COSMOS | Türkçe metin üretme ve soru cevaplama | Gemma 2 üzerine geliştirildi; indirilebilir |
 | [TURNA](https://arxiv.org/abs/2401.14373) Boğaziçi Üniversitesi | Türkçe metin anlama ve üretme araştırmaları | Akademik model; makalesiyle birlikte paylaşıldı |
 
-## Singularity Frontier: Türkçe bilen, güvenlikte güçlü model
+## Singularity Frontier: hem genel işlerde hem siber güvenlikte güçlü
 
-Singularity Frontier genel amaçlı bir model. Akıl yürütüyor, kod yazıyor, Türkçe ve İngilizce çalışıyor. Onu özellikle güvenlik operasyon merkezlerinin iş akışları için eğittik. Bildiğimiz kadarıyla [Türkiye’nin](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) ilk sınır (frontier) model denemesi.
+Singularity Frontier genel amaçlı bir model. Belge okuyor, analiz yapıyor, kod yazıyor, Türkçe ve İngilizce çalışıyor. Siber güvenlikte de güçlü: onu özellikle güvenlik operasyon merkezlerinin iş akışları için eğittik. Bildiğimiz kadarıyla [Türkiye’nin](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) ilk sınır (frontier) model denemesi.
 
 | Test | Neyi ölçer? | Puan |
 | --- | --- | --- |
@@ -35,6 +35,9 @@ Singularity Frontier genel amaçlı bir model. Akıl yürütüyor, kod yazıyor,
 | MMLU-Pro, Türkçe | Türkçe uzmanlık bilgisi | 87,0 |
 | TRLawBench | Türk hukuku | 77,3 |
 | IFEval | Talimata uyma | 99,5 |
+| MATH-500 | Matematik | 98,0 |
+| HumanEval | Python kodlama | 98,2 |
+| BinaryAudit | Siber güvenlik | 100,0 |
 | SWE-sweep | Gerçek kodda hata bulup düzeltme | 13,8 |
 
 Puanlar kendi ölçümümüzdür, bağımsız bir kurum henüz doğrulamadı. SWE-sweep’te bütün modellerin puanı düşüktür: aynı testte Claude Opus 5.6 11,5, Kimi K3.1 Pro 2,5 aldı. Bütün sonuçlar, zayıf olanlar dahil, [duyuru yazısında](https://www.singularityrd.com/blog-singularity-frontier-tr.html).
@@ -55,12 +58,14 @@ Türkçe için ayarlanmış olmak da tek başına yetmiyor. 33 açık modeli Tü
 
 ## Hangi Türkçe yapay zekâ modelini seçmelisiniz?
 
-| İhtiyacınız | Bakmanız gereken |
+| İhtiyacınız | Size uygun model |
 | --- | --- |
-| Güvenlik alarmlarını incelemek, olay araştırmak | Bu iş için eğitilmiş bir model: Singularity Frontier |
-| Verinin kurumdan çıkmaması | Kendi sunucunuzda çalışan bir model: Singularity Frontier veya açık ağırlıklı modeller |
-| Kendi Türkçe uygulamanızı geliştirmek | İndirilebilen açık bir model: BİLGE |
-| Tez, ders veya deney | Üniversitelerin açık modelleri: TURNA, Turkish-Gemma |
+| Hem günlük işler hem güvenlik için tek model | **Singularity Frontier.** Türkçe yazışır, belge ve veri inceler, kod yazar, güvenlik olaylarını araştırır. |
+| Güvenlik alarmlarını incelemek, olay araştırmak | **Singularity Frontier.** Bu iş için eğitildi. Alarmı inceler, kanıtını gösterir, önemli kararı size bırakır. |
+| Kodda hata bulup düzeltmek | **Singularity Frontier.** Bu işi ölçen SWE-sweep’te 13,8 aldı (kendi ölçümümüz), Claude Opus 5.6 ise 11,5. |
+| Verinin kurumdan çıkmaması | **Singularity Frontier.** Kendi sunucunuza kurulur, internetsiz de çalışır. Kurulumu kendiniz yapacaksanız açık ağırlıklı modeller de olur. |
+| Kendi Türkçe uygulamanızı sıfırdan geliştirmek | **BİLGE.** İndirip üzerine kendi uygulamanızı kurarsınız. |
+| Tez, ders veya deney | **TURNA ve Turkish-Gemma.** Üniversitelerin açık modelleri. |
 
 Karar vermeden önce modeli kendi işinizle deneyin:
 
@@ -78,7 +83,7 @@ Evet. Singularity Frontier, TÜBİTAK’ın BİLGE ailesi, Boğaziçi Üniversit
 
 ### En iyi Türkçe yapay zekâ modeli hangisi?
 
-İşe göre değişir. Güvenlik ve kurum içi kullanım için Singularity Frontier, kendi uygulamanızı geliştirmek için BİLGE, araştırma için üniversitelerin modelleri uygundur. Bu modelleri aynı koşullarda karşılaştıran bağımsız bir test bilmiyoruz, kendi örneklerinizle deneyin.
+İşe göre değişir. Hem genel kullanım hem siber güvenlik için Singularity Frontier, kendi uygulamanızı geliştirmek için BİLGE, araştırma için üniversitelerin modelleri uygundur. Bu modelleri aynı koşullarda karşılaştıran bağımsız bir test bilmiyoruz, kendi örneklerinizle deneyin.
 
 ### Yerli yapay zekâ modelleri hangileri?
 

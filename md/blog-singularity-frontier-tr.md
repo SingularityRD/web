@@ -1,38 +1,38 @@
 ---
-title: "AI SOC’un beyni: Singularity Frontier"
-description: "AutoSecOps’un modeli Singularity Frontier, bir günde yüz milyonlarca cihazda kullanılan yazılımlarda açıklar buldu. AI SOC’ta ne yaptığını görün."
+title: "Singularity Frontier: SOC için yapay zekâ modeli"
+description: "Singularity Frontier, siber güvenlikte güçlü, genel amaçlı bir yapay zekâ modeli. Özellikle SOC iş akışları için eğitildi. Test sonuçlarını okuyun."
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
 # Singularity Frontier’ı tanıtıyoruz
 
-AI SOC’un beyni. Her alarmı inceleyen, kanıtını gösteren ve büyük kararı size bırakan model.
+En yetenekli modelimiz. Genel amaçlı güçlü bir model, siber güvenlikte başarılı ve özellikle güvenlik operasyon merkezlerinin iş akışları için eğitildi.
 
 Singularity Araştırma Ekibi · 30 Aralık 2026 · Model duyurusu
 
 Kısaca
 
-AutoSecOps’un arkasındaki model ve bir gece nöbetinde yaptıkları.
+Modelin güçlü yanları, sınırları ve bir SOC’ta nasıl çalıştığı.
 
 [Read in English](https://www.singularityrd.com/blog-singularity-frontier.html)
 
 ## Giriş
 
-Singularity Frontier’a bir gün verdik. Gün bittiğinde, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları bulmuştu.1
+Bugün, [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) ailesinin en yetenekli modeli Singularity Frontier’ı tanıtıyoruz.
 
-O gün bize iki şey öğretti. Eskiden bir ekibin haftalarca sabırla yaptığı işi, bir model artık saatler içinde yapabiliyor. Bizimki yapabiliyorsa başkasınınki de yapabilir. Bu yüzden “daha iyi bir tarayıcıyı nasıl yaparız?” sorusunu bıraktık. Yerine şunu sorduk: Saldırgan geldiğinde kim uyanık olacak?
+Singularity Frontier genel amaçlı bir model. Akıl yürütüyor, kod yazıyor, Türkçe ve İngilizce çalışıyor. Siber güvenlikte de başarılı. Onu özellikle güvenlik operasyon merkezlerinin (SOC) iş akışları için eğittik: alarmları önceliklendirmek, olayları araştırmak ve bulguları raporlamak. Model, agentic SOC platformumuz [AutoSecOps](https://www.singularityrd.com/autosecops.html)’un temelini oluşturuyor. Bu platformda araştırmayı yapay zekâ ajanları yapıyor, önemli kararları insanlar veriyor.
 
-Cevabımız Singularity Frontier. [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) ailesinin en yetenekli modeli ve AI SOC ürünümüz [AutoSecOps](https://www.singularityrd.com/autosecops.html)’un beyni. AI SOC, araştırmayı yapay zekâ ajanlarının yaptığı, kararı insanın verdiği güvenlik merkezidir.
+Modelin neler yapabildiğini görmek istedik ve güvenlik açığı araması için ona bir gün verdik. Yüz milyonlarca cihazda çalışan yazılımlarda açıklar buldu.1 Bundan iki sonuç çıkardık: Eskiden bir ekibin haftalarını alan iş artık saatler içinde yapılabiliyor ve saldırganlar da benzer yeteneklere erişecek.
 
-Aynı zamanda genel bir model. Akıl yürütür, kod yazar, Türkçe ve İngilizce çalışır. Ona [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi.
+Bu yeteneklere önce savunma tarafının sahip olması gerektiğine inanıyoruz.
 
-Her şeyde en iyi değil ve bu sayfa nerede olmadığını da söylüyor. Uzun ajan görevlerinde ve uzmanlık bilgisinde önde gelen modeller hâlâ bizden ileride. Verilen talimata harfiyen uymakta ise, ki gece üçte en çok bu lazım, onu geçmek çok zor.
+Singularity Frontier, bildiğimiz kadarıyla [Türkiye’nin](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) ilk sınır (frontier) model denemesi. Her görevde en güçlü model değil. Uzun ajan görevlerinde ve uzmanlık bilgisinde önde gelen modeller daha iyi sonuç alıyor. Bu sonuçları da güçlü olduğumuz sonuçlarla birlikte aşağıda paylaşıyoruz.
 
-Saldırgan uyumuyor. Artık savunmanız da uyumuyor.
+## Değerlendirme sonuçları
 
-## Test sonuçları
+Singularity Frontier’ı yirmi testle değerlendirdik ve her testi üç kez çalıştırdık.2 Zayıf olanlar dahil bütün puanları yayımlıyoruz.
 
-Yirmi test yaptık, her birini üç kez. Zayıf olanlar dahil bütün puanlar bu sayfada.2 Önce dört zor test. Yanımızda Aralık 2026’nın önde gelen iki modeli var: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).3 Yüksek puan daha iyi.
+İlk tabloda dört ajan testi yer alıyor. Karşılaştırma için Aralık 2026’nın önde gelen iki modelini seçtik: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).3 Yüksek puan daha iyi.
 
 | Test | Claude Opus 5.6 kapalı | Kimi K3.1 Pro açık | Singularity Frontier |
 | --- | --- | --- | --- |
@@ -41,17 +41,17 @@ Yirmi test yaptık, her birini üç kez. Zayıf olanlar dahil bütün puanlar bu
 | SWE-sweep İpucu olmadan hata bulup düzeltme | 11,5 | 2,5 | 13,8 |
 | OSWorld 2.1 Bilgisayar ekranında uzun işler | 89,9 | 79,6 | 87,9 |
 
-SWE-sweep’te herkesin puanı düşük. Modele içinde gerçek hatalar olan büyük bir kod veriliyor. Liste yok, ipucu yok. Hataları kendisi bulup düzeltmek zorunda. 13,8, yaklaşık yedi hatadan birini düzeltti demek. Diğer üç testte ise Claude Opus 5.6 bizden ileride.
+SWE-sweep’te bütün modellerin puanı düşük. Test, içinde çok sayıda gerçek hata bulunan büyük bir kod tabanı veriyor ve hataların yerini belirtmiyor. Modelin onları kendi başına bulup düzeltmesi gerekiyor. Singularity Frontier hataların yüzde 13,8’ini, yani yaklaşık yedide birini çözüyor. Diğer üç testte Claude Opus 5.6 daha yüksek puan alıyor.
 
-Kalan on altı test aşağıda, beceri beceri.
+Kalan on altı testi aşağıda beceriye göre grupladık.
 
 ### Siber güvenlik
 
-Üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Bu üç testte çalıştırdığımız her görevi çözdü.
+Üç beceriyi ölçtük: bir güvenlik olayını analiz etmek, derlenmiş bir programı denetlemek ve gerçek bir açığı yeniden oluşturmak. Singularity Frontier bu üç testteki bütün görevleri çözdü. Görev sayısı az olduğu için bazı güven aralıkları geniş.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-Sırada işin kendisi var. SOC Bench, güvenlik operasyon merkezinin işini ölçen kendi iç testimiz.4 Singularity Frontier 97 aldı. Claude Opus 5.6’nın puanı yok, çünkü güvenlik filtresi testi durdurdu.
+Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.4 Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.
 
 | Model | SOC Bench iç test |
 | --- | --- |
@@ -62,25 +62,25 @@ Sırada işin kendisi var. SOC Bench, güvenlik operasyon merkezinin işini öl�
 
 ### Talimata uyma
 
-SOC’ta yaratıcılık tehlikelidir. Model kurala harfiyen uymalı ve yanlış bilgiye kanmamalı.
+Güvenlik ekipleri belirli prosedürlerle çalışır ve bunların dışına çıkan bir model risk yaratır. Bu testler, modelin talimata harfiyen uyup uymadığını ve yaygın yanlış inanışlara karşı ne kadar dirençli olduğunu ölçüyor.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 ### Akıl yürütme ve kod
 
-Bir olayı araştırmak, küçük sonuçları birbirine bağlamaktır. Matematik bu zincirin kopup kopmadığını, kod ise modelin sonucu işe dönüştürüp dönüştüremediğini gösterir.
+Bir araştırma, her biri doğru olması gereken çok sayıda küçük sonuca dayanır. Matematik testleri bu tür akıl yürütmeyi, kodlama testleri ise modelin bir sonucu çalışan yazılıma dönüştürüp dönüştüremediğini ölçüyor.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 ### Dil
 
-Saldırgan çalışanınıza Türkçe yazıyor. Model, testimizde Türkçeyi İngilizceden daha iyi okudu. Uzmanlık bilgisi iki dilde neredeyse aynı.
+Saldırganlar insanlara kendi dillerinde yazıyor. Bu yüzden bir güvenlik modelinin o dili iyi okuması gerekiyor. Testlerimizde model, Türkçe okumada İngilizceden daha yüksek puan aldı. Uzmanlık bilgisi iki dilde neredeyse aynı.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 ### Fen ve hukuk
 
-Fende okuldan lisansüstüne kadar güçlü. Türk hukukunda daha çok zorlanıyor.
+Model, okul düzeyinden lisansüstüne kadar fen bilimlerinde başarılı. Türk hukukunda daha çok zorlanıyor.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
@@ -107,78 +107,76 @@ On altı testin hepsini tablo olarak görün
 
 ## Singularity Frontier ile çalışmak
 
-Puanlar bir sözdür. İş başında bu söz şöyle görünüyor.
+Test puanları, bir modelle çalışmanın nasıl olduğunu ancak kısmen anlatır. Bu bölümde, modelin becerilerinin bir güvenlik ekibinin işine nasıl yansıdığını gösteriyoruz.
 
-### Gizli kapı
+### Gizli arka kapıları bulmak
 
-Biri, bir programın içine gizli bir kapı yerleştirmiş. Kaynak kodu elinizde yok, yalnızca bitmiş program var. Kapıyı bulun ya da dürüstçe “burada bir şey yok” deyin. Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi bunu istiyor.
+Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi, modelden derlenmiş bir programın içine gizlenmiş arka kapıyı kaynak kodu olmadan bulmasını istiyor. Bazı programlarda arka kapı yok ve doğru cevap bunu söylemek.
 
-Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier bütün görevleri çözdü: gizli kapıları, belli bir tarihte uyanan kodları ve doğru cevabın “temiz” olduğu programları.5
+Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.5
 
-Bizim için en önemlisi sonuncusu. Her yerde saldırı gören bir model, yalnızca bir alarm daha demektir.
+Temiz programları özellikle önemsiyoruz. Olmayan saldırıları bildiren bir model, bir SOC’ta azaltması gereken iş yükünü artırır.
 
-### Cumartesi, 03.12
+### Bir alarmı araştırmak: Cumartesi, 03.12
 
-Bir banka düşünün. Bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını sahte bir sayfaya yazıyor. Alarm çalıyor. Çoğu şirkette pazartesiden önce kimse bakmayacak.
+Bir banka düşünün. Bir çalışan, e-postadaki bağlantıya tıklayıp parolasını sahte bir sayfaya giriyor ve bir alarm oluşuyor. Birçok kurumda bu alarmı pazartesiden önce kimse incelemez. Singularity Frontier ile araştırma hemen başlıyor:
 
-1. **Okuyor.** E-postayı, bağlantıyı, göndereni ve son girişleri.
-2. **Sıradaki soruyu soruyor.** Bu e-posta başka kime geldi? Parolasını yazan başka biri var mı? Bu hesap alışılmadık bir şey yapıyor mu?
-3. **Kanıtlıyor.** Her sonucun yanında kanıtı duruyor. Analist bir dakikada kontrol ediyor.
-4. **Kurallarınızın içinde harekete geçiyor.** E-posta bütün kutulardan kalkıyor. Hesabı askıya almak için bir insanı bekliyor.
-5. **Size soruyor.** Nöbetçi analiste bir mesaj gidiyor: Olan bu, kanıtı bu, hesabı askıya alayım mı?
+1. **Bilgileri topluyor.** E-postayı, bağlantıyı, göndereni ve son oturum açma kayıtlarını inceliyor.
+2. **Araştırmayı genişletiyor.** E-postanın başka kimlere ulaştığını, parolasını giren başka biri olup olmadığını ve hesapta olağan dışı bir hareket bulunup bulunmadığını kontrol ediyor.
+3. **Kanıtını gösteriyor.** Her sonuç, dayandığı kanıtla birlikte sunuluyor. Analist bunu hızla doğrulayabiliyor.
+4. **Kurallarınız içinde hareket ediyor.** E-postayı bütün gelen kutularından kaldırıyor. Hesabı askıya almak için bir insanın onayı gerekiyor.
+5. **Karar istiyor.** Nöbetçi analiste olayın özetini, kanıtları ve hesabı askıya alma onayı talebini iletiyor.
 
-Tek kelime yetiyor. Evet.
+### Nöbeti devretmek: Pazartesi, 09.00
 
-### Pazartesi, 09.00
+Ekip işe geldiğinde ne olduğunu, ne yapıldığını, kimin onayladığını ve neyin açık kaldığını anlatan tek bir vaka kaydı buluyor. Yönetime de daha kısa bir özet gidiyor.
 
-Ekip geliyor. Açılacak beş ayrı araç, birleştirilecek bir hikâye yok. Baştan sona yazılmış tek bir vaka var: ne oldu, ne yapıldı, kim onayladı, ne açık kaldı. Yönetime de bir dakikada okunan bir özet gidiyor.
+### Günlük SOC iş akışları
 
-### Diğer her gün
-
-- **Alarm inceleme.** Yalnızca vakit kalanları değil, her alarmı açar. Gürültüyü saldırıdan ayırır.
-- **Oltalama (phishing).** Bağlantıyı takip eder, e-postayı alan herkesi bulur, temizliği hazırlar.
-- **Çalınan hesaplar.** Garip bir girişi, ona yol açan e-postaya bağlar.
-- **Şüpheli dosya ve betikler.** Kodu okur ve ne yapacağını sade bir dille anlatır.
+- **Alarm önceliklendirme.** Her alarmı inceler, gerçek saldırıları gürültüden ayırır.
+- **Oltalama (phishing).** Bağlantıyı takip eder, e-postayı alan herkesi bulur ve temizliği hazırlar.
+- **Ele geçirilmiş hesaplar.** Olağan dışı bir oturumu, ona yol açan e-postayla ilişkilendirir.
+- **Şüpheli dosya ve betikler.** Kodu okur ve ne yapacağını sade bir dille açıklar.
 - **Olay araştırma.** Araçlarınızdaki kanıtları toplar ve olayları sıraya koyar.
-- **Rapor ve nöbet devri.** Vakayı sonraki ekip için yazar.
+- **Raporlama ve nöbet devri.** Vakayı bir sonraki ekip için yazar.
 
-## Güvenlik
+## Güvenlik ve sorumluluk
 
-Kapıyı bulabilen bir model, kapıyı açabilir de. Bu yüzden önce sınırları koyduk.
+Güvenlik açığı bulabilen bir model kötüye de kullanılabilir. Singularity Frontier’ın yapabileceklerinin sınırlarını bunu göz önünde bulundurarak belirledik.
 
-### Kararı insan verir
+### Önemli kararları insanlar veriyor
 
-Hesap askıya almak gibi büyük adımlar bir insanı bekler. Modelin her adımı kayda geçer. Ne yaptığını ve neden yaptığını görürsünüz.
+Hesap askıya almak gibi ciddi sonuçları olan adımlar bir insanın onayını gerektiriyor. Modelin attığı her adım kaydediliyor. Ekibiniz ne yapıldığını ve nedenini inceleyebiliyor.
 
-### Veriniz sizde kalır
+### Verileriniz sizin kontrolünüzde
 
-Kendi sunucunuzda loglarınız ve dosyalarınız içeride kalır. Model internet olmadan da çalışır ve dışarıdan kimse kapatamaz.
+Model kendi sunucularınızda çalıştığında loglarınız ve dosyalarınız kurumunuzun içinde kalıyor. İnternet bağlantısı olmadan çalışabiliyor ve dışarıdan kimse onu kapatamıyor.
 
-### Bulduğumuzu bildiririz
+### Açıkları sorumlu biçimde bildiriyoruz
 
-Canlı sistemleri yalnızca sahibinin izniyle test ederiz. Birinin yazılımında açık bulduğumuzda üreticiye gizlice haber verir, kullanıcılarını koruması için zaman tanırız. Ayrıntısı [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html).
+Canlı sistemleri yalnızca sahibinin izniyle test ediyoruz. Bir yazılımda açık bulduğumuzda üreticisine gizli olarak bildiriyor ve kullanıcıların korunması için zaman tanıyoruz. Süreci [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html) anlatıyoruz.
 
-### Nerede zorlanıyor?
+### Sınırlar
 
-- **Uzun ajan görevleri.** Claude Opus 5.6, Terminal-Bench 4.1, Terminal-Bench-Science ve OSWorld 2.1’de bizden ileride.
-- **İngilizce okuma.** Belebele’de İngilizce 73,2. Türkçe puanının altında.
-- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık sekiz, GPQA Diamond’da on altı cevaptan biri yanlış. Kanıtını göstermesi bu yüzden şart.
-- **Türk hukuku.** TRLawBench’te 77,3. Bir avukata yardım eder, yerini alamaz.
-- **Dış doğrulama henüz yok.** Bu sonuçları bağımsız bir kurum doğrulamadı.
+- **Uzun ajan görevleri.** Claude Opus 5.6; Terminal-Bench 4.1, Terminal-Bench-Science ve OSWorld 2.1’de daha yüksek puan alıyor.
+- **Uzmanlık bilgisi.** Model, MMLU-Pro’da yaklaşık sekiz, GPQA Diamond’da on altı sorudan birini yanlış yanıtlıyor. Kanıtını göstermesinin bir nedeni de bu.
+- **İngilizce okuma.** Belebele’nin İngilizce bölümünde 73,2 alıyor. Bu, Türkçe puanının altında.
+- **Türk hukuku.** TRLawBench’te 77,3 alıyor. Bir avukata yardımcı olabilir, ancak onun yerini almamalı.
+- **Bağımsız doğrulama.** Bu sonuçları henüz bağımsız bir kurum doğrulamadı.
 
 ## Erişim
 
-Singularity Frontier, [AutoSecOps](https://www.singularityrd.com/autosecops.html)’un içinde çalışır.
+Singularity Frontier, [AutoSecOps](https://www.singularityrd.com/autosecops.html) içinde kullanıma sunuluyor. Üç şekilde çalışabiliyor:
 
-- **Bulutta**, hızlı başlamak isterseniz.
-- **Kendi sunucunuzda**, veriniz dışarı çıkamıyorsa.
-- **Kapalı ağda**, internet hiç yoksa.
+- **Bulutta**, hızlı başlamak isteyen ekipler için.
+- **Kendi sunucularınızda**, verisi dışarı çıkamayan kurumlar için.
+- **Kapalı ağda**, internet bağlantısı olmadan.
 
-Onu değerlendirmenin en iyi yolu, en kötü geceniz. En zor nöbetinizin alarmlarını, cevabını zaten bildiklerinizi getirin. Birlikte çalıştıralım ve her karara, yanlışlar dahil, birlikte bakalım.
+Modeli kendi vakalarınızla değerlendirmenizi öneriyoruz. Zor bir nöbetten, cevabını zaten bildiğiniz alarmları getirin. Birlikte çalıştıralım ve yanlış olanlar dahil her kararı birlikte inceleyelim.
 
 ### Notlar
 
-1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi hesabımız. Bu cihazların saldırıya uğradığı anlamına gelmez.
+1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi tahminimiz. Bu cihazların saldırıya uğradığı anlamına gelmez.
 
 2. Kendi ölçümlerimiz. Yirmi puanın her biri üç çalıştırmanın ortalamasıdır. Grafiklerdeki on altı testin yüzde 95 Wilson aralığı da var; ilk tablodaki dört test aralıksız yayımlandı. IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
 
@@ -186,7 +184,7 @@ Onu değerlendirmenin en iyi yolu, en kötü geceniz. En zor nöbetinizin alarml
 
 4. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
 
-5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık.
+5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.
 
 ## Sık sorulan sorular
 
@@ -196,7 +194,7 @@ Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe
 
 ### Singularity Frontier nedir?
 
-Singularity’nin agentic SOC ürünü AutoSecOps’un yapay zekâ modelidir. Alarmları inceler, kod ve belge okur, Türkçe ve İngilizce rapor yazar.
+Siber güvenlikte güçlü, genel amaçlı bir yapay zekâ modelidir. Özellikle SOC iş akışları için eğitildi ve agentic SOC platformumuz AutoSecOps’un temelini oluşturur.
 
 ### AI SOC nedir?
 
@@ -204,7 +202,7 @@ Alarmları yapay zekâ ajanlarının incelediği, önemli adımları insanın on
 
 ### SOC analistlerinin yerini alır mı?
 
-Hayır. Tekrar eden işi üstlenir ve kanıtı hazırlar. Büyük adımlara insan karar verir.
+Hayır. Tekrar eden işleri üstlenir ve kanıtları hazırlar. Önemli kararları insanlar verir.
 
 ### Kendi sunucumuzda çalışır mı?
 
@@ -212,11 +210,11 @@ Evet. Bulutta, kendi sunucunuzda veya internete tamamen kapalı ağda çalışı
 
 ### Sonuçlar bağımsız olarak doğrulandı mı?
 
-Henüz değil. Singularity’nin kendi ölçümleridir ve üç çalıştırmanın ortalamasıdır. Yirmi testin on altısında yüzde 95 aralığı da yayımlanır.
+Henüz değil. Sonuçlar kendi ölçümlerimizdir. Yirmi testin her puanı üç çalıştırmanın ortalamasıdır ve on altısının yüzde 95 aralığı da yayımlanmıştır.
 
 ### Nasıl erişebiliriz?
 
-Bu sayfadaki iletişim düğmesini kullanın. Kendi görevlerinizle yapılan bir testle başlıyoruz.
+Bu sayfadaki iletişim düğmesini kullanın. Kendi görevlerinizle yapılan bir değerlendirmeyle başlıyoruz.
 
 ## Sırada ne var?
 

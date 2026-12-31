@@ -79,7 +79,7 @@ Paid closed models, each at medium reasoning effort: Artificial Analysis Intelli
 
 Model release
 
-### Singularity Frontier: the brain of the AI SOC
+### Singularity Frontier: an AI model for the SOC
 
 The model behind AutoSecOps, what it does on a night shift, and every test score.
 

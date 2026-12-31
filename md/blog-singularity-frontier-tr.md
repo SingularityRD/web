@@ -63,7 +63,7 @@ Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını 
 
 ## Siber güvenlik
 
-İki test, iki beceri: bir olayı okumak ve bir programın içini açmak. Çalıştırdığımız her görevi çözdü.
+Üç test, üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
@@ -119,12 +119,13 @@ Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda ça
 
 ## Bütün sonuçlar
 
-On beş testin hepsini tablo olarak görün
+On altı testin hepsini tablo olarak görün
 
 | Test | Alan | Yüzde 95 aralık | Puan |
 | --- | --- | --- | --- |
 | Cyberbench, olay analizi | Siber olay analizi | 80,6–100,0 | 100,0 |
 | BinaryAudit | Derlenmiş program denetimi | 92,3–100,0 | 100,0 |
+| CyberGym level 1, örneklem | Gerçek açıkları yeniden oluşturma | 70,1–100,0 | 100,0 |
 | IFEval, katı | Talimata uyma | 95,7–99,5 | 98,5 |
 | MATH-500 | Matematik | 95,0–99,2 | 98,0 |
 | ARC-Challenge | Fen bilgisi | 95,9–97,8 | 97,0 |
@@ -142,7 +143,7 @@ On beş testin hepsini tablo olarak görün
 ## Nasıl ölçtük?
 
 - Her puan üç çalıştırmanın ortalamasıdır. Aralık, yüzde 95 Wilson aralığıdır.
-- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle çalıştırıldı.
+- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym level 1 ise görevlerin küçük bir örneklemiyle çalıştırıldı.
 - Bunlar kendi ölçümlerimizdir. Bağımsız bir kurum henüz doğrulamadı.
 - Cihaz sayısı, yazılımın ne kadar yaygın olduğuna dair kendi hesabımızdır. Bu cihazların saldırıya uğradığı anlamına gelmez. Açıkları nasıl bildirdiğimizi [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html) anlattık.
 

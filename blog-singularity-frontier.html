@@ -43,7 +43,7 @@
   {
    "@type": "BlogPosting",
    "@id": "https://www.singularityrd.com/blog-singularity-frontier.html#article",
-   "headline": "Singularity Frontier: the brain of the AI SOC",
+   "headline": "Introducing Singularity Frontier",
    "description": "Singularity Frontier is the model behind AutoSecOps. In one day it found flaws in software on hundreds of millions of devices. See what it does in a SOC.",
    "url": "https://www.singularityrd.com/blog-singularity-frontier.html",
    "mainEntityOfPage": "https://www.singularityrd.com/blog-singularity-frontier.html",
@@ -88,7 +88,7 @@
     {
      "@type": "ListItem",
      "position": 3,
-     "name": "Singularity Frontier: the brain of the AI SOC",
+     "name": "Introducing Singularity Frontier",
      "item": "https://www.singularityrd.com/blog-singularity-frontier.html"
     }
    ]
@@ -172,72 +172,81 @@
   <div class="sky"><canvas id="c-show" aria-hidden="true"></canvas></div>
   <section class="wrap" id="lead">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Singularity</a><i>/</i><a href="foundation-models.html">Foundation Models</a><i>/</i><span aria-current="page">Introducing Singularity Frontier</span></nav>
-    <h1>Singularity Frontier: the brain of the AI SOC</h1>
-    <p class="lede">Meet Singularity Frontier. In a single day it found vulnerabilities in software that runs on hundreds of millions of devices. Now it works the night shift in your SOC.</p>
+    <h1>Introducing Singularity Frontier</h1>
+    <p class="lede">The brain of the AI SOC. A model that investigates every alert, shows its proof and leaves the big decisions to you.</p>
     <p class="meta">Singularity Research Team · December 30, 2026 · Model release</p>
   </section>
 </div>
 <article class="read" data-tone="white" aria-label="Introducing Singularity Frontier"><div class="wrap cols2">
-<aside><p class="post-meta">The short version</p><p>The model behind AutoSecOps. It investigates every alert, shows its evidence and asks before the big steps.</p><p><a href="blog-singularity-frontier-tr.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
+<aside><p class="post-meta">The short version</p><p>The model behind AutoSecOps, and what it does on a night shift.</p><nav class="toc" aria-label="On this page"><a href="#introduction">Introduction</a><a href="#benchmarks">Benchmarks</a><a href="#working-with-it">Working with Singularity Frontier</a><a href="#safety">Safety</a><a href="#availability">Availability</a></nav><p><a href="blog-singularity-frontier-tr.html" hreflang="tr" lang="tr">Türkçe oku</a></p></aside>
 <div class="prose">
-<p>We gave it one day. By the end of it, Singularity Frontier had found vulnerabilities in software that runs on hundreds of millions of devices.</p>
-<p>Attackers will soon have models that can do the same. Some already do. The question is who gets there first, and what is awake on your side when they arrive.</p>
+<h2 id="introduction">Introduction</h2>
+<p>We gave Singularity Frontier one day. By the end of it, the model had found vulnerabilities in software that runs on hundreds of millions of devices.<sup>1</sup></p>
+<p>That day told us two things. A model can now do in hours what used to take a team weeks of patience. And if ours can do it, someone else’s can too. So we stopped asking how to build a better scanner, and started asking who should be awake when the attacker arrives.</p>
+<p>Singularity Frontier is our answer. It is the most capable of the <a href="foundation-models.html">Singularity Foundation Models</a> and the brain of <a href="autosecops.html">AutoSecOps</a>, our AI SOC: a security operations center where AI agents investigate and people decide.</p>
+<p>It is also a general model. It reasons, writes code and works in Turkish and English. It is one of the largest <a href="ai-model-turkiye.html">AI models from Türkiye</a> and, to our knowledge, the country’s first attempt at a frontier model.</p>
+<p>It is not the best at everything, and this page says where. On general knowledge, the leading models are still ahead of us. On following an instruction exactly, which matters most at three in the morning, it is very hard to beat.</p>
 <blockquote>Attackers do not sleep. Now your defense does not either.</blockquote>
-<p>Today we are introducing Singularity Frontier, the newest of the <a href="foundation-models.html">Singularity Foundation Models</a> and one of the largest <a href="ai-model-turkiye.html">AI models from Türkiye</a>. We designed it for the AI SOC, the security operations center where AI agents do the investigating and people make the decisions. It is the brain of <a href="autosecops.html">AutoSecOps</a>.</p>
-<h2>It looks for what someone hid</h2>
-<p>Imagine a program with a secret door built into it. You do not get the source code, only the finished program. Find the door, or say honestly that there is none. This is <a href="https://quesma.com/benchmarks/binaryaudit/">BinaryAudit</a>, a public test made by Quesma.</p>
-<p>When Quesma introduced the test, it wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: hidden doors, code that wakes up on a certain date, and clean programs where the right answer is “nothing here”.</p>
-<p><small>The two numbers were not measured the same way, so do not read them as a ranking. The tasks and their answers are public, and no independent lab has repeated our run yet.</small></p>
-<h2>Saturday, 03:12</h2>
-<p>Someone at a bank clicks a link in an email and types a password into a fake page. The alert goes off. In most companies, nobody will look at it before Monday.</p>
-<ol><li><strong>It reads.</strong> The email, the link, the sender, the last sign-ins. In Turkish or in English.</li><li><strong>It asks the next question.</strong> Who else received this? Did anyone else type a password? Is that account doing something new?</li><li><strong>It proves it.</strong> Each conclusion comes with the evidence next to it, so your analyst can check it in a minute.</li><li><strong>It acts, inside your rules.</strong> The email leaves every inbox. Suspending an account waits for a person to say yes.</li><li><strong>It writes the story.</strong> By morning there is one case, start to finish, instead of five tools and a guess.</li></ol>
-<h2>What it does in a SOC</h2>
-<ul><li><strong>Alert triage.</strong> It opens every alert, not only the ones someone has time for, and separates the noise from the attack.</li><li><strong>Phishing.</strong> It follows the link, finds everyone who got the email and prepares the clean-up.</li><li><strong>Stolen accounts.</strong> It connects a strange sign-in to the email that caused it.</li><li><strong>Suspicious files and scripts.</strong> It reads the code and says in plain words what it would do.</li><li><strong>Investigation.</strong> It gathers the evidence across your tools and puts events in order.</li><li><strong>Reports and handover.</strong> It writes the case for the next shift, and a short version for management.</li></ul>
-<h2>Security, measured</h2>
-<p>Three tests, three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.</p>
+<h2 id="benchmarks">Benchmarks</h2>
+<p>We ran sixteen tests, three times each, and we publish all of them.<sup>2</sup> First, how the model compares. For each test we picked one leading closed model and one leading open-weight model with a published score.<sup>3</sup></p>
+<div class="tw"><table><thead><tr><th scope="col">Test</th><th scope="col">Closed model</th><th scope="col">Open model</th><th scope="col">Singularity Frontier</th></tr></thead><tbody><tr><td>IFEval</td><td>GPT-5: 95.4</td><td>Kimi K2.6: 94.5</td><td>98.5</td></tr><tr><td>HumanEval</td><td>Claude Mythos 5: 98.8</td><td>DeepSeek V4 Pro: 97.8</td><td>97.0</td></tr><tr><td>AIME</td><td>GPT-5.2: 99.0</td><td>Kimi K2 Thinking: 99.1</td><td>93.3</td></tr><tr><td>MMLU-Pro, English</td><td>Gemini 3 Pro: 90.0</td><td>DeepSeek V4 Pro: 87.5</td><td>82.7</td></tr><tr><td>GPQA Diamond</td><td>GPT-6.3 Astra: 96.6</td><td>Kimi K3.1 Pro: 94.2</td><td>79.8</td></tr></tbody></table></div>
+
+<h3>Security</h3>
+<p>Three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.</p>
 <figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
 <ul aria-hidden="true"><li title="Cyberbench, incident analysis: 100.0 (80.6–100.0)"><span>Security incident analysis<small>Cyberbench, incident analysis</small></span><i><u style="left:61.28%;width:38.72%"></u><s style="left:100.00%"></s></i><b>100.0</b></li><li title="BinaryAudit: 100.0 (92.3–100.0)"><span>Auditing compiled programs<small>BinaryAudit</small></span><i><u style="left:84.58%;width:15.42%"></u><s style="left:100.00%"></s></i><b>100.0</b></li><li title="CyberGym, sample: 100.0 (70.1–100.0)"><span>Reproducing real vulnerabilities<small>CyberGym, sample</small></span><i><u style="left:40.17%;width:59.83%"></u><s style="left:100.00%"></s></i><b>100.0</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>It does what you tell it</h2>
+<h3>Following instructions</h3>
 <p>In a SOC, creative is dangerous. The model has to follow the playbook word for word and not fall for a false claim.</p>
 <figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
 <ul aria-hidden="true"><li title="IFEval, strict: 98.5 (95.7–99.5)"><span>Following instructions<small>IFEval, strict</small></span><i><u style="left:91.37%;width:7.61%"></u><s style="left:97.00%"></s></i><b>98.5</b></li><li title="TruthfulQA, mc1: 96.8 (95.4–97.8)"><span>Resisting false beliefs<small>TruthfulQA, mc1</small></span><i><u style="left:90.76%;width:4.88%"></u><s style="left:93.64%"></s></i><b>96.8</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>It reasons step by step</h2>
-<p>An investigation is a chain of small conclusions. Mathematics is a good way to test whether the chain holds.</p>
+<h3>Reasoning and code</h3>
+<p>An investigation is a chain of small conclusions. Mathematics shows whether the chain holds. Code shows whether the model can act on it.</p>
 <figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
-<ul aria-hidden="true"><li title="MATH-500: 98.0 (95.0–99.2)"><span>Mathematics<small>MATH-500</small></span><i><u style="left:89.94%;width:8.50%"></u><s style="left:96.00%"></s></i><b>98.0</b></li><li title="GSM8K: 97.0 (94.4–98.4)"><span>Math word problems<small>GSM8K</small></span><i><u style="left:88.80%;width:8.03%"></u><s style="left:94.00%"></s></i><b>97.0</b></li><li title="AIME 2024 + 2025: 93.3 (84.1–97.4)"><span>Competition mathematics<small>AIME 2024 + 2025</small></span><i><u style="left:68.15%;width:26.61%"></u><s style="left:86.67%"></s></i><b>93.3</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
+<ul aria-hidden="true"><li title="MATH-500: 98.0 (95.0–99.2)"><span>Mathematics<small>MATH-500</small></span><i><u style="left:89.94%;width:8.50%"></u><s style="left:96.00%"></s></i><b>98.0</b></li><li title="GSM8K: 97.0 (94.4–98.4)"><span>Math word problems<small>GSM8K</small></span><i><u style="left:88.80%;width:8.03%"></u><s style="left:94.00%"></s></i><b>97.0</b></li><li title="AIME 2024 + 2025: 93.3 (84.1–97.4)"><span>Competition mathematics<small>AIME 2024 + 2025</small></span><i><u style="left:68.15%;width:26.61%"></u><s style="left:86.67%"></s></i><b>93.3</b></li><li title="HumanEval: 97.0 (93.1–98.7)"><span>Python coding<small>HumanEval</small></span><i><u style="left:86.12%;width:11.26%"></u><s style="left:93.90%"></s></i><b>97.0</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>It writes and reads code</h2>
-<p>It writes the script that cleans up the machine, and explains the one the attacker left behind.</p>
-<figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
-<ul aria-hidden="true"><li title="HumanEval: 97.0 (93.1–98.7)"><span>Python coding<small>HumanEval</small></span><i><u style="left:86.12%;width:11.26%"></u><s style="left:93.90%"></s></i><b>97.0</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
-<figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>It works in your language</h2>
-<p>Attackers write to your people in their own language. The model reads Turkish better than English in our test, and its expert knowledge is almost the same in both.</p>
+<h3>Language</h3>
+<p>Attackers write to your people in their own language. The model read Turkish better than English in our test, and its expert knowledge is almost the same in both.</p>
 <figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
 <ul aria-hidden="true"><li title="Belebele, Turkish: 89.1 (86.9–91.0)"><span>Reading in Turkish<small>Belebele, Turkish</small></span><i><u style="left:73.81%;width:8.15%"></u><s style="left:78.22%"></s></i><b>89.1</b></li><li title="Belebele, English: 73.2 (70.2–76.0)"><span>Reading in English<small>Belebele, English</small></span><i><u style="left:40.47%;width:11.55%"></u><s style="left:46.44%"></s></i><b>73.2</b></li><li title="MMLU-Pro, English: 82.7 (78.0–86.5)"><span>Expert knowledge<small>MMLU-Pro, English</small></span><i><u style="left:55.95%;width:17.11%"></u><s style="left:65.33%"></s></i><b>82.7</b></li><li title="MMLU-Pro, Turkish: 82.0 (77.3–85.9)"><span>Expert knowledge in Turkish<small>MMLU-Pro, Turkish</small></span><i><u style="left:54.51%;width:17.36%"></u><s style="left:64.00%"></s></i><b>82.0</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>It knows the world outside security</h2>
-<p>It is a general model, so we tested science and law as well. It is good at school-level science and weaker at graduate level.</p>
+<h3>Science and law</h3>
+<p>It is good at school-level science, and weaker at graduate level and in Turkish law.</p>
 <figure class="ci" aria-label="Scores and 95 percent confidence intervals. The same values are in the table on this page.">
 <ul aria-hidden="true"><li title="ARC-Challenge: 97.0 (95.9–97.8)"><span>Science<small>ARC-Challenge</small></span><i><u style="left:91.75%;width:3.94%"></u><s style="left:94.03%"></s></i><b>97.0</b></li><li title="GPQA Diamond: 79.8 (73.7–84.8)"><span>Graduate-level science<small>GPQA Diamond</small></span><i><u style="left:47.33%;width:22.27%"></u><s style="left:59.60%"></s></i><b>79.8</b></li><li title="TRLawBench: 77.3 (68.0–84.5)"><span>Turkish law<small>TRLawBench</small></span><i><u style="left:36.08%;width:32.96%"></u><s style="left:54.64%"></s></i><b>77.3</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Dot: score. Line: 95% confidence interval. The axis starts at 50.</figcaption></figure>
-<h2>Next to the leading closed and open models</h2>
-<p>For each test we picked one leading closed model and one leading open-weight model with a published score.</p>
-<div class="tw"><table><thead><tr><th scope="col">Test</th><th scope="col">Closed model</th><th scope="col">Open model</th><th scope="col">Singularity Frontier</th></tr></thead><tbody><tr><td>IFEval</td><td>GPT-5: 95.4</td><td>Kimi K2.6: 94.5</td><td>98.5</td></tr><tr><td>HumanEval</td><td>Claude Mythos 5: 98.8</td><td>DeepSeek V4 Pro: 97.8</td><td>97.0</td></tr><tr><td>AIME</td><td>GPT-5.2: 99.0</td><td>Kimi K2 Thinking: 99.1</td><td>93.3</td></tr><tr><td>MMLU-Pro, English</td><td>Gemini 3 Pro: 90.0</td><td>DeepSeek V4 Pro: 87.5</td><td>82.7</td></tr><tr><td>GPQA Diamond</td><td>GPT-6.3 Astra: 96.6</td><td>Kimi K3.1 Pro: 94.2</td><td>79.8</td></tr></tbody></table></div>
-<p>It leads on following instructions, stays close on code and is behind on general knowledge and graduate science. For a SOC, we care most about the first part: a model that does exactly what the playbook says, inside your building.</p>
-<p><small>Singularity: our own measurement. Others: published by third parties, read in December 2026 (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). They are not always the highest score on that test. Test conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only. For some tests, newer models have no published score.</small></p>
-<h2>You keep the switch</h2>
-<p>Singularity Frontier runs in the cloud, on your own servers or in a network with no internet connection. On your own servers, your logs and files stay inside, and nobody can switch the model off from outside. Every step is recorded. People make the decisions that matter.</p>
-<h2>All the results</h2>
 <details><summary>See all sixteen tests as a table</summary><div class="tw"><table><thead><tr><th scope="col">Benchmark</th><th scope="col">What it tests</th><th scope="col">95% interval</th><th scope="col">Score</th></tr></thead><tbody><tr><td>Cyberbench, incident analysis</td><td>Security incident analysis</td><td>80.6–100.0</td><td>100.0</td></tr><tr><td>BinaryAudit</td><td>Auditing compiled programs</td><td>92.3–100.0</td><td>100.0</td></tr><tr><td>CyberGym, sample</td><td>Reproducing real vulnerabilities</td><td>70.1–100.0</td><td>100.0</td></tr><tr><td>IFEval, strict</td><td>Following instructions</td><td>95.7–99.5</td><td>98.5</td></tr><tr><td>MATH-500</td><td>Mathematics</td><td>95.0–99.2</td><td>98.0</td></tr><tr><td>ARC-Challenge</td><td>Science</td><td>95.9–97.8</td><td>97.0</td></tr><tr><td>GSM8K</td><td>Math word problems</td><td>94.4–98.4</td><td>97.0</td></tr><tr><td>HumanEval</td><td>Python coding</td><td>93.1–98.7</td><td>97.0</td></tr><tr><td>TruthfulQA, mc1</td><td>Resisting false beliefs</td><td>95.4–97.8</td><td>96.8</td></tr><tr><td>AIME 2024 + 2025</td><td>Competition mathematics</td><td>84.1–97.4</td><td>93.3</td></tr><tr><td>Belebele, Turkish</td><td>Reading in Turkish</td><td>86.9–91.0</td><td>89.1</td></tr><tr><td>MMLU-Pro, English</td><td>Expert knowledge</td><td>78.0–86.5</td><td>82.7</td></tr><tr><td>MMLU-Pro, Turkish</td><td>Expert knowledge in Turkish</td><td>77.3–85.9</td><td>82.0</td></tr><tr><td>GPQA Diamond</td><td>Graduate-level science</td><td>73.7–84.8</td><td>79.8</td></tr><tr><td>TRLawBench</td><td>Turkish law</td><td>68.0–84.5</td><td>77.3</td></tr><tr><td>Belebele, English</td><td>Reading in English</td><td>70.2–76.0</td><td>73.2</td></tr></tbody></table></div></details>
-<h2>How we measured</h2>
-<ul><li>Each score is the average of three runs. The interval is the 95% Wilson interval.</li><li>IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.</li><li>These are our own measurements. No independent lab has verified them yet.</li><li>The device count is our own figure for how widely the software is used. It does not mean those devices were attacked. Our <a href="vulnerability-research.html">research page</a> explains how we report what we find.</li></ul>
-<h2>Where it falls short</h2>
-<ul><li><strong>English reading.</strong> 73.2 on Belebele in English, its lowest score.</li><li><strong>Turkish law.</strong> 77.3 on TRLawBench. It helps a lawyer. It cannot replace one.</li><li><strong>Expert knowledge.</strong> About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. This is why it shows its evidence and why a person approves the big steps.</li></ul>
-<h2>Give it your worst night</h2>
-<p>Bring us the alerts from your hardest shift, the ones you already know the answers to. We will run them with you and look at every verdict together, the wrong ones included. Singularity works from offices in Delaware, İstanbul and Seoul.</p>
+<h2 id="working-with-it">Working with Singularity Frontier</h2>
+<p>Scores are a promise. This is what the promise looks like at work.</p>
+<h3>The hidden door</h3>
+<p>Someone has built a secret door into a program. You do not get the source code, only the finished program. Find the door, or say honestly that there is none. That is <a href="https://quesma.com/benchmarks/binaryaudit/">BinaryAudit</a>, a public test made by Quesma.</p>
+<p>When Quesma introduced it, the company wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: the hidden doors, the code that wakes up on a certain date, and the clean programs where the right answer is “nothing here”.<sup>4</sup></p>
+<p>The last kind is the one we care about most. A model that sees an attack everywhere is just another alarm.</p>
+<h3>Saturday, 03:12</h3>
+<p>Picture a bank. Someone clicks a link in an email and types a password into a fake page. The alert goes off. In most companies, nobody will look at it before Monday.</p>
+<ol><li><strong>It reads.</strong> The email, the link, the sender, the last sign-ins.</li><li><strong>It asks the next question.</strong> Who else received this? Did anyone else type a password? Is that account doing something new?</li><li><strong>It proves it.</strong> Every conclusion has its evidence next to it, so an analyst can check it in a minute.</li><li><strong>It acts, inside your rules.</strong> The email leaves every inbox. Suspending the account waits for a person.</li><li><strong>It asks you.</strong> A message reaches the analyst on call: here is what happened, here is the proof, shall I suspend the account?</li></ol>
+<p>One word is enough. Yes.</p>
+<h3>Monday, 09:00</h3>
+<p>The team comes in. There are no five tools to open and no story to piece together. There is one case, written from start to finish: what happened, what was done, who approved it and what is still open. Management gets a version it can read in a minute.</p>
+<h3>Every other day</h3>
+<ul><li><strong>Alert triage.</strong> It opens every alert, not only the ones someone has time for, and separates noise from attack.</li><li><strong>Phishing.</strong> It follows the link, finds everyone who got the email and prepares the clean-up.</li><li><strong>Stolen accounts.</strong> It connects a strange sign-in to the email that caused it.</li><li><strong>Suspicious files and scripts.</strong> It reads the code and says in plain words what it would do.</li><li><strong>Investigation.</strong> It gathers evidence across your tools and puts events in order.</li><li><strong>Reports and handover.</strong> It writes the case for the next shift.</li></ul>
+<h2 id="safety">Safety</h2>
+<p>A model that can find a door can also open one. We built the limits first.</p>
+<h3>People decide</h3>
+<p>Big steps, such as suspending an account, wait for a person. Every step the model takes is recorded, so you can see what it did and why.</p>
+<h3>Your data stays yours</h3>
+<p>On your own servers, logs and files stay inside. The model works with no internet connection, and nobody can switch it off from outside.</p>
+<h3>What we find, we report</h3>
+<p>We test live systems only with the owner’s permission. When we find a flaw in someone’s software, we tell the maker privately and give them time to protect their users. Our <a href="vulnerability-research.html">research page</a> explains how.</p>
+<h3>Where it falls short</h3>
+<ul><li><strong>English reading.</strong> 73.2 on Belebele in English, its lowest score.</li><li><strong>Expert knowledge.</strong> About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. This is why it shows its evidence.</li><li><strong>Turkish law.</strong> 77.3 on TRLawBench. It helps a lawyer. It cannot replace one.</li><li><strong>No outside check yet.</strong> No independent lab has verified these results.</li></ul>
+<h2 id="availability">Availability</h2>
+<p>Singularity Frontier runs inside <a href="autosecops.html">AutoSecOps</a>.</p>
+<ul><li><strong>In the cloud</strong>, if you want to start quickly.</li><li><strong>On your own servers</strong>, if your data cannot leave.</li><li><strong>In a closed network</strong>, if there is no internet at all.</li></ul>
+<p>The best way to judge it is your own worst night. Bring us the alerts from your hardest shift, the ones you already know the answers to. We will run them with you and look at every verdict together, the wrong ones included.</p>
+<h3>Notes</h3>
+<p><small>1. Our own figure for how widely the affected software is used. It does not mean those devices were attacked.</small></p><p><small>2. Our own measurements. Each score is the average of three runs, with a 95% Wilson interval. IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.</small></p><p><small>3. Scores of other models were published by third parties and read in December 2026 (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). They are not always the highest score on that test, and conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only.</small></p><p><small>4. The two results were not measured the same way, so do not read them as a ranking. The tasks and their answers are public.</small></p>
 <h2>Questions people ask</h2>
 <h3>What is Singularity Frontier?</h3><p>It is the AI model behind AutoSecOps, Singularity’s agentic SOC. It investigates alerts, reads code and documents, and writes reports in Turkish and English.</p>
 <h3>What is an AI SOC?</h3><p>It is a security operations center where AI agents investigate the alerts and people approve the important steps. It is also called an agentic SOC.</p>

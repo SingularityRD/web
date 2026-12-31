@@ -4,102 +4,35 @@ description: "AutoSecOps’un modeli Singularity Frontier, bir günde yüz milyo
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
-# Singularity Frontier: AI SOC’un beyni
+# Singularity Frontier’ı tanıtıyoruz
 
-Singularity Frontier ile tanışın. Yalnızca bir günde, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları buldu. Şimdi SOC’unuzda gece nöbetinde.
+AI SOC’un beyni. Her alarmı inceleyen, kanıtını gösteren ve büyük kararı size bırakan model.
 
 Singularity Araştırma Ekibi · 30 Aralık 2026 · Model duyurusu
 
 Kısaca
 
-AutoSecOps’un arkasındaki model. Her alarmı inceler, kanıtını gösterir, büyük adımlardan önce size sorar.
+AutoSecOps’un arkasındaki model ve bir gece nöbetinde yaptıkları.
 
 [Read in English](https://www.singularityrd.com/blog-singularity-frontier.html)
 
-Ona bir gün verdik. Gün bittiğinde Singularity Frontier, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları bulmuştu.
+## Giriş
 
-Saldırganların elinde de aynısını yapabilen modeller olacak. Bir kısmında şimdiden var. Asıl soru, önce kimin bulacağı ve onlar geldiğinde sizin tarafta kimin uyanık olduğu.
+Singularity Frontier’a bir gün verdik. Gün bittiğinde, yüz milyonlarca cihazda çalışan yazılımlarda güvenlik açıkları bulmuştu.1
+
+O gün bize iki şey öğretti. Eskiden bir ekibin haftalarca sabırla yaptığı işi, bir model artık saatler içinde yapabiliyor. Bizimki yapabiliyorsa başkasınınki de yapabilir. Bu yüzden “daha iyi bir tarayıcıyı nasıl yaparız?” sorusunu bıraktık. Yerine şunu sorduk: Saldırgan geldiğinde kim uyanık olacak?
+
+Cevabımız Singularity Frontier. [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) ailesinin en yetenekli modeli ve AI SOC ürünümüz [AutoSecOps](https://www.singularityrd.com/autosecops.html)’un beyni. AI SOC, araştırmayı yapay zekâ ajanlarının yaptığı, kararı insanın verdiği güvenlik merkezidir.
+
+Aynı zamanda genel bir model. Akıl yürütür, kod yazar, Türkçe ve İngilizce çalışır. Ona [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi.
+
+Her şeyde en iyi değil ve bu sayfa nerede olmadığını da söylüyor. Genel bilgide önde gelen modeller hâlâ bizden ileride. Verilen talimata harfiyen uymakta ise, ki gece üçte en çok bu lazım, onu geçmek çok zor.
 
 Saldırgan uyumuyor. Artık savunmanız da uyumuyor.
 
-[Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
+## Test sonuçları
 
-ailesinin en yeni üyesi Singularity Frontier’ı tanıtıyoruz. Ona
-
-[Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html)
-
-diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi. Onu AI SOC için tasarladık: araştırmayı yapay zekâ ajanlarının yaptığı, kararı insanın verdiği güvenlik merkezi için.
-
-[AutoSecOps](https://www.singularityrd.com/autosecops.html)
-
-’un beyni bu model.
-
-## Gizleneni arıyor
-
-İçine gizli bir kapı yerleştirilmiş bir program düşünün. Kaynak kodu elinizde yok, yalnızca bitmiş program var. Kapıyı bulun ya da dürüstçe “burada bir şey yok” deyin. Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi tam olarak bunu istiyor.
-
-Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier kümedeki bütün görevleri çözdü: gizli kapılar, belli bir tarihte uyanan kodlar ve doğru cevabın “temiz” olduğu programlar.
-
-İki rakam aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık. Sonucumuzu bağımsız bir kurum henüz tekrarlamadı.
-
-## Cumartesi, 03.12
-
-Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını sahte bir sayfaya yazıyor. Alarm çalıyor. Çoğu şirkette pazartesiden önce kimse bakmayacak.
-
-1. **Okuyor.** E-postayı, bağlantıyı, göndereni ve son girişleri. Türkçe de olsa İngilizce de.
-2. **Sıradaki soruyu soruyor.** Bu e-posta başka kime geldi? Parolasını yazan başka biri var mı? Bu hesap alışılmadık bir şey yapıyor mu?
-3. **Kanıtlıyor.** Her sonucun yanında kanıtı duruyor. Analistiniz bir dakikada kontrol ediyor.
-4. **Kurallarınızın içinde harekete geçiyor.** E-posta bütün kutulardan kalkıyor. Hesabı askıya almak için bir insanın “evet” demesini bekliyor.
-5. **Hikâyeyi yazıyor.** Sabah beş ayrı araç ve bir tahmin yerine, baştan sona tek bir vaka var.
-
-## AI SOC’ta ne iş yapar?
-
-- **Alarm inceleme.** Yalnızca vakit kalanları değil, her alarmı açar. Gürültüyü saldırıdan ayırır.
-- **Oltalama (phishing).** Bağlantıyı takip eder, e-postayı alan herkesi bulur, temizliği hazırlar.
-- **Çalınan hesaplar.** Garip bir girişi, ona yol açan e-postaya bağlar.
-- **Şüpheli dosya ve betikler.** Kodu okur ve ne yapacağını sade bir dille anlatır.
-- **Olay araştırma.** Araçlarınızdaki kanıtları toplar ve olayları sıraya koyar.
-- **Rapor ve nöbet devri.** Vakayı sonraki ekip için yazar, yönetim için de kısa bir özet çıkarır.
-
-## Siber güvenlik
-
-Üç test, üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Ne derseniz onu yapıyor
-
-SOC’ta yaratıcılık tehlikelidir. Model kurala harfiyen uymalı ve yanlış bilgiye kanmamalı.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Adım adım düşünüyor
-
-Bir olayı araştırmak, küçük sonuçları birbirine bağlamaktır. Matematik, bu zincirin kopup kopmadığını gösteren iyi bir testtir.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Kod yazıyor, kod okuyor
-
-Makineyi temizleyen betiği yazar, saldırganın bıraktığını da size açıklar.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Sizin dilinizde çalışıyor
-
-Saldırgan çalışanınıza Türkçe yazıyor. Model, testimizde Türkçeyi İngilizceden daha iyi okudu. Uzmanlık bilgisi ise iki dilde neredeyse aynı.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Güvenliğin dışını da biliyor
-
-Genel bir model olduğu için fen ve hukuku da ölçtük. Okul düzeyindeki fende iyi, lisansüstü düzeyde daha zayıf.
-
-Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
-
-## Önde gelen kapalı ve açık modellerin yanında
-
-Her test için, yayımlanmış puanı olan önde gelen bir kapalı ve bir açık model seçtik.
+On altı test yaptık, her birini üç kez. Hepsini yayımlıyoruz.2 Önce kıyas: her test için, yayımlanmış puanı olan önde gelen bir kapalı ve bir açık model seçtik.3
 
 | Test | Kapalı model | Açık model | Singularity Frontier |
 | --- | --- | --- | --- |
@@ -109,15 +42,35 @@ Her test için, yayımlanmış puanı olan önde gelen bir kapalı ve bir açık
 | MMLU-Pro, İngilizce | Gemini 3 Pro: 90,0 | DeepSeek V4 Pro: 87,5 | 82,7 |
 | GPQA Diamond | GPT-6.3 Astra: 96,6 | Kimi K3.1 Pro: 94,2 | 79,8 |
 
-Talimata uymada önde, kodda onlara yakın, genel bilgide ve lisansüstü fende geride. SOC için en çok ilkini önemsiyoruz: kuralda ne yazıyorsa harfiyen yapan ve sizin binanızda çalışan bir model.
+### Siber güvenlik
 
-Singularity: kendi ölçümümüz. Diğerleri: üçüncü tarafların yayımladığı puanlar, Aralık 2026’da okundu (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). Her zaman o testin en yüksek puanı değildir. Test koşulları farklı, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar. Bazı testlerde daha yeni modellerin yayımlanmış puanı yok.
+Üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü.
 
-## Düğme sizin elinizde
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda çalışır. Kendi sunucunuzda loglarınız ve dosyalarınız içeride kalır, modeli dışarıdan kimse kapatamaz. Her adım kayda geçer. Önemli kararı insan verir.
+### Talimata uyma
 
-## Bütün sonuçlar
+SOC’ta yaratıcılık tehlikelidir. Model kurala harfiyen uymalı ve yanlış bilgiye kanmamalı.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+### Akıl yürütme ve kod
+
+Bir olayı araştırmak, küçük sonuçları birbirine bağlamaktır. Matematik bu zincirin kopup kopmadığını, kod ise modelin sonucu işe dönüştürüp dönüştüremediğini gösterir.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+### Dil
+
+Saldırgan çalışanınıza Türkçe yazıyor. Model, testimizde Türkçeyi İngilizceden daha iyi okudu. Uzmanlık bilgisi iki dilde neredeyse aynı.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+### Fen ve hukuk
+
+Okul düzeyindeki fende iyi. Lisansüstü fende ve Türk hukukunda daha zayıf.
+
+Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 On altı testin hepsini tablo olarak görün
 
@@ -140,22 +93,85 @@ On altı testin hepsini tablo olarak görün
 | TRLawBench | Türk hukuku | 68,0–84,5 | 77,3 |
 | Belebele, İngilizce | İngilizce okuduğunu anlama | 70,2–76,0 | 73,2 |
 
-## Nasıl ölçtük?
+## Singularity Frontier ile çalışmak
 
-- Her puan üç çalıştırmanın ortalamasıdır. Aralık, yüzde 95 Wilson aralığıdır.
-- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
-- Bunlar kendi ölçümlerimizdir. Bağımsız bir kurum henüz doğrulamadı.
-- Cihaz sayısı, yazılımın ne kadar yaygın olduğuna dair kendi hesabımızdır. Bu cihazların saldırıya uğradığı anlamına gelmez. Açıkları nasıl bildirdiğimizi [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html) anlattık.
+Puanlar bir sözdür. İş başında bu söz şöyle görünüyor.
 
-## Nerede zorlanıyor?
+### Gizli kapı
+
+Biri, bir programın içine gizli bir kapı yerleştirmiş. Kaynak kodu elinizde yok, yalnızca bitmiş program var. Kapıyı bulun ya da dürüstçe “burada bir şey yok” deyin. Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi bunu istiyor.
+
+Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier bütün görevleri çözdü: gizli kapıları, belli bir tarihte uyanan kodları ve doğru cevabın “temiz” olduğu programları.4
+
+Bizim için en önemlisi sonuncusu. Her yerde saldırı gören bir model, yalnızca bir alarm daha demektir.
+
+### Cumartesi, 03.12
+
+Bir banka düşünün. Bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını sahte bir sayfaya yazıyor. Alarm çalıyor. Çoğu şirkette pazartesiden önce kimse bakmayacak.
+
+1. **Okuyor.** E-postayı, bağlantıyı, göndereni ve son girişleri.
+2. **Sıradaki soruyu soruyor.** Bu e-posta başka kime geldi? Parolasını yazan başka biri var mı? Bu hesap alışılmadık bir şey yapıyor mu?
+3. **Kanıtlıyor.** Her sonucun yanında kanıtı duruyor. Analist bir dakikada kontrol ediyor.
+4. **Kurallarınızın içinde harekete geçiyor.** E-posta bütün kutulardan kalkıyor. Hesabı askıya almak için bir insanı bekliyor.
+5. **Size soruyor.** Nöbetçi analiste bir mesaj gidiyor: Olan bu, kanıtı bu, hesabı askıya alayım mı?
+
+Tek kelime yetiyor. Evet.
+
+### Pazartesi, 09.00
+
+Ekip geliyor. Açılacak beş ayrı araç, birleştirilecek bir hikâye yok. Baştan sona yazılmış tek bir vaka var: ne oldu, ne yapıldı, kim onayladı, ne açık kaldı. Yönetime de bir dakikada okunan bir özet gidiyor.
+
+### Diğer her gün
+
+- **Alarm inceleme.** Yalnızca vakit kalanları değil, her alarmı açar. Gürültüyü saldırıdan ayırır.
+- **Oltalama (phishing).** Bağlantıyı takip eder, e-postayı alan herkesi bulur, temizliği hazırlar.
+- **Çalınan hesaplar.** Garip bir girişi, ona yol açan e-postaya bağlar.
+- **Şüpheli dosya ve betikler.** Kodu okur ve ne yapacağını sade bir dille anlatır.
+- **Olay araştırma.** Araçlarınızdaki kanıtları toplar ve olayları sıraya koyar.
+- **Rapor ve nöbet devri.** Vakayı sonraki ekip için yazar.
+
+## Güvenlik
+
+Kapıyı bulabilen bir model, kapıyı açabilir de. Bu yüzden önce sınırları koyduk.
+
+### Kararı insan verir
+
+Hesap askıya almak gibi büyük adımlar bir insanı bekler. Modelin her adımı kayda geçer. Ne yaptığını ve neden yaptığını görürsünüz.
+
+### Veriniz sizde kalır
+
+Kendi sunucunuzda loglarınız ve dosyalarınız içeride kalır. Model internet olmadan da çalışır ve dışarıdan kimse kapatamaz.
+
+### Bulduğumuzu bildiririz
+
+Canlı sistemleri yalnızca sahibinin izniyle test ederiz. Birinin yazılımında açık bulduğumuzda üreticiye gizlice haber verir, kullanıcılarını koruması için zaman tanırız. Ayrıntısı [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html).
+
+### Nerede zorlanıyor?
 
 - **İngilizce okuma.** Belebele’de İngilizce 73,2. En düşük sonucu bu.
+- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Kanıtını göstermesi bu yüzden şart.
 - **Türk hukuku.** TRLawBench’te 77,3. Bir avukata yardım eder, yerini alamaz.
-- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Kanıtını göstermesi ve büyük adımları insanın onaylaması bu yüzden şart.
+- **Dış doğrulama henüz yok.** Bu sonuçları bağımsız bir kurum doğrulamadı.
 
-## En kötü gecenizi getirin
+## Erişim
 
-En zor nöbetinizin alarmlarını, cevabını zaten bildiklerinizi getirin. Birlikte çalıştıralım ve her karara, yanlışlar dahil, birlikte bakalım. Singularity’nin İstanbul, Delaware ve Seul’de ofisleri var.
+Singularity Frontier, [AutoSecOps](https://www.singularityrd.com/autosecops.html)’un içinde çalışır.
+
+- **Bulutta**, hızlı başlamak isterseniz.
+- **Kendi sunucunuzda**, veriniz dışarı çıkamıyorsa.
+- **Kapalı ağda**, internet hiç yoksa.
+
+Onu değerlendirmenin en iyi yolu, en kötü geceniz. En zor nöbetinizin alarmlarını, cevabını zaten bildiklerinizi getirin. Birlikte çalıştıralım ve her karara, yanlışlar dahil, birlikte bakalım.
+
+### Notlar
+
+1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi hesabımız. Bu cihazların saldırıya uğradığı anlamına gelmez.
+
+2. Kendi ölçümlerimiz. Her puan üç çalıştırmanın ortalamasıdır, aralık yüzde 95 Wilson aralığıdır. IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
+
+3. Diğer modellerin puanlarını üçüncü taraflar yayımladı, Aralık 2026’da okundu (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar.
+
+4. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık.
 
 ## Sık sorulan sorular
 

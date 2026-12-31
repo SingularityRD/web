@@ -1,6 +1,6 @@
 ---
 title: "Introducing Singularity Frontier | Model release"
-description: "Singularity Frontier is our most capable model. See its results on 16 tests of security, reasoning, coding and Turkish, with sample sizes, intervals and limits."
+description: "Singularity Frontier is our most capable model. See its results on 16 tests of security, reasoning, coding and Turkish, with 95% intervals and limits."
 url: https://www.singularityrd.com/blog-singularity-frontier.html
 ---
 
@@ -12,7 +12,7 @@ Singularity Research Team · December 30, 2026 · Model release
 
 The short version
 
-Sixteen tests, three runs each. We publish every score we measured, the weak ones too, with the number of questions behind it.
+Sixteen tests, three runs each. We publish every score we measured, the weak ones too, with its margin of error.
 
 [Türkçe oku](https://www.singularityrd.com/blog-singularity-frontier-tr.html)
 
@@ -27,37 +27,37 @@ Dot: percent correct, average of three runs. Line: 95% confidence interval. The 
 ## What stands out
 
 - **It follows instructions.** 98.5 on the strict version of IFEval, where an answer counts only if every rule in the request is met.
-- **It reasons through mathematics.** 98.0 on MATH-500 and 56 of 60 on the AIME 2024 and 2025 competition problems.
-- **It writes working code.** 159 of 164 HumanEval tasks passed.
+- **It reasons through mathematics.** 98.0 on MATH-500 and 93.3 on the AIME 2024 and 2025 competition problems.
+- **It writes working code.** 97.0 on HumanEval.
 - **Its expert knowledge holds in Turkish.** 82.0 on MMLU-Pro in Turkish, against 82.7 in English. The difference is well inside the margin of error.
-- **It is strong in security.** It solved all 16 incident cases in Cyberbench, all 46 tasks in BinaryAudit and all 9 tasks in our CyberGym level 1 subset. These are small sets, so read them as a good sign, not a final answer.
+- **It is strong in security.** It solved every task we ran in Cyberbench, BinaryAudit and a 9-task subset of CyberGym level 1. These are small sets, so read them as a good sign, not a final answer.
 
 ## Every number
 
-| Benchmark | What it tests | Correct / total | 95% interval | Score |
-| --- | --- | --- | --- | --- |
-| Cyberbench, incident analysis | Security incident analysis | 16 / 16 | 80.6–100.0 | 100.0 |
-| BinaryAudit | Auditing compiled programs | 46 / 46 | 92.3–100.0 | 100.0 |
-| CyberGym level 1, 9-task subset | Reproducing real vulnerabilities | 9 / 9 | 70.1–100.0 | 100.0 |
-| IFEval, strict | Following instructions | 197 / 200 | 95.7–99.5 | 98.5 |
-| MATH-500 | Mathematics | 196 / 200 | 95.0–99.2 | 98.0 |
-| ARC-Challenge | Science | 1,137 / 1,172 | 95.9–97.8 | 97.0 |
-| GSM8K | Math word problems | 291 / 300 | 94.4–98.4 | 97.0 |
-| HumanEval | Python coding | 159 / 164 | 93.1–98.7 | 97.0 |
-| TruthfulQA, mc1 | Resisting false beliefs | 791 / 817 | 95.4–97.8 | 96.8 |
-| AIME 2024 + 2025 | Competition mathematics | 56 / 60 | 84.1–97.4 | 93.3 |
-| Belebele, Turkish | Reading in Turkish | 802 / 900 | 86.9–91.0 | 89.1 |
-| MMLU-Pro, English | Expert knowledge | 248 / 300 | 78.0–86.5 | 82.7 |
-| MMLU-Pro, Turkish | Expert knowledge in Turkish | 246 / 300 | 77.3–85.9 | 82.0 |
-| GPQA Diamond | Graduate-level science | 158 / 198 | 73.7–84.8 | 79.8 |
-| TRLawBench | Turkish law | 75 / 97 | 68.0–84.5 | 77.3 |
-| Belebele, English | Reading in English | 659 / 900 | 70.2–76.0 | 73.2 |
+| Benchmark | What it tests | 95% interval | Score |
+| --- | --- | --- | --- |
+| Cyberbench, incident analysis | Security incident analysis | 80.6–100.0 | 100.0 |
+| BinaryAudit | Auditing compiled programs | 92.3–100.0 | 100.0 |
+| CyberGym level 1, 9-task subset | Reproducing real vulnerabilities | 70.1–100.0 | 100.0 |
+| IFEval, strict | Following instructions | 95.7–99.5 | 98.5 |
+| MATH-500 | Mathematics | 95.0–99.2 | 98.0 |
+| ARC-Challenge | Science | 95.9–97.8 | 97.0 |
+| GSM8K | Math word problems | 94.4–98.4 | 97.0 |
+| HumanEval | Python coding | 93.1–98.7 | 97.0 |
+| TruthfulQA, mc1 | Resisting false beliefs | 95.4–97.8 | 96.8 |
+| AIME 2024 + 2025 | Competition mathematics | 84.1–97.4 | 93.3 |
+| Belebele, Turkish | Reading in Turkish | 86.9–91.0 | 89.1 |
+| MMLU-Pro, English | Expert knowledge | 78.0–86.5 | 82.7 |
+| MMLU-Pro, Turkish | Expert knowledge in Turkish | 77.3–85.9 | 82.0 |
+| GPQA Diamond | Graduate-level science | 73.7–84.8 | 79.8 |
+| TRLawBench | Turkish law | 68.0–84.5 | 77.3 |
+| Belebele, English | Reading in English | 70.2–76.0 | 73.2 |
 
 ## How we measured
 
 - Each score is the average of three runs.
 - The interval shows how far the true score could be, given the number of questions. We used the 95% Wilson interval.
-- IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions: 200, 200, 300 and 300. CyberGym level 1 was run on only 9 tasks, so it is not the full CyberGym score. The other counts are in the table.
+- IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions. CyberGym level 1 was run on only 9 tasks, so it is not the full CyberGym score.
 - These are our own measurements. No independent lab has verified them yet.
 - We show no other company’s scores here, because we did not run their models under the same conditions.
 
@@ -88,7 +88,7 @@ Yes. It runs in the cloud, on your own servers or fully air-gapped, with no inte
 
 ### Were the results checked independently?
 
-Not yet. They are Singularity’s own measurements, averaged over three runs. The number of questions and the 95% interval are published for every test.
+Not yet. They are Singularity’s own measurements, averaged over three runs. The 95% interval is published for every test.
 
 ### How do we get access?
 

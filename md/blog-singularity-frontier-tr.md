@@ -125,7 +125,7 @@ On altı testin hepsini tablo olarak görün
 | --- | --- | --- | --- |
 | Cyberbench, olay analizi | Siber olay analizi | 80,6–100,0 | 100,0 |
 | BinaryAudit | Derlenmiş program denetimi | 92,3–100,0 | 100,0 |
-| CyberGym level 1, örneklem | Gerçek açıkları yeniden oluşturma | 70,1–100,0 | 100,0 |
+| CyberGym, örneklem | Gerçek açıkları yeniden oluşturma | 70,1–100,0 | 100,0 |
 | IFEval, katı | Talimata uyma | 95,7–99,5 | 98,5 |
 | MATH-500 | Matematik | 95,0–99,2 | 98,0 |
 | ARC-Challenge | Fen bilgisi | 95,9–97,8 | 97,0 |
@@ -143,7 +143,7 @@ On altı testin hepsini tablo olarak görün
 ## Nasıl ölçtük?
 
 - Her puan üç çalıştırmanın ortalamasıdır. Aralık, yüzde 95 Wilson aralığıdır.
-- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym level 1 ise görevlerin küçük bir örneklemiyle çalıştırıldı.
+- IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
 - Bunlar kendi ölçümlerimizdir. Bağımsız bir kurum henüz doğrulamadı.
 - Cihaz sayısı, yazılımın ne kadar yaygın olduğuna dair kendi hesabımızdır. Bu cihazların saldırıya uğradığı anlamına gelmez. Açıkları nasıl bildirdiğimizi [araştırma sayfamızda](https://www.singularityrd.com/guvenlik-acigi-arastirmasi.html) anlattık.
 

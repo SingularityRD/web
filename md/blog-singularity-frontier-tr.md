@@ -69,21 +69,21 @@ SOC’un güzel sohbet eden bir modele ihtiyacı yok. Kurala harfiyen uyan, kod 
 
 İki siber güvenlik testi küçük kümelerdir. Kesin sonuç değil, iyi bir işaret olarak okuyun.
 
-## En iyi kapalı ve açık modellerin yanında
+## Önde gelen kapalı ve açık modellerin yanında
 
-Puanlarımızı, her test için bulduğumuz en yüksek yayımlanmış puanların yanına koyduk: bir kapalı model, bir açık model.
+Her test için, yayımlanmış puanı olan önde gelen bir kapalı ve bir açık model seçtik.
 
 | Test | Kapalı model | Açık model | Singularity Frontier |
 | --- | --- | --- | --- |
-| IFEval | GPT-5: 95,4 | LFM3-1.7B: 96,7 | 98,5 |
+| IFEval | GPT-5: 95,4 | Kimi K2.6: 94,5 | 98,5 |
 | HumanEval | Claude Mythos 5: 98,8 | DeepSeek V4 Pro: 97,8 | 97,0 |
-| AIME | GPT-5.2: 99,0 | GLM-4.7: 95,0 | 93,3 |
-| MMLU-Pro, İngilizce | Gemini 3 Pro: 90,0 | Intern-S2-397B: 89,8 | 82,7 |
-| GPQA Diamond | GPT-6.2 Astra: 96,8 | Kimi K3.1 Pro: 94,2 | 79,8 |
+| AIME | GPT-5.2: 99,0 | Kimi K2 Thinking: 99,1 | 93,3 |
+| MMLU-Pro, İngilizce | Gemini 3 Pro: 90,0 | DeepSeek V4 Pro: 87,5 | 82,7 |
+| GPQA Diamond | GPT-6.3 Astra: 96,6 | Kimi K3.1 Pro: 94,2 | 79,8 |
 
 Talimata uymada önde, kodda onlara yakın, genel bilgide ve lisansüstü fende geride. SOC için en çok ilkini önemsiyoruz: kuralda ne yazıyorsa harfiyen yapan ve sizin binanızda çalışan bir model.
 
-Singularity: kendi ölçümümüz. Diğerleri: üçüncü tarafların yayımladığı puanlar, Aralık 2026’da okundu (llm-stats, GenAIList, presenc.ai, Artificial Analysis, llmlearner, benchleader). Test koşulları farklı, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar. Bazı testlerde daha yeni modellerin yayımlanmış puanı yok.
+Singularity: kendi ölçümümüz. Diğerleri: üçüncü tarafların yayımladığı puanlar, Aralık 2026’da okundu (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). Her zaman o testin en yüksek puanı değildir. Test koşulları farklı, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar. Bazı testlerde daha yeni modellerin yayımlanmış puanı yok.
 
 ## Düğme sizin elinizde
 

@@ -59,21 +59,21 @@ A SOC does not need a model that chats well. It needs one that follows the playb
 
 The two security sets are small, so read them as a good sign, not a final answer.
 
-## Next to the best closed and open models
+## Next to the leading closed and open models
 
-We set our scores beside the highest published ones we found for each test, one closed model and one open-weight model.
+For each test we picked one leading closed model and one leading open-weight model with a published score.
 
 | Test | Closed model | Open model | Singularity Frontier |
 | --- | --- | --- | --- |
-| IFEval | GPT-5: 95.4 | LFM3-1.7B: 96.7 | 98.5 |
+| IFEval | GPT-5: 95.4 | Kimi K2.6: 94.5 | 98.5 |
 | HumanEval | Claude Mythos 5: 98.8 | DeepSeek V4 Pro: 97.8 | 97.0 |
-| AIME | GPT-5.2: 99.0 | GLM-4.7: 95.0 | 93.3 |
-| MMLU-Pro, English | Gemini 3 Pro: 90.0 | Intern-S2-397B: 89.8 | 82.7 |
-| GPQA Diamond | GPT-6.2 Astra: 96.8 | Kimi K3.1 Pro: 94.2 | 79.8 |
+| AIME | GPT-5.2: 99.0 | Kimi K2 Thinking: 99.1 | 93.3 |
+| MMLU-Pro, English | Gemini 3 Pro: 90.0 | DeepSeek V4 Pro: 87.5 | 82.7 |
+| GPQA Diamond | GPT-6.3 Astra: 96.6 | Kimi K3.1 Pro: 94.2 | 79.8 |
 
 It leads on following instructions, stays close on code and is behind on general knowledge and graduate science. For a SOC, we care most about the first part: a model that does exactly what the playbook says, inside your building.
 
-Singularity: our own measurement. Others: published by third parties, read in December 2026 (llm-stats, GenAIList, presenc.ai, Artificial Analysis, llmlearner, benchleader). Test conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only. For some tests, newer models have no published score.
+Singularity: our own measurement. Others: published by third parties, read in December 2026 (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). They are not always the highest score on that test. Test conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only. For some tests, newer models have no published score.
 
 ## You keep the switch
 

@@ -30,9 +30,9 @@ To our knowledge, Singularity Frontier is also the first attempt at a frontier m
 
 ## Evaluations
 
-We evaluated Singularity Frontier on twenty tests and ran each of them three times.2 We report every score, including the weaker ones.
+We evaluated Singularity Frontier on twenty tests and ran each of them three times. We report every score, including the weaker ones.
 
-The first table covers four agentic tests, next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight).3 Higher scores are better.
+The first table covers four agentic tests, next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight).2 Higher scores are better.
 
 | Test | Claude Opus 5.6 closed | Kimi K3.1 Pro open | Singularity Frontier |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ We tested three skills: analyzing a security incident, auditing a compiled progr
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
-We also use SOC Bench, our internal benchmark for the work of a security operations center.4 Singularity Frontier scores 97, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. We do not report a score for Claude Opus 5.6, because its safety filter stopped the run.
+We also use SOC Bench, our internal benchmark for the work of a security operations center.3 Singularity Frontier scores 97, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. We do not report a score for Claude Opus 5.6, because its safety filter stopped the run.
 
 | Model | SOC Bench internal |
 | --- | --- |
@@ -115,7 +115,7 @@ Benchmarks describe only part of what a model is like to work with. Here is how 
 
 , a public test made by Quesma, asks a model to find a backdoor hidden inside a finished program, without access to the source code. In some cases there is no backdoor, and the correct answer is to say so.
 
-When Quesma introduced the test, it reported that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set, including the programs that were clean.5
+When Quesma introduced the test, it reported that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set, including the programs that were clean.4
 
 We consider the clean programs especially important. In a SOC, a model that reports attacks where there are none adds to the workload it was meant to reduce.
 
@@ -180,13 +180,11 @@ We recommend evaluating the model on your own cases. Bring us alerts from a diff
 
 1. Our own estimate of how widely the affected software is used. It does not mean those devices were attacked.
 
-2. Our own measurements. Each of the twenty scores is the average of three runs. The sixteen tests in the charts also have a 95% Wilson interval; the four in the first table are published without one. IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.
+2. Scores of the other models were published by their makers and independent leaderboards in December 2026 (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic and Moonshot model cards). They are not always the highest score on that test, and conditions differ, so small gaps mean little. OSWorld 2.1 uses the labs’ offline-subset numbers. Our AIME score covers 2024 and 2025 together.
 
-3. Scores of the other models were published by their makers and independent leaderboards in December 2026 (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic and Moonshot model cards). They are not always the highest score on that test, and conditions differ, so small gaps mean little. OSWorld 2.1 uses the labs’ offline-subset numbers. Our AIME score covers 2024 and 2025 together.
+3. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
 
-4. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
-
-5. The two results were not measured the same way, so they should not be read as a ranking. The tasks and their answers are public.
+4. The two results were not measured the same way, so they should not be read as a ranking. The tasks and their answers are public.
 
 ## Questions people ask
 

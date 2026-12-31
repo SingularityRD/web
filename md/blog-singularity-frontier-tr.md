@@ -30,9 +30,9 @@ Singularity Frontier, bildiğimiz kadarıyla [Türkiye’nin](https://www.singul
 
 ## Değerlendirme sonuçları
 
-Singularity Frontier’ı yirmi testle değerlendirdik ve her testi üç kez çalıştırdık.2 Zayıf olanlar dahil bütün puanları yayımlıyoruz.
+Singularity Frontier’ı yirmi testle değerlendirdik ve her testi üç kez çalıştırdık. Zayıf olanlar dahil bütün puanları yayımlıyoruz.
 
-İlk tabloda dört ajan testi yer alıyor. Karşılaştırma için Aralık 2026’nın önde gelen iki modelini seçtik: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).3 Yüksek puan daha iyi.
+İlk tabloda dört ajan testi yer alıyor. Karşılaştırma için Aralık 2026’nın önde gelen iki modelini seçtik: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).2 Yüksek puan daha iyi.
 
 | Test | Claude Opus 5.6 kapalı | Kimi K3.1 Pro açık | Singularity Frontier |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ Kalan on altı testi aşağıda beceriye göre grupladık.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.4 Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.
+Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.3 Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.
 
 | Model | SOC Bench iç test |
 | --- | --- |
@@ -113,7 +113,7 @@ Test puanları, bir modelle çalışmanın nasıl olduğunu ancak kısmen anlat�
 
 Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi, modelden derlenmiş bir programın içine gizlenmiş arka kapıyı kaynak kodu olmadan bulmasını istiyor. Bazı programlarda arka kapı yok ve doğru cevap bunu söylemek.
 
-Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.5
+Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.4
 
 Temiz programları özellikle önemsiyoruz. Olmayan saldırıları bildiren bir model, bir SOC’ta azaltması gereken iş yükünü artırır.
 
@@ -178,13 +178,11 @@ Modeli kendi vakalarınızla değerlendirmenizi öneriyoruz. Zor bir nöbetten, 
 
 1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi tahminimiz. Bu cihazların saldırıya uğradığı anlamına gelmez.
 
-2. Kendi ölçümlerimiz. Yirmi puanın her biri üç çalıştırmanın ortalamasıdır. Grafiklerdeki on altı testin yüzde 95 Wilson aralığı da var; ilk tablodaki dört test aralıksız yayımlandı. IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
+2. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.
 
-3. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.
+3. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
 
-4. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
-
-5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.
+4. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.
 
 ## Sık sorulan sorular
 

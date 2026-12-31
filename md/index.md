@@ -57,7 +57,7 @@ AI agents open every alarm, gather the evidence and write the case. A person mak
 
 ## We built our own cyber AI model.
 
-### Trained from scratch, by us
+### Our own model, built by us
 
 Singularity Cyber is an AI model made for security work. It is not a wrapper around someone else’s AI.
 
@@ -149,7 +149,7 @@ Both. We protect the AI you use: AIDR checks every agent action before it runs, 
 
 ### Does Singularity have its own AI model?
 
-Yes. We trained the Singularity Foundation Models from scratch. Singularity Cyber is built for security work, Singularity General for everyday work, and Frontier Cyber is only for approved government and defense institutions. They run on your own hardware, fully air-gapped if you need it.
+Yes. Singularity builds its own Foundation Models. Singularity Cyber is built for security work, Singularity General for everyday work, and Frontier Cyber is only for approved government and defense institutions. They run on your own hardware, fully air-gapped if you need it.
 
 [Meet the models](https://www.singularityrd.com/foundation-models.html)
 
@@ -183,7 +183,7 @@ Yes. Singularity only attacks a system with its owner’s authorization, then se
 
 ### Yerli siber yapay zekâ nedir, Singularity ne yapar?
 
-Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity, Türkiye’nin siber yapay zekâsını sıfırdan eğitti. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.
+Yerli siber yapay zekâ, siber güvenlik için geliştirilen ve kontrolü sizde kalan yapay zekâdır. Singularity, Türkiye’nin siber yapay zekâsı için kendi modelini geliştirdi. Model açıkları bulup kanıtlar, güvenlik alarmlarını inceler ve internete kapalı ağda da çalışır. İstanbul, Delaware ve Seul’de ofislerimiz var.
 
 [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) · [Türkçe rehberi okuyun](https://www.singularityrd.com/yerli-siber-yapay-zeka.html)
 

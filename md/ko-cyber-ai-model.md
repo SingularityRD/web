@@ -49,19 +49,19 @@ url: https://www.singularityrd.com/ko-cyber-ai-model.html
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
-는 처음부터 직접 학습한 모델입니다. 고객의 클라우드, 데이터센터, 폐쇄망에 설치할 수 있습니다. 데이터를 보관하지 않으며, 외부에서 끌 수 없습니다.
+는 자체 모델입니다. 고객의 클라우드, 데이터센터, 폐쇄망에 설치할 수 있습니다. 데이터를 보관하지 않으며, 외부에서 끌 수 없습니다.
 
 - **Singularity Cyber:** 내부 모의해킹, 취약점 분석, 경보 조사.
 - **Singularity General:** 문서, 분석, 코딩을 돕는 내부 비서.
 - **Frontier Cyber:** 승인된 정부·국방 기관에만 계약과 감사 기록을 전제로 제공.
 
-자체 측정에서 주력 모델은 CyberGym 99.2점을 기록했습니다. 2026년 7월 기준으로 공개된 GPT-5.6 Sol, GPT-5.5-Cyber, Claude Mythos 5의 결과보다 높습니다. 외부 기관의 검증은 아직 없습니다. 일반 지능에서는 최상위 모델보다 낮으며, 강점은 보안입니다. 싱귤래리티는 서울, 이스탄불, 미국 델라웨어에 사무소를 두고 있습니다. 한국 법인은 Singularity Korea입니다.
+자체 측정에서 주력 모델은 CyberGym 100점(소규모 표본: 9/9 과제)을 기록했습니다. 2026년 7월 기준으로 공개된 GPT-5.6 Sol, GPT-5.5-Cyber, Claude Mythos 5의 결과보다 높습니다. 외부 기관의 검증은 아직 없습니다. 일반 지능에서는 최상위 모델보다 낮으며, 강점은 보안입니다. 싱귤래리티는 서울, 이스탄불, 미국 델라웨어에 사무소를 두고 있습니다. 한국 법인은 Singularity Korea입니다.
 
 ## 자주 묻는 질문
 
-### 싱귤래리티 모델은 공개 모델을 미세조정한 것인가요?
+### 싱귤래리티 모델은 다른 회사의 API를 사용하나요?
 
-아닙니다. 싱귤래리티가 처음부터 직접 학습했으며, 다른 회사의 API를 사용하지 않습니다.
+아닙니다. 싱귤래리티의 자체 모델이며 다른 회사의 API를 사용하지 않습니다.
 
 ### 폐쇄망에 설치할 수 있나요?
 
@@ -81,7 +81,7 @@ AutoSecOps, AIDR, IT Ops, Breakpoint입니다. Fennec, Sonar, RoboDR는 이 모�
 
 ### Foundation Models
 
-직접 학습한 사이버 보안 AI 모델.
+자체 사이버 보안 AI 모델.
 
 안내
 

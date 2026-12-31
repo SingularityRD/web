@@ -51,15 +51,15 @@ A score means little without its conditions. Look for the date, the settings, wh
 
 ## The Singularity models
 
-The [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) are trained from scratch. They run in your cloud, in your datacenter or fully air-gapped, keep no data and cannot be shut off remotely. AutoSecOps, AIDR, IT Ops and Breakpoint can run on them.
+The [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) are Singularity’s own models. They run in your cloud, in your datacenter or fully air-gapped, keep no data and cannot be shut off remotely. AutoSecOps, AIDR, IT Ops and Breakpoint can run on them.
 
-By our internal measurement, the flagship scores 99.2 on CyberGym, above the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. No independent lab has verified it yet. On general intelligence the best closed models are ahead of us. Our strength is security. Singularity works from offices in Delaware, İstanbul and Seoul.
+By our internal measurement, the flagship scores 100 on CyberGym (small sample: 9 of 9 tasks), above the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. No independent lab has verified it yet. On general intelligence the best closed models are ahead of us. Our strength is security. Singularity works from offices in Delaware, İstanbul and Seoul.
 
 ## Questions people ask
 
-### Is the Singularity model fine-tuned from an open model?
+### Does the Singularity model call another company’s API?
 
-No. Singularity trained its foundation models from scratch. They do not call another company’s API.
+No. The Singularity Foundation Models are Singularity’s own models and run on your hardware; they do not call another company’s API.
 
 ### Can a cybersecurity AI model run air-gapped?
 

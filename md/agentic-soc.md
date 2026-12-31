@@ -64,7 +64,7 @@ Yes, if every part that reads your data is inside. The part people forget is the
 
 ## How Singularity does it
 
-AutoSecOps is Singularity’s agentic SOC. It works through 2,000+ integrations with the tools you already run, and holds serious actions for a person. It runs in a managed cloud, on your own servers or fully air-gapped with the Singularity Foundation Models, which we trained ourselves. In that setup no logs, events or prompts leave your network.
+AutoSecOps is Singularity’s agentic SOC. It works through 2,000+ integrations with the tools you already run, and holds serious actions for a person. It runs in a managed cloud, on your own servers or fully air-gapped with the Singularity Foundation Models, which are our own. In that setup no logs, events or prompts leave your network.
 
 It does not replace your SIEM or EDR, and if you choose a cloud AI provider instead, that provider receives the prompts sent to it.
 

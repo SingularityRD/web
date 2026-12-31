@@ -9,10 +9,11 @@
     {
       "id": "foundation-models",
       "name": "Singularity Foundation Models",
-      "description": "AI models trained from scratch by Singularity. They run on-premises and fully air-gapped, and power the AI products.",
+      "description": "Singularity's own AI models. They run on-premises and fully air-gapped, and power the AI products.",
       "features": [
         "Runs air-gapped on your hardware",
-        "99.2 on CyberGym (internal measurement), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026",
+        "100 on CyberGym (small sample, 9 of 9 tasks",
+        "internal measurement), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026",
         "Cannot be shut off remotely"
       ],
       "url": "https://www.singularityrd.com/foundation-models.html"

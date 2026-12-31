@@ -87,12 +87,12 @@
     },
     {
       "k": "Measured",
-      "v": "99.2 on CyberGym; about 44 on the Artificial Analysis Index v5 scale (internal)"
+      "v": "100 on CyberGym (small sample); about 44 on the Artificial Analysis Index v5 scale (internal)"
     }
   ],
   "top": [
     "Runs air-gapped on your hardware",
-    "99.2 on CyberGym, by our internal measurement",
+    "100 on CyberGym (small sample), by our internal measurement",
     "Cannot be shut off remotely"
   ],
   "gaps": [

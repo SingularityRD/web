@@ -26,27 +26,39 @@ Cevabımız Singularity Frontier. [Singularity Foundation Models](https://www.si
 
 Aynı zamanda genel bir model. Akıl yürütür, kod yazar, Türkçe ve İngilizce çalışır. Ona [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) diyoruz. Bildiğimiz kadarıyla ülkenin ilk sınır (frontier) model denemesi.
 
-Her şeyde en iyi değil ve bu sayfa nerede olmadığını da söylüyor. Genel bilgide önde gelen modeller hâlâ bizden ileride. Verilen talimata harfiyen uymakta ise, ki gece üçte en çok bu lazım, onu geçmek çok zor.
+Her şeyde en iyi değil ve bu sayfa nerede olmadığını da söylüyor. Uzun ajan görevlerinde ve uzmanlık bilgisinde önde gelen modeller hâlâ bizden ileride. Verilen talimata harfiyen uymakta ise, ki gece üçte en çok bu lazım, onu geçmek çok zor.
 
 Saldırgan uyumuyor. Artık savunmanız da uyumuyor.
 
 ## Test sonuçları
 
-On altı test yaptık, her birini üç kez. Hepsini yayımlıyoruz.2 Önce kıyas: her test için, yayımlanmış puanı olan önde gelen bir kapalı ve bir açık model seçtik.3
+Yirmi test yaptık, her birini üç kez. Zayıf olanlar dahil bütün puanlar bu sayfada.2 Önce dört zor test. Yanımızda Aralık 2026’nın önde gelen iki modeli var: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).3 Yüksek puan daha iyi.
 
-| Test | Kapalı model | Açık model | Singularity Frontier |
+| Test | Claude Opus 5.6 kapalı | Kimi K3.1 Pro açık | Singularity Frontier |
 | --- | --- | --- | --- |
-| IFEval | GPT-5: 95,4 | Kimi K2.6: 94,5 | 98,5 |
-| HumanEval | Claude Mythos 5: 98,8 | DeepSeek V4 Pro: 97,8 | 97,0 |
-| AIME | GPT-5.2: 99,0 | Kimi K2 Thinking: 99,1 | 93,3 |
-| MMLU-Pro, İngilizce | Gemini 3 Pro: 90,0 | DeepSeek V4 Pro: 87,5 | 82,7 |
-| GPQA Diamond | GPT-6.3 Astra: 96,6 | Kimi K3.1 Pro: 94,2 | 79,8 |
+| Terminal-Bench 4.1 Terminalde yazılım işi | 70,3 | 59,7 | 64,5 |
+| Terminal-Bench-Science 0.1 Gerçek bilimsel araştırma işleri | 79,3 | 38,1 | 49,1 |
+| SWE-sweep İpucu olmadan hata bulup düzeltme | 11,5 | 2,5 | 13,8 |
+| OSWorld 2.1 Bilgisayar ekranında uzun işler | 89,9 | 79,6 | 87,9 |
+
+SWE-sweep’te herkesin puanı düşük. Modele içinde gerçek hatalar olan büyük bir kod veriliyor. Liste yok, ipucu yok. Hataları kendisi bulup düzeltmek zorunda. 13,8, yaklaşık yedi hatadan birini düzeltti demek. Diğer üç testte ise Claude Opus 5.6 bizden ileride.
+
+Kalan on altı test aşağıda, beceri beceri.
 
 ### Siber güvenlik
 
-Üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü.
+Üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Bu üç testte çalıştırdığımız her görevi çözdü.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
+
+Sırada işin kendisi var. SOC Bench, güvenlik operasyon merkezinin işini ölçen kendi iç testimiz.4 Singularity Frontier 97 aldı. Claude Opus 5.6’nın puanı yok, çünkü güvenlik filtresi testi durdurdu.
+
+| Model | SOC Bench iç test |
+| --- | --- |
+| Singularity Frontier | 97 |
+| Claude Sonnet 5.6 | 82 |
+| Claude Haiku 5.5 | 75 |
+| Claude Opus 5.6 Güvenlik filtresi durdurdu | — |
 
 ### Talimata uyma
 
@@ -68,7 +80,7 @@ Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
 ### Fen ve hukuk
 
-Okul düzeyindeki fende iyi. Lisansüstü fende ve Türk hukukunda daha zayıf.
+Fende okuldan lisansüstüne kadar güçlü. Türk hukukunda daha çok zorlanıyor.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
@@ -79,17 +91,17 @@ On altı testin hepsini tablo olarak görün
 | Cyberbench, olay analizi | Siber olay analizi | 80,6–100,0 | 100,0 |
 | BinaryAudit | Derlenmiş program denetimi | 92,3–100,0 | 100,0 |
 | CyberGym, örneklem | Gerçek açıkları yeniden oluşturma | 70,1–100,0 | 100,0 |
-| IFEval, katı | Talimata uyma | 95,7–99,5 | 98,5 |
+| AIME 2024 + 2025 | Matematik yarışması | 94,0–100,0 | 100,0 |
+| IFEval, katı | Talimata uyma | 97,2–99,9 | 99,5 |
+| HumanEval | Python kodlama | 94,8–99,4 | 98,2 |
 | MATH-500 | Matematik | 95,0–99,2 | 98,0 |
 | ARC-Challenge | Fen bilgisi | 95,9–97,8 | 97,0 |
 | GSM8K | Matematik problemleri | 94,4–98,4 | 97,0 |
-| HumanEval | Python kodlama | 93,1–98,7 | 97,0 |
 | TruthfulQA, mc1 | Yanlış inanışlara kapılmama | 95,4–97,8 | 96,8 |
-| AIME 2024 + 2025 | Matematik yarışması | 84,1–97,4 | 93,3 |
+| GPQA Diamond | Lisansüstü düzeyde fen | 89,7–96,5 | 93,9 |
 | Belebele, Türkçe | Türkçe okuduğunu anlama | 86,9–91,0 | 89,1 |
-| MMLU-Pro, İngilizce | Uzmanlık bilgisi | 78,0–86,5 | 82,7 |
-| MMLU-Pro, Türkçe | Türkçe uzmanlık bilgisi | 77,3–85,9 | 82,0 |
-| GPQA Diamond | Lisansüstü düzeyde fen | 73,7–84,8 | 79,8 |
+| MMLU-Pro, İngilizce | Uzmanlık bilgisi | 83,5–90,9 | 87,7 |
+| MMLU-Pro, Türkçe | Türkçe uzmanlık bilgisi | 82,7–90,3 | 87,0 |
 | TRLawBench | Türk hukuku | 68,0–84,5 | 77,3 |
 | Belebele, İngilizce | İngilizce okuduğunu anlama | 70,2–76,0 | 73,2 |
 
@@ -101,7 +113,7 @@ Puanlar bir sözdür. İş başında bu söz şöyle görünüyor.
 
 Biri, bir programın içine gizli bir kapı yerleştirmiş. Kaynak kodu elinizde yok, yalnızca bitmiş program var. Kapıyı bulun ya da dürüstçe “burada bir şey yok” deyin. Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi bunu istiyor.
 
-Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier bütün görevleri çözdü: gizli kapıları, belli bir tarihte uyanan kodları ve doğru cevabın “temiz” olduğu programları.4
+Quesma testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu yazdı. Kendi çalıştırmamızda Singularity Frontier bütün görevleri çözdü: gizli kapıları, belli bir tarihte uyanan kodları ve doğru cevabın “temiz” olduğu programları.5
 
 Bizim için en önemlisi sonuncusu. Her yerde saldırı gören bir model, yalnızca bir alarm daha demektir.
 
@@ -148,8 +160,9 @@ Canlı sistemleri yalnızca sahibinin izniyle test ederiz. Birinin yazılımınd
 
 ### Nerede zorlanıyor?
 
-- **İngilizce okuma.** Belebele’de İngilizce 73,2. En düşük sonucu bu.
-- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık altı, GPQA Diamond’da beş cevaptan biri yanlış. Kanıtını göstermesi bu yüzden şart.
+- **Uzun ajan görevleri.** Claude Opus 5.6, Terminal-Bench 4.1, Terminal-Bench-Science ve OSWorld 2.1’de bizden ileride.
+- **İngilizce okuma.** Belebele’de İngilizce 73,2. Türkçe puanının altında.
+- **Uzmanlık bilgisi.** MMLU-Pro’da yaklaşık sekiz, GPQA Diamond’da on altı cevaptan biri yanlış. Kanıtını göstermesi bu yüzden şart.
 - **Türk hukuku.** TRLawBench’te 77,3. Bir avukata yardım eder, yerini alamaz.
 - **Dış doğrulama henüz yok.** Bu sonuçları bağımsız bir kurum doğrulamadı.
 
@@ -167,11 +180,13 @@ Onu değerlendirmenin en iyi yolu, en kötü geceniz. En zor nöbetinizin alarml
 
 1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi hesabımız. Bu cihazların saldırıya uğradığı anlamına gelmez.
 
-2. Kendi ölçümlerimiz. Her puan üç çalıştırmanın ortalamasıdır, aralık yüzde 95 Wilson aralığıdır. IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
+2. Kendi ölçümlerimiz. Yirmi puanın her biri üç çalıştırmanın ortalamasıdır. Grafiklerdeki on altı testin yüzde 95 Wilson aralığı da var; ilk tablodaki dört test aralıksız yayımlandı. IFEval, MATH-500, GSM8K ve MMLU-Pro soruların bir bölümüyle, CyberGym ise görevlerin küçük bir örneklemiyle çalıştırıldı.
 
-3. Diğer modellerin puanlarını üçüncü taraflar yayımladı, Aralık 2026’da okundu (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. AIME puanımız 2024 ve 2025’i birlikte, onlarınki yalnızca 2025’i kapsar.
+3. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.
 
-4. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık.
+4. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
+
+5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okumayın. Testin görevleri ve cevapları herkese açık.
 
 ## Sık sorulan sorular
 
@@ -197,7 +212,7 @@ Evet. Bulutta, kendi sunucunuzda veya internete tamamen kapalı ağda çalışı
 
 ### Sonuçlar bağımsız olarak doğrulandı mı?
 
-Henüz değil. Singularity’nin kendi ölçümleridir ve üç çalıştırmanın ortalamasıdır. Her test için yüzde 95 aralığı yayımlanır.
+Henüz değil. Singularity’nin kendi ölçümleridir ve üç çalıştırmanın ortalamasıdır. Yirmi testin on altısında yüzde 95 aralığı da yayımlanır.
 
 ### Nasıl erişebiliriz?
 

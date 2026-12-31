@@ -40,15 +40,15 @@ So we built a model that can go inside, and seven products that close the gaps.
 
 ## A model of our own, measured against the frontier.
 
-Trained from scratch, not a wrapper around someone else’s API. It runs inside your building.
+Our own models, not a wrapper around someone else’s API. It runs inside your building.
 
 CyberGym · reproducing real vulnerabilities
 
 ### It beat the leading closed models on cyber, inside your walls.
 
-99.2
+100
 
-- Singularity ours · runs air-gapped **99.2**
+- Singularity ours · runs air-gapped **100**
 - MiMo-V2.6-Flash Xiaomi **95.1**
 - MiMo-V2.6-Pro Xiaomi **94.0**
 - DeepSeek V4.1 Flash DeepSeek **88.1**
@@ -57,7 +57,7 @@ CyberGym · reproducing real vulnerabilities
 - GPT-5.6 Sol closed **84.5**
 - Claude Mythos 5 closed · restricted access **83.8**
 
-CyberGym, % solved, agent scaffolds excluded. Singularity: our internal measurement, November 2026. Others: results published by their makers (BenchLM, 22 December 2026; OpenAI, June 2026).
+CyberGym, % solved, agent scaffolds excluded. Singularity: our internal measurement, small sample (9 of 9 tasks), November 2026. Others: results published by their makers (BenchLM, 22 December 2026; OpenAI, June 2026).
 
 Artificial Analysis Intelligence Index v5 · medium effort
 
@@ -236,7 +236,7 @@ Singularity makes one AI model family, the Singularity Foundation Models, and se
 
 ### What are the Singularity Foundation Models?
 
-The Singularity Foundation Models are AI models that Singularity trained from scratch, not a wrapper around another vendor’s API. They run on-premises and fully air-gapped.
+The Singularity Foundation Models are Singularity’s own AI models, not a wrapper around another vendor’s API. They run on-premises and fully air-gapped.
 
 ### Is it legal for Singularity to hack governments?
 

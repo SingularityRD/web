@@ -26,27 +26,39 @@ Singularity Frontier is our answer. It is the most capable of the [Singularity F
 
 It is also a general model. It reasons, writes code and works in Turkish and English. It is one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html) and, to our knowledge, the country’s first attempt at a frontier model.
 
-It is not the best at everything, and this page says where. On general knowledge, the leading models are still ahead of us. On following an instruction exactly, which matters most at three in the morning, it is very hard to beat.
+It is not the best at everything, and this page says where. On long agent tasks and expert knowledge, the leading models are still ahead of us. On following an instruction exactly, which matters most at three in the morning, it is very hard to beat.
 
 Attackers do not sleep. Now your defense does not either.
 
 ## Benchmarks
 
-We ran sixteen tests, three times each, and we publish all of them.2 First, how the model compares. For each test we picked one leading closed model and one leading open-weight model with a published score.3
+We ran twenty tests, three times each. Every score is on this page, the weak ones too.2 First, four hard tests next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight).3 Higher is better.
 
-| Test | Closed model | Open model | Singularity Frontier |
+| Test | Claude Opus 5.6 closed | Kimi K3.1 Pro open | Singularity Frontier |
 | --- | --- | --- | --- |
-| IFEval | GPT-5: 95.4 | Kimi K2.6: 94.5 | 98.5 |
-| HumanEval | Claude Mythos 5: 98.8 | DeepSeek V4 Pro: 97.8 | 97.0 |
-| AIME | GPT-5.2: 99.0 | Kimi K2 Thinking: 99.1 | 93.3 |
-| MMLU-Pro, English | Gemini 3 Pro: 90.0 | DeepSeek V4 Pro: 87.5 | 82.7 |
-| GPQA Diamond | GPT-6.3 Astra: 96.6 | Kimi K3.1 Pro: 94.2 | 79.8 |
+| Terminal-Bench 4.1 Software work in a terminal | 70.3 | 59.7 | 64.5 |
+| Terminal-Bench-Science 0.1 Real research workflows | 79.3 | 38.1 | 49.1 |
+| SWE-sweep Finding and fixing bugs with no hint | 11.5 | 2.5 | 13.8 |
+| OSWorld 2.1 Long jobs on a computer screen | 89.9 | 79.6 | 87.9 |
+
+SWE-sweep is low for everyone. The model gets a large code base full of real bugs, with no list and no hint, and has to find and fix them alone. A score of 13.8 means it fixed about one bug in seven. On the other three tests, Claude Opus 5.6 is ahead of us.
+
+The other sixteen tests follow, one skill at a time.
 
 ### Security
 
-Three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.
+Three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran in these three tests.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
+
+Then the job itself. SOC Bench is our internal benchmark for the work of a security operations center.4 Singularity Frontier scored 97. Claude Opus 5.6 has no score, because its safety filter stopped the run.
+
+| Model | SOC Bench internal |
+| --- | --- |
+| Singularity Frontier | 97 |
+| Claude Sonnet 5.6 | 82 |
+| Claude Haiku 5.5 | 75 |
+| Claude Opus 5.6 Stopped by its safety filter | — |
 
 ### Following instructions
 
@@ -68,7 +80,7 @@ Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
 ### Science and law
 
-It is good at school-level science, and weaker at graduate level and in Turkish law.
+It is strong in science, from school to graduate level. Turkish law is harder for it.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
@@ -79,17 +91,17 @@ See all sixteen tests as a table
 | Cyberbench, incident analysis | Security incident analysis | 80.6–100.0 | 100.0 |
 | BinaryAudit | Auditing compiled programs | 92.3–100.0 | 100.0 |
 | CyberGym, sample | Reproducing real vulnerabilities | 70.1–100.0 | 100.0 |
-| IFEval, strict | Following instructions | 95.7–99.5 | 98.5 |
+| AIME 2024 + 2025 | Competition mathematics | 94.0–100.0 | 100.0 |
+| IFEval, strict | Following instructions | 97.2–99.9 | 99.5 |
+| HumanEval | Python coding | 94.8–99.4 | 98.2 |
 | MATH-500 | Mathematics | 95.0–99.2 | 98.0 |
 | ARC-Challenge | Science | 95.9–97.8 | 97.0 |
 | GSM8K | Math word problems | 94.4–98.4 | 97.0 |
-| HumanEval | Python coding | 93.1–98.7 | 97.0 |
 | TruthfulQA, mc1 | Resisting false beliefs | 95.4–97.8 | 96.8 |
-| AIME 2024 + 2025 | Competition mathematics | 84.1–97.4 | 93.3 |
+| GPQA Diamond | Graduate-level science | 89.7–96.5 | 93.9 |
 | Belebele, Turkish | Reading in Turkish | 86.9–91.0 | 89.1 |
-| MMLU-Pro, English | Expert knowledge | 78.0–86.5 | 82.7 |
-| MMLU-Pro, Turkish | Expert knowledge in Turkish | 77.3–85.9 | 82.0 |
-| GPQA Diamond | Graduate-level science | 73.7–84.8 | 79.8 |
+| MMLU-Pro, English | Expert knowledge | 83.5–90.9 | 87.7 |
+| MMLU-Pro, Turkish | Expert knowledge in Turkish | 82.7–90.3 | 87.0 |
 | TRLawBench | Turkish law | 68.0–84.5 | 77.3 |
 | Belebele, English | Reading in English | 70.2–76.0 | 73.2 |
 
@@ -101,7 +113,7 @@ Scores are a promise. This is what the promise looks like at work.
 
 Someone has built a secret door into a program. You do not get the source code, only the finished program. Find the door, or say honestly that there is none. That is [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/), a public test made by Quesma.
 
-When Quesma introduced it, the company wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: the hidden doors, the code that wakes up on a certain date, and the clean programs where the right answer is “nothing here”.4
+When Quesma introduced it, the company wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: the hidden doors, the code that wakes up on a certain date, and the clean programs where the right answer is “nothing here”.5
 
 The last kind is the one we care about most. A model that sees an attack everywhere is just another alarm.
 
@@ -148,8 +160,9 @@ We test live systems only with the owner’s permission. When we find a flaw in 
 
 ### Where it falls short
 
-- **English reading.** 73.2 on Belebele in English, its lowest score.
-- **Expert knowledge.** About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. This is why it shows its evidence.
+- **Long agent tasks.** Claude Opus 5.6 is ahead on Terminal-Bench 4.1, Terminal-Bench-Science and OSWorld 2.1.
+- **English reading.** 73.2 on Belebele in English, below its Turkish score.
+- **Expert knowledge.** About one answer in eight on MMLU-Pro and one in sixteen on GPQA Diamond is wrong. This is why it shows its evidence.
 - **Turkish law.** 77.3 on TRLawBench. It helps a lawyer. It cannot replace one.
 - **No outside check yet.** No independent lab has verified these results.
 
@@ -167,11 +180,13 @@ The best way to judge it is your own worst night. Bring us the alerts from your 
 
 1. Our own figure for how widely the affected software is used. It does not mean those devices were attacked.
 
-2. Our own measurements. Each score is the average of three runs, with a 95% Wilson interval. IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.
+2. Our own measurements. Each of the twenty scores is the average of three runs. The sixteen tests in the charts also have a 95% Wilson interval; the four in the first table are published without one. IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.
 
-3. Scores of other models were published by third parties and read in December 2026 (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). They are not always the highest score on that test, and conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only.
+3. Scores of the other models were published by their makers and independent leaderboards in December 2026 (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic and Moonshot model cards). They are not always the highest score on that test, and conditions differ, so small gaps mean little. OSWorld 2.1 uses the labs’ offline-subset numbers. Our AIME score covers 2024 and 2025 together.
 
-4. The two results were not measured the same way, so do not read them as a ranking. The tasks and their answers are public.
+4. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
+
+5. The two results were not measured the same way, so do not read them as a ranking. The tasks and their answers are public.
 
 ## Questions people ask
 
@@ -193,7 +208,7 @@ Yes. It runs in the cloud, on your own servers or fully air-gapped, with no inte
 
 ### Were the results checked independently?
 
-Not yet. They are Singularity’s own measurements, averaged over three runs. The 95% interval is published for every test.
+Not yet. They are Singularity’s own measurements, averaged over three runs. Sixteen of the twenty tests also have a published 95% interval.
 
 ### How do we get access?
 

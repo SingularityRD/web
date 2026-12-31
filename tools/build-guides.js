@@ -20,7 +20,7 @@ const GROUPS = [
 const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };
 const cell = (c, i, t) => t ? `<th scope="col">${c}</th>` : `<td>${c}</td>`;
 const block = b => typeof b === 'string' ? (b[0] === '<' ? b : `<p>${b}</p>`) : b.h ? `<h2${b.id ? ` id="${b.id}"` : ''}>${b.h}</h2>` : b.ul ? `<ul>${b.ul.map(x => `<li>${x}</li>`).join('')}</ul>` : b.ol ? `<ol>${b.ol.map(x => `<li>${x}</li>`).join('')}</ol>`
-  : `<div class="tw${b.t[0].length > 4 ? ' wide' : ''}"><table><thead><tr>${b.t[0].map((c, i) => cell(c, i, 1)).join('')}</tr></thead><tbody>${b.t.slice(1).map(r => `<tr>${r.map((c, i) => cell(c, i)).join('')}</tr>`).join('')}</tbody></table></div>`;
+  : `<div class="tw${b.t[0].length > 4 ? ' wide' : ''}${b.cls ? ' ' + b.cls : ''}"><table><thead><tr>${b.t[0].map((c, i) => cell(c, i, 1)).join('')}</tr></thead><tbody>${b.t.slice(1).map(r => `<tr>${r.map((c, i) => cell(c, i)).join('')}</tr>`).join('')}</tbody></table></div>`;
 const file = f => f.endsWith('.html') ? f : f + '.html';
 
 for (const g of guides) {

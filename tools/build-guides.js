@@ -14,6 +14,7 @@ const GROUPS = [
   { en: 'ai-penetration-testing', tr: 'yapay-zeka-sizma-testi', ko: 'ko-ai-pentest' }, { en: 'crypto-inventory-cbom', tr: 'kriptografik-envanter', ko: 'ko-crypto-inventory' },
   { en: 'ot-security', tr: 'ot-guvenligi', ko: 'ko-ot-security' }, { en: 'robot-security', tr: 'robot-guvenligi', ko: 'ko-robot-security' },
   { en: 'security-for-ai-and-with-ai', tr: 'yapay-zeka-icin-ve-yapay-zeka-ile-guvenlik', ko: 'ko-ai-security' }, { tr: 'yapay-zeka-it-operasyonlari', ko: 'ko-aiops' },
+  { en: 'ai-model-turkiye', tr: 'turkiyenin-yapay-zekasi' },
   { en: 'blog-singularity-frontier', tr: 'blog-singularity-frontier-tr' },
   { en: 'vulnerability-research', tr: 'guvenlik-acigi-arastirmasi' }];
 const READ = { en: 'Read in English', tr: 'Türkçe oku', ko: '한국어로 읽기' };

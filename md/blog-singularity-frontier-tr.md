@@ -1,6 +1,6 @@
 ---
-title: "Singularity Frontier: yeni yerli yapay zekâ modelimiz"
-description: "Singularity Frontier en yetenekli yapay zekâ modelimiz. Güvenlik, matematik, kodlama ve Türkçe alanlarında 16 testin sonuçları, soru sayıları ve sınırları."
+title: "Singularity Frontier: Türkiye’nin ilk sınır model denemesi"
+description: "Türkiye’nin yapay zekâsı Singularity Frontier ile tanışın. Güvenlik, matematik, kodlama ve Türkçe alanlarında 16 testin sonuçları, soru sayıları ve sınırları."
 url: https://www.singularityrd.com/blog-singularity-frontier-tr.html
 ---
 
@@ -18,7 +18,11 @@ On altı test, her biri üç kez. Ölçtüğümüz her puanı, zayıf olanları 
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
-ailesinin en yeni üyesi Singularity Frontier’ı tanıtıyoruz. Onu, güçlü bir modele ihtiyacı olan ama verisini başkasının bulutuna gönderemeyen kurumlar için geliştirdik.
+ailesinin en yeni üyesi Singularity Frontier’ı tanıtıyoruz. Ona
+
+[Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html)
+
+diyoruz: Türkçe çalışır, Türkçe testlerle ölçülür ve kontrolü sizde kalır. Bildiğimiz kadarıyla Türkiye’nin ilk sınır (frontier) model denemesidir. Onu, güçlü bir modele ihtiyacı olan ama verisini başkasının bulutuna gönderemeyen kurumlar için geliştirdik.
 
 Güvenlik işi yalnızca güvenlik bilgisi istemez. Bir analist uzun raporlar okur, talimatlara harfiyen uyar, kod yazar, hesap yapar ve sonucu mühendis olmayan birine anlatır. Bu yüzden yalnızca bilindiğimiz alanı değil, hepsini ölçtük.
 
@@ -79,6 +83,10 @@ Singularity Frontier bulutta, kendi sunucunuzda veya internete kapalı ağda ça
 Cevabını bildiğiniz on görev getirin. Birlikte çalıştıralım ve sonuçlara, yanlışlar dahil, birlikte bakalım. Singularity’nin İstanbul, Delaware ve Seul’de ofisleri var.
 
 ## Sık sorulan sorular
+
+### Türkiye’nin kendi yapay zekâ modeli var mı?
+
+Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe modeller var. Singularity de kendi modellerini geliştirdi. Singularity Frontier bunların en yeteneklisidir ve kurumun kendi sunucusunda, internet olmadan da çalışır.
 
 ### Singularity Frontier nedir?
 

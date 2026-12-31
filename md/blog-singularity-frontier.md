@@ -16,7 +16,7 @@ Sixteen tests, three runs each. We publish every score we measured, the weak one
 
 [Türkçe oku](https://www.singularityrd.com/blog-singularity-frontier-tr.html)
 
-Today we are introducing Singularity Frontier, the newest member of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html). We built it for organizations that need a strong model and cannot send their data to someone else’s cloud.
+Today we are introducing Singularity Frontier, the newest member of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html). It is one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html). We built it for organizations that need a strong model and cannot send their data to someone else’s cloud.
 
 Security work needs more than security knowledge. An analyst reads long reports, follows strict instructions, writes code, does arithmetic and explains the result to people who are not engineers. So we tested the whole range, not only the part we are known for.
 

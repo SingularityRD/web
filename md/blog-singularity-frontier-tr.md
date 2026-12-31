@@ -63,7 +63,7 @@ Bir bankada bir çalışan, e-postadaki bağlantıya tıklıyor ve parolasını 
 
 ## Siber güvenlik
 
-Üç test, üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü. Kümeler küçük, bu yüzden kesin sonuç değil iyi bir işaret olarak okuyun.
+Üç test, üç beceri: bir olayı okumak, bir programın içini açmak ve gerçek bir açığı yeniden oluşturmak. Çalıştırdığımız her görevi çözdü.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 

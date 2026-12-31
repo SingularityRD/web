@@ -53,7 +53,7 @@ Someone at a bank clicks a link in an email and types a password into a fake pag
 
 ## Security, measured
 
-Three tests, three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran. The sets are small, so read this as a good sign, not a final answer.
+Three tests, three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 

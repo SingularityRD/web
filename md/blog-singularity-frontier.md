@@ -43,6 +43,25 @@ The first table covers four agentic tests, next to two leading models of Decembe
 
 Scores on SWE-sweep are low for every model. The test provides a large codebase that contains many real bugs, with no indication of where they are, and the model has to find and fix them on its own. Singularity Frontier resolves 13.8% of them, or about one in seven. On the other three tests, Claude Opus 5.6 scores higher.
 
+### Singularity Index
+
+The [Singularity Index](https://singularityindex.xyz/) combines results from more than two hundred benchmarks into one capability score. It counts two of the tests above, Terminal-Bench 4.1 and SWE-sweep. On those two, we estimate a score of 170.1 for Singularity Frontier.3
+
+The index ranks a model once it has five counted results, so Singularity Frontier is not listed yet. To keep the comparison fair, the last column scores every model on the same two tests.
+
+| Model | Full index published | Two shared tests our estimate |
+| --- | --- | --- |
+| Claude Opus 5.6 | 175.8 | 172.7 |
+| GPT-6.3 Astra | 174.4 | 171.3 |
+| Claude Sonnet 5.6 | 171.7 | 171.3 |
+| Claude Fable 5.2 | 172.1 | 170.4 |
+| Claude Opus 5.5 | 168.5 | 170.2 |
+| **Singularity Frontier** | — | 170.1 |
+| Gemini 4 Carbon | 169.5 | 169.8 |
+| GPT-6.2 Sol | 168.3 | 169.0 |
+| Kimi K3.1 Pro | 161.7 | 167.9 |
+| Claude Haiku 5.5 | 159.7 | 162.0 |
+
 The remaining sixteen tests are grouped by skill below.
 
 ### Cybersecurity
@@ -51,7 +70,7 @@ We tested three skills: analyzing a security incident, auditing a compiled progr
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
-We also use SOC Bench, our internal benchmark for the work of a security operations center.3 Singularity Frontier scores 97, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. We do not report a score for Claude Opus 5.6, because its safety filter stopped the run.
+We also use SOC Bench, our internal benchmark for the work of a security operations center.4 Singularity Frontier scores 97, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. We do not report a score for Claude Opus 5.6, because its safety filter stopped the run.
 
 | Model | SOC Bench internal |
 | --- | --- |
@@ -115,7 +134,7 @@ Benchmarks describe only part of what a model is like to work with. Here is how 
 
 , a public test made by Quesma, asks a model to find a backdoor hidden inside a finished program, without access to the source code. In some cases there is no backdoor, and the correct answer is to say so.
 
-When Quesma introduced the test, it reported that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set, including the programs that were clean.4
+When Quesma introduced the test, it reported that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set, including the programs that were clean.5
 
 We consider the clean programs especially important. In a SOC, a model that reports attacks where there are none adds to the workload it was meant to reduce.
 
@@ -182,15 +201,21 @@ We recommend evaluating the model on your own cases. Bring us alerts from a diff
 
 2. Scores of the other models were published by their makers and independent leaderboards in December 2026 (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic and Moonshot model cards). They are not always the highest score on that test, and conditions differ, so small gaps mean little. OSWorld 2.1 uses the labs’ offline-subset numbers. Our AIME score covers 2024 and 2025 together.
 
-3. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
+3. Our own calculation with the public formula and data of singularityindex.xyz, December 30, 2026. The other models use the scores listed there, which can differ from the first table. Two tests give only a rough estimate: for the listed models, the two-test score differs from the full index with a standard deviation of about four points, so small gaps mean little.
 
-4. The two results were not measured the same way, so they should not be read as a ranking. The tasks and their answers are public.
+4. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
+
+5. The two results were not measured the same way, so they should not be read as a ranking. The tasks and their answers are public.
 
 ## Questions people ask
 
 ### What is Singularity Frontier?
 
 Singularity Frontier is a general-purpose AI model with particular strength in cybersecurity. We trained it especially for SOC workflows, and it powers AutoSecOps, our agentic SOC platform.
+
+### How does it compare with leading models?
+
+As of December 2026, it scores 97 on our internal benchmark for SOC work, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. On SWE-sweep, which measures finding and fixing bugs in real code, it scores 13.8, ahead of Claude Opus 5.6 (11.5) and Kimi K3.1 Pro (2.5). Claude Opus 5.6 scores higher on long agentic tasks.
 
 ### What is an AI SOC?
 

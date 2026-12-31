@@ -43,6 +43,29 @@ Singularity Frontier’ı yirmi testle değerlendirdik ve her testi üç kez ça
 
 SWE-sweep’te bütün modellerin puanı düşük. Test, içinde çok sayıda gerçek hata bulunan büyük bir kod tabanı veriyor ve hataların yerini belirtmiyor. Modelin onları kendi başına bulup düzeltmesi gerekiyor. Singularity Frontier hataların yüzde 13,8’ini, yani yaklaşık yedide birini çözüyor. Diğer üç testte Claude Opus 5.6 daha yüksek puan alıyor.
 
+### Singularity Index
+
+[Singularity Index](https://singularityindex.xyz/)
+
+, iki yüzden fazla testin sonucunu tek bir yetenek puanında birleştiriyor. Yukarıdaki testlerden ikisini sayıyor: Terminal-Bench 4.1 ve SWE-sweep. Bu iki teste göre Singularity Frontier’ın puanını 170,1 olarak hesaplıyoruz.
+
+3
+
+Endeks, bir modeli sıralamaya almak için en az beş sonuç istiyor. Bu yüzden Singularity Frontier henüz listede yok. Karşılaştırma adil olsun diye son sütunda bütün modelleri aynı iki testle hesapladık.
+
+| Model | Tam endeks yayımlanan | İki ortak test bizim hesabımız |
+| --- | --- | --- |
+| Claude Opus 5.6 | 175,8 | 172,7 |
+| GPT-6.3 Astra | 174,4 | 171,3 |
+| Claude Sonnet 5.6 | 171,7 | 171,3 |
+| Claude Fable 5.2 | 172,1 | 170,4 |
+| Claude Opus 5.5 | 168,5 | 170,2 |
+| **Singularity Frontier** | — | 170,1 |
+| Gemini 4 Carbon | 169,5 | 169,8 |
+| GPT-6.2 Sol | 168,3 | 169,0 |
+| Kimi K3.1 Pro | 161,7 | 167,9 |
+| Claude Haiku 5.5 | 159,7 | 162,0 |
+
 Kalan on altı testi aşağıda beceriye göre grupladık.
 
 ### Siber güvenlik
@@ -51,7 +74,7 @@ Kalan on altı testi aşağıda beceriye göre grupladık.
 
 Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.
 
-Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.3 Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.
+Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.4 Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.
 
 | Model | SOC Bench iç test |
 | --- | --- |
@@ -113,7 +136,7 @@ Test puanları, bir modelle çalışmanın nasıl olduğunu ancak kısmen anlat�
 
 Quesma’nın hazırladığı herkese açık [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/) testi, modelden derlenmiş bir programın içine gizlenmiş arka kapıyı kaynak kodu olmadan bulmasını istiyor. Bazı programlarda arka kapı yok ve doğru cevap bunu söylemek.
 
-Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.4
+Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.5
 
 Temiz programları özellikle önemsiyoruz. Olmayan saldırıları bildiren bir model, bir SOC’ta azaltması gereken iş yükünü artırır.
 
@@ -180,19 +203,25 @@ Modeli kendi vakalarınızla değerlendirmenizi öneriyoruz. Zor bir nöbetten, 
 
 2. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.
 
-3. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
+3. singularityindex.xyz’nin herkese açık formülü ve 30 Aralık 2026 verileriyle yaptığımız kendi hesabımız. Diğer modellerde o sitedeki puanları kullandık; bunlar ilk tablodan farklı olabilir. İki test yalnızca kaba bir tahmin verir: listedeki modellerde iki testle bulunan puan ile tam endeks arasındaki farkın standart sapması yaklaşık dört puandır, bu yüzden küçük farklar bir şey göstermez.
 
-4. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.
+4. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.
+
+5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.
 
 ## Sık sorulan sorular
 
 ### Türkiye’nin kendi yapay zekâ modeli var mı?
 
-Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe modeller var. Singularity de kendi modellerini geliştirdi. Singularity Frontier bunların en yeteneklisidir ve kurumun kendi sunucusunda, internet olmadan da çalışır.
+Evet. Singularity Frontier, bildiğimiz kadarıyla Türkiye’nin ilk sınır (frontier) model denemesidir. Genel amaçlı güçlü bir modeldir, siber güvenlikte başarılıdır ve özellikle SOC iş akışları için eğitildi. Kurumun kendi sunucusunda, internet olmadan da çalışır.
 
 ### Singularity Frontier nedir?
 
 Siber güvenlikte güçlü, genel amaçlı bir yapay zekâ modelidir. Özellikle SOC iş akışları için eğitildi ve agentic SOC platformumuz AutoSecOps’un temelini oluşturur.
+
+### Önde gelen modellerle karşılaştırınca ne kadar güçlü?
+
+Aralık 2026 itibarıyla SOC işini ölçen kendi iç testimizde 97 puan aldı; Claude Sonnet 5.6 82, Claude Haiku 5.5 75 aldı. Gerçek kodda hata bulup düzeltmeyi ölçen SWE-sweep’te 13,8 ile Claude Opus 5.6 (11,5) ve Kimi K3.1 Pro’nun (2,5) önünde. Uzun ajan görevlerinde ise Claude Opus 5.6 daha yüksek puan alıyor.
 
 ### AI SOC nedir?
 

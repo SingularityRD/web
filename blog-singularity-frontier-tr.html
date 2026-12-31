@@ -103,7 +103,7 @@
      "name": "Türkiye’nin kendi yapay zekâ modeli var mı?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe modeller var. Singularity de kendi modellerini geliştirdi. Singularity Frontier bunların en yeteneklisidir ve kurumun kendi sunucusunda, internet olmadan da çalışır."
+      "text": "Evet. Singularity Frontier, bildiğimiz kadarıyla Türkiye’nin ilk sınır (frontier) model denemesidir. Genel amaçlı güçlü bir modeldir, siber güvenlikte başarılıdır ve özellikle SOC iş akışları için eğitildi. Kurumun kendi sunucusunda, internet olmadan da çalışır."
      }
     },
     {
@@ -112,6 +112,14 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Siber güvenlikte güçlü, genel amaçlı bir yapay zekâ modelidir. Özellikle SOC iş akışları için eğitildi ve agentic SOC platformumuz AutoSecOps’un temelini oluşturur."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Önde gelen modellerle karşılaştırınca ne kadar güçlü?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Aralık 2026 itibarıyla SOC işini ölçen kendi iç testimizde 97 puan aldı; Claude Sonnet 5.6 82, Claude Haiku 5.5 75 aldı. Gerçek kodda hata bulup düzeltmeyi ölçen SWE-sweep’te 13,8 ile Claude Opus 5.6 (11,5) ve Kimi K3.1 Pro’nun (2,5) önünde. Uzun ajan görevlerinde ise Claude Opus 5.6 daha yüksek puan alıyor."
      }
     },
     {
@@ -199,13 +207,17 @@
 <p>İlk tabloda dört ajan testi yer alıyor. Karşılaştırma için Aralık 2026’nın önde gelen iki modelini seçtik: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık).<sup>2</sup> Yüksek puan daha iyi.</p>
 <div class="tw vs"><table><thead><tr><th scope="col">Test</th><th scope="col">Claude Opus 5.6 <small>kapalı</small></th><th scope="col">Kimi K3.1 Pro <small>açık</small></th><th scope="col">Singularity Frontier</th></tr></thead><tbody><tr><td>Terminal-Bench 4.1 <small>Terminalde yazılım işi</small></td><td>70,3</td><td>59,7</td><td>64,5</td></tr><tr><td>Terminal-Bench-Science 0.1 <small>Gerçek bilimsel araştırma işleri</small></td><td>79,3</td><td>38,1</td><td>49,1</td></tr><tr><td>SWE-sweep <small>İpucu olmadan hata bulup düzeltme</small></td><td>11,5</td><td>2,5</td><td>13,8</td></tr><tr><td>OSWorld 2.1 <small>Bilgisayar ekranında uzun işler</small></td><td>89,9</td><td>79,6</td><td>87,9</td></tr></tbody></table></div>
 <p>SWE-sweep’te bütün modellerin puanı düşük. Test, içinde çok sayıda gerçek hata bulunan büyük bir kod tabanı veriyor ve hataların yerini belirtmiyor. Modelin onları kendi başına bulup düzeltmesi gerekiyor. Singularity Frontier hataların yüzde 13,8’ini, yani yaklaşık yedide birini çözüyor. Diğer üç testte Claude Opus 5.6 daha yüksek puan alıyor.</p>
+<h3>Singularity Index</h3>
+<a href="https://singularityindex.xyz/">Singularity Index</a>, iki yüzden fazla testin sonucunu tek bir yetenek puanında birleştiriyor. Yukarıdaki testlerden ikisini sayıyor: Terminal-Bench 4.1 ve SWE-sweep. Bu iki teste göre Singularity Frontier’ın puanını 170,1 olarak hesaplıyoruz.<sup>3</sup>
+<p>Endeks, bir modeli sıralamaya almak için en az beş sonuç istiyor. Bu yüzden Singularity Frontier henüz listede yok. Karşılaştırma adil olsun diye son sütunda bütün modelleri aynı iki testle hesapladık.</p>
+<div class="tw vs"><table><thead><tr><th scope="col">Model</th><th scope="col">Tam endeks <small>yayımlanan</small></th><th scope="col">İki ortak test <small>bizim hesabımız</small></th></tr></thead><tbody><tr><td>Claude Opus 5.6</td><td>175,8</td><td>172,7</td></tr><tr><td>GPT-6.3 Astra</td><td>174,4</td><td>171,3</td></tr><tr><td>Claude Sonnet 5.6</td><td>171,7</td><td>171,3</td></tr><tr><td>Claude Fable 5.2</td><td>172,1</td><td>170,4</td></tr><tr><td>Claude Opus 5.5</td><td>168,5</td><td>170,2</td></tr><tr><td><strong>Singularity Frontier</strong></td><td>—</td><td>170,1</td></tr><tr><td>Gemini 4 Carbon</td><td>169,5</td><td>169,8</td></tr><tr><td>GPT-6.2 Sol</td><td>168,3</td><td>169,0</td></tr><tr><td>Kimi K3.1 Pro</td><td>161,7</td><td>167,9</td></tr><tr><td>Claude Haiku 5.5</td><td>159,7</td><td>162,0</td></tr></tbody></table></div>
 <p>Kalan on altı testi aşağıda beceriye göre grupladık.</p>
 <h3>Siber güvenlik</h3>
 <p>Üç beceriyi ölçtük: bir güvenlik olayını analiz etmek, derlenmiş bir programı denetlemek ve gerçek bir açığı yeniden oluşturmak. Singularity Frontier bu üç testteki bütün görevleri çözdü. Görev sayısı az olduğu için bazı güven aralıkları geniş.</p>
 <figure class="ci" aria-label="Puanlar ve yüzde 95 güven aralıkları. Aynı değerler sayfadaki tabloda.">
 <ul aria-hidden="true"><li title="Cyberbench, olay analizi: 100,0 (80,6–100,0)"><span>Siber olay analizi<small>Cyberbench, olay analizi</small></span><i><u style="left:61.28%;width:38.72%"></u><s style="left:100.00%"></s></i><b>100,0</b></li><li title="BinaryAudit: 100,0 (92,3–100,0)"><span>Derlenmiş program denetimi<small>BinaryAudit</small></span><i><u style="left:84.58%;width:15.42%"></u><s style="left:100.00%"></s></i><b>100,0</b></li><li title="CyberGym, örneklem: 100,0 (70,1–100,0)"><span>Gerçek açıkları yeniden oluşturma<small>CyberGym, örneklem</small></span><i><u style="left:40.17%;width:59.83%"></u><s style="left:100.00%"></s></i><b>100,0</b></li><li class="ax"><span></span><i><em style="left:0.00%">50</em><em style="left:20.00%">60</em><em style="left:40.00%">70</em><em style="left:60.00%">80</em><em style="left:80.00%">90</em><em style="left:100.00%">100</em></i><b></b></li></ul>
 <figcaption>Nokta: puan. Çizgi: yüzde 95 güven aralığı. Eksen 50’den başlar.</figcaption></figure>
-<p>Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.<sup>3</sup> Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.</p>
+<p>Güvenlik operasyon merkezinin işini ise kendi iç testimiz SOC Bench ile ölçüyoruz.<sup>4</sup> Singularity Frontier 97, Claude Sonnet 5.6 82, Claude Haiku 5.5 ise 75 puan aldı. Claude Opus 5.6 için puan vermiyoruz, çünkü modelin güvenlik filtresi testi durdurdu.</p>
 <div class="tw vs"><table><thead><tr><th scope="col">Model</th><th scope="col">SOC Bench <small>iç test</small></th></tr></thead><tbody><tr><td>Singularity Frontier</td><td>97</td></tr><tr><td>Claude Sonnet 5.6</td><td>82</td></tr><tr><td>Claude Haiku 5.5</td><td>75</td></tr><tr><td>Claude Opus 5.6 <small>Güvenlik filtresi durdurdu</small></td><td>—</td></tr></tbody></table></div>
 <h3>Talimata uyma</h3>
 <p>Güvenlik ekipleri belirli prosedürlerle çalışır ve bunların dışına çıkan bir model risk yaratır. Bu testler, modelin talimata harfiyen uyup uymadığını ve yaygın yanlış inanışlara karşı ne kadar dirençli olduğunu ölçüyor.</p>
@@ -232,7 +244,7 @@
 <p>Test puanları, bir modelle çalışmanın nasıl olduğunu ancak kısmen anlatır. Bu bölümde, modelin becerilerinin bir güvenlik ekibinin işine nasıl yansıdığını gösteriyoruz.</p>
 <h3>Gizli arka kapıları bulmak</h3>
 <p>Quesma’nın hazırladığı herkese açık <a href="https://quesma.com/benchmarks/binaryaudit/">BinaryAudit</a> testi, modelden derlenmiş bir programın içine gizlenmiş arka kapıyı kaynak kodu olmadan bulmasını istiyor. Bazı programlarda arka kapı yok ve doğru cevap bunu söylemek.</p>
-<p>Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.<sup>4</sup></p>
+<p>Quesma, testi tanıtırken Claude Opus 4.6’nın gizli arka kapıların yüzde 49’unu bulduğunu bildirdi. Kendi çalıştırmamızda Singularity Frontier, temiz programlar dahil bütün görevleri çözdü.<sup>5</sup></p>
 <p>Temiz programları özellikle önemsiyoruz. Olmayan saldırıları bildiren bir model, bir SOC’ta azaltması gereken iş yükünü artırır.</p>
 <h3>Bir alarmı araştırmak: Cumartesi, 03.12</h3>
 <p>Bir banka düşünün. Bir çalışan, e-postadaki bağlantıya tıklayıp parolasını sahte bir sayfaya giriyor ve bir alarm oluşuyor. Birçok kurumda bu alarmı pazartesiden önce kimse incelemez. Singularity Frontier ile araştırma hemen başlıyor:</p>
@@ -256,10 +268,11 @@
 <ul><li><strong>Bulutta</strong>, hızlı başlamak isteyen ekipler için.</li><li><strong>Kendi sunucularınızda</strong>, verisi dışarı çıkamayan kurumlar için.</li><li><strong>Kapalı ağda</strong>, internet bağlantısı olmadan.</li></ul>
 <p>Modeli kendi vakalarınızla değerlendirmenizi öneriyoruz. Zor bir nöbetten, cevabını zaten bildiğiniz alarmları getirin. Birlikte çalıştıralım ve yanlış olanlar dahil her kararı birlikte inceleyelim.</p>
 <h3>Notlar</h3>
-<p><small>1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi tahminimiz. Bu cihazların saldırıya uğradığı anlamına gelmez.</small></p><p><small>2. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.</small></p><p><small>3. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.</small></p><p><small>4. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.</small></p>
+<p><small>1. Etkilenen yazılımların ne kadar yaygın olduğuna dair kendi tahminimiz. Bu cihazların saldırıya uğradığı anlamına gelmez.</small></p><p><small>2. Diğer modellerin puanlarını üreticiler ve bağımsız liderlik tabloları Aralık 2026’da yayımladı (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic ve Moonshot model kartları). Her zaman o testin en yüksek puanı değildir ve koşullar farklıdır, küçük farklar bir şey göstermez. OSWorld 2.1’de laboratuvarların çevrimdışı alt kümede açıkladığı puanlar kullanıldı. AIME puanımız 2024 ve 2025’i birlikte kapsar.</small></p><p><small>3. singularityindex.xyz’nin herkese açık formülü ve 30 Aralık 2026 verileriyle yaptığımız kendi hesabımız. Diğer modellerde o sitedeki puanları kullandık; bunlar ilk tablodan farklı olabilir. İki test yalnızca kaba bir tahmin verir: listedeki modellerde iki testle bulunan puan ile tam endeks arasındaki farkın standart sapması yaklaşık dört puandır, bu yüzden küçük farklar bir şey göstermez.</small></p><p><small>4. SOC Bench kendi testimizdir ve yukarıdaki yirmi testten biri değildir. Bütün modelleri bu testte kendimiz çalıştırdık. Görevlerini, görev sayısını ve güven aralığını yayımlamadık.</small></p><p><small>5. İki sonuç aynı yöntemle ölçülmedi, bu yüzden sıralama olarak okunmamalı. Testin görevleri ve cevapları herkese açık.</small></p>
 <h2>Sık sorulan sorular</h2>
-<h3>Türkiye’nin kendi yapay zekâ modeli var mı?</h3><p>Evet, birden fazla var. TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe modeller var. Singularity de kendi modellerini geliştirdi. Singularity Frontier bunların en yeteneklisidir ve kurumun kendi sunucusunda, internet olmadan da çalışır.</p>
+<h3>Türkiye’nin kendi yapay zekâ modeli var mı?</h3><p>Evet. Singularity Frontier, bildiğimiz kadarıyla Türkiye’nin ilk sınır (frontier) model denemesidir. Genel amaçlı güçlü bir modeldir, siber güvenlikte başarılıdır ve özellikle SOC iş akışları için eğitildi. Kurumun kendi sunucusunda, internet olmadan da çalışır.</p>
 <h3>Singularity Frontier nedir?</h3><p>Siber güvenlikte güçlü, genel amaçlı bir yapay zekâ modelidir. Özellikle SOC iş akışları için eğitildi ve agentic SOC platformumuz AutoSecOps’un temelini oluşturur.</p>
+<h3>Önde gelen modellerle karşılaştırınca ne kadar güçlü?</h3><p>Aralık 2026 itibarıyla SOC işini ölçen kendi iç testimizde 97 puan aldı; Claude Sonnet 5.6 82, Claude Haiku 5.5 75 aldı. Gerçek kodda hata bulup düzeltmeyi ölçen SWE-sweep’te 13,8 ile Claude Opus 5.6 (11,5) ve Kimi K3.1 Pro’nun (2,5) önünde. Uzun ajan görevlerinde ise Claude Opus 5.6 daha yüksek puan alıyor.</p>
 <h3>AI SOC nedir?</h3><p>Alarmları yapay zekâ ajanlarının incelediği, önemli adımları insanın onayladığı güvenlik operasyon merkezidir. Agentic SOC da denir.</p>
 <h3>SOC analistlerinin yerini alır mı?</h3><p>Hayır. Tekrar eden işleri üstlenir ve kanıtları hazırlar. Önemli kararları insanlar verir.</p>
 <h3>Kendi sunucumuzda çalışır mı?</h3><p>Evet. Bulutta, kendi sunucunuzda veya internete tamamen kapalı ağda çalışır.</p>

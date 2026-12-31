@@ -1,5 +1,5 @@
 ---
-title: "Yerli yapay zekâ nedir? Siber güvenlikte yerli model"
+title: "Yerli yapay zeka nedir? Siber güvenlikte yerli model"
 description: "Yerli yapay zekâ, modeli ve verisi sizin kontrolünüzde olan yapay zekâdır. Nasıl ayırt edilir, kurumunuzda nasıl kurulur, siber güvenlikte ne işe yarar?"
 url: https://www.singularityrd.com/yerli-yapay-zeka.html
 ---
@@ -41,7 +41,7 @@ En hızlı test üçüncüsüdür. Ağ kablosunu çekin ve bir soru sorun. Cevap
 
 ## Genel dil modeli mi, alanında uzman model mi?
 
-[Türkiye’nin yapay zekâ modelleri](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html)
+[Türkçe yapay zekâ modelleri](https://www.singularityrd.com/turkce-yapay-zeka-modelleri.html)
 
 arasında TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri var. Bunlar yazı yazmak, özetlemek ve soru cevaplamak için geliştirilir. Siber güvenlik ise başka bir iştir: model kod okumalı, bir açığı bulup kanıtlamalı ve yüzlerce alarmın arasından gerçek saldırıyı seçebilmelidir. Bunun için o alanda eğitilmiş bir model gerekir.
 

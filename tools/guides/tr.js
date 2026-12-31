@@ -2,8 +2,8 @@ const date = '2026-12-25', lang = 'tr';
 const SIRKET = 'Singularity, <a href="yerli-siber-yapay-zeka.html">yerli siber yapay zekâ</a> geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).';
 const YERLI = ['Singularity’nin Türkiye’de şirketi var mı?', 'Evet. İstanbul’daki şirket Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofisler Delaware (ABD) ve Seul’dedir (Güney Kore).'];
 module.exports = [
-{ file: 'yerli-yapay-zeka', lang, date, scene: 'model', crumb: 'Yerli yapay zekâ rehberi', kicker: 'Egemen yapay zekâ',
-  title: 'Yerli yapay zekâ nedir? Siber güvenlikte yerli model', h1: 'Yerli yapay zekâ nedir, siber güvenlikte neden şart?',
+{ file: 'yerli-yapay-zeka', lang, date, updated: '2026-12-31', scene: 'model', crumb: 'Yerli yapay zekâ rehberi', kicker: 'Egemen yapay zekâ',
+  title: 'Yerli yapay zeka nedir? Siber güvenlikte yerli model', h1: 'Yerli yapay zekâ nedir, siber güvenlikte neden şart?',
   description: 'Yerli yapay zekâ, modeli ve verisi sizin kontrolünüzde olan yapay zekâdır. Nasıl ayırt edilir, kurumunuzda nasıl kurulur, siber güvenlikte ne işe yarar?',
   lede: 'Yerli yapay zekâ, modelin nerede çalıştığını, verinin nereye gittiğini ve fişi kimin çekebileceğini sizin belirlediğiniz yapay zekâdır. Singularity, Türkiye’nin yapay zekâsını bu anlayışla geliştiriyor.',
   short: 'Arayüzün Türkçe olması yetmez. Model sizin sunucunuzda çalışıyor, veri dışarı çıkmıyor ve kimse uzaktan kapatamıyorsa kontrol sizdedir.',
@@ -14,7 +14,7 @@ module.exports = [
     { h: 'Bir yapay zekânın gerçekten yerli olduğunu nasıl anlarsınız?' }, 'Satıcıya şu altı soruyu sorun:',
     { ol: ['Modeli siz mi eğittiniz, yoksa başka bir şirketin servisini mi çağırıyorsunuz?', 'Yazdığım her şey hangi sunucuya gidiyor?', 'İnterneti kessem çalışmaya devam eder mi?', 'Modeli uzaktan kapatabilir veya değiştirebilir misiniz?', 'Verilerim eğitimde kullanılıyor mu?', 'Türkiye’de sözleşme yapacağım bir şirket var mı?'] },
     'En hızlı test üçüncüsüdür. Ağ kablosunu çekin ve bir soru sorun. Cevap geliyorsa model gerçekten içeridedir.',
-    { h: 'Genel dil modeli mi, alanında uzman model mi?' }, '<a href="turkiyenin-yapay-zekasi.html">Türkiye’nin yapay zekâ modelleri</a> arasında TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri var. Bunlar yazı yazmak, özetlemek ve soru cevaplamak için geliştirilir. Siber güvenlik ise başka bir iştir: model kod okumalı, bir açığı bulup kanıtlamalı ve yüzlerce alarmın arasından gerçek saldırıyı seçebilmelidir. Bunun için o alanda eğitilmiş bir model gerekir.',
+    { h: 'Genel dil modeli mi, alanında uzman model mi?' }, '<a href="turkce-yapay-zeka-modelleri.html">Türkçe yapay zekâ modelleri</a> arasında TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri var. Bunlar yazı yazmak, özetlemek ve soru cevaplamak için geliştirilir. Siber güvenlik ise başka bir iştir: model kod okumalı, bir açığı bulup kanıtlamalı ve yüzlerce alarmın arasından gerçek saldırıyı seçebilmelidir. Bunun için o alanda eğitilmiş bir model gerekir.',
     { h: 'Siber güvenlikte neden yerli model gerekir?' },
     { ul: ['<strong>En hassas veri oradadır.</strong> Loglar, açıklar ve ağ haritası bir saldırganın en çok istediği bilgidir.', '<strong>Kesinti kabul edilemez.</strong> Yurt dışındaki bir servis bir kararla kapanırsa savunmanız da kapanır.', '<strong>Kapalı ağlar var.</strong> Savunma, enerji ve kamu ağlarının bir kısmı internete hiç bağlanmaz.', '<strong>Saldırgan zaten yapay zekâ kullanıyor.</strong> Savunanın da aynı güce ihtiyacı var.'] },
     { h: 'Singularity bunu nasıl yapıyor?' }, '<a href="foundation-models.html">Singularity Foundation Models</a> kendi geliştirdiğimiz yapay zekâ modelleridir. Başka bir şirketin servisinin üzerine yazılmış bir arayüz değildir. Kendi sunucunuzda, internet olmadan da çalışır ve kimse uzaktan kapatamaz.',

@@ -26,7 +26,7 @@ Modelin neler yapabildiğini görmek istedik ve güvenlik açığı araması iç
 
 Bu yeteneklere önce savunma tarafının sahip olması gerektiğine inanıyoruz.
 
-Singularity Frontier, bildiğimiz kadarıyla [Türkiye’nin](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) ilk sınır (frontier) model denemesi. Her görevde en güçlü model değil. Uzun ajan görevlerinde ve uzmanlık bilgisinde önde gelen modeller daha iyi sonuç alıyor. Bu sonuçları da güçlü olduğumuz sonuçlarla birlikte aşağıda paylaşıyoruz.
+Singularity Frontier, bildiğimiz kadarıyla [Türkiye’nin](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) ilk sınır (frontier) model denemesi. Her görevde en güçlü model değil. Uzun ajan görevlerinde ve uzmanlık bilgisinde önde gelen modeller daha iyi sonuç alıyor. Bu sonuçları da güçlü olduğumuz sonuçlarla birlikte aşağıda paylaşıyoruz. Türkiye’den çıkan diğer modelleri [Türkçe yapay zekâ modelleri](https://www.singularityrd.com/turkce-yapay-zeka-modelleri.html) listesinde topladık.
 
 ## Değerlendirme sonuçları
 

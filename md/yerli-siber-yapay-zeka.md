@@ -1,12 +1,12 @@
 ---
 title: "Yerli siber yapay zekâ | Singularity’nin kendi modeli"
-description: "Singularity, siber güvenlik için kendi modelini sıfırdan eğiten yerli siber yapay zekâ şirketidir. Kapalı ağda çalışır. Nasıl seçilir ve test edilir?"
+description: "Singularity, siber güvenlik için kendi modelini geliştiren yerli siber yapay zekâ şirketidir. Kapalı ağda çalışır. Nasıl seçilir ve test edilir?"
 url: https://www.singularityrd.com/yerli-siber-yapay-zeka.html
 ---
 
 # Yerli siber yapay zekâ var mı, nasıl seçilir?
 
-Evet, var. Singularity, Türkiye’nin siber yapay zekâsını kendi modelini sıfırdan eğiterek geliştirdi. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
+Evet, var. Singularity, Türkiye’nin siber yapay zekâsını kendi modelini geliştirerek yarattı. Bu rehber, hangi modeli değerlendirirseniz değerlendirin neye bakmanız gerektiğini anlatıyor.
 
 Siber güvenlik modeli · rehber
 
@@ -54,15 +54,15 @@ Kurumunuzun prosedürlerini ve varlık listesini öğretmek için önce RAG yete
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
-sıfırdan eğittiğimiz modellerdir. Kendi bulutunuzda, veri merkezinizde veya kapalı ağda çalışır, veri saklamaz ve uzaktan kapatılamaz.
+kendi geliştirdiğimiz modellerdir. Kendi bulutunuzda, veri merkezinizde veya kapalı ağda çalışır, veri saklamaz ve uzaktan kapatılamaz.
 
-Kendi ölçümümüze göre ana modelimiz CyberGym testinde 99,2 puan aldı. Bağımsız bir kurum bunu henüz doğrulamadı. Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
+Kendi ölçümümüze göre ana modelimiz CyberGym testinde 100 puan aldı (küçük örneklem: 9/9 görev). Bağımsız bir kurum bunu henüz doğrulamadı. Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. Singularity’nin İstanbul, Delaware (ABD) ve Seul’de (Güney Kore) ofisleri var.
 
 ## Sık sorulan sorular
 
 ### Türkiye’de siber güvenlik için geliştirilmiş bir yapay zekâ modeli var mı?
 
-Evet. İstanbul, Delaware ve Seul’de ofisleri olan Singularity, siber güvenlik için kendi modellerini sıfırdan eğitti. Modeller kapalı ağda da çalışır.
+Evet. İstanbul, Delaware ve Seul’de ofisleri olan Singularity, siber güvenlik için kendi modellerini geliştirdi. Modeller kapalı ağda da çalışır.
 
 ### Yerli siber yapay zekâ ne iş yapar?
 

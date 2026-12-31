@@ -72,7 +72,7 @@ Evet, verinizi okuyan her parça içerideyse. En çok unutulan parça yapay zek�
 
 ## Singularity bunu nasıl yapıyor?
 
-AutoSecOps, Singularity’nin agentic SOC platformu. 2.000’den fazla entegrasyonla mevcut araçlarınızın üzerinde çalışır ve ciddi adımlar için bir insanı bekler. Bulutta, kendi sunucularınızda veya tamamen internetsiz kurulabilir. Sıfırdan eğittiğimiz Singularity modelleriyle kendi sunucunuzda çalıştığında hiçbir log, olay veya sorgu ağınızdan çıkmaz.
+AutoSecOps, Singularity’nin agentic SOC platformu. 2.000’den fazla entegrasyonla mevcut araçlarınızın üzerinde çalışır ve ciddi adımlar için bir insanı bekler. Bulutta, kendi sunucularınızda veya tamamen internetsiz kurulabilir. Kendi geliştirdiğimiz Singularity modelleriyle kendi sunucunuzda çalıştığında hiçbir log, olay veya sorgu ağınızdan çıkmaz.
 
 Türkiye’deki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Ofislerimiz İstanbul, Delaware (ABD) ve Seul’de (Güney Kore).
 

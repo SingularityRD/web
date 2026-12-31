@@ -29,14 +29,18 @@ We say “attempt” on purpose. To our knowledge, no other model of this scale 
 | What | Value |
 | --- | --- |
 | Cybersecurity (BinaryAudit) | 100.0 |
-| Graduate-level science (GPQA Diamond) | 79.8 |
+| Graduate-level science (GPQA Diamond) | 93.9 |
 | Mathematics (MATH-500) | 98.0 |
-| Python coding (HumanEval) | 97.0 |
+| Python coding (HumanEval) | 98.2 |
 | Reading in Turkish (Belebele) | 89.1 |
-| Expert knowledge, English (MMLU-Pro) | 82.7 |
-| Expert knowledge, Turkish (MMLU-Pro) | 82.0 |
+| Expert knowledge, English (MMLU-Pro) | 87.7 |
+| Expert knowledge, Turkish (MMLU-Pro) | 87.0 |
+| Agent tests: Terminal-Bench 4.1 | 64.5 |
+| Terminal-Bench-Science 0.1 | 49.1 |
+| SWE-sweep | 13.8 |
+| OSWorld 2.1 | 87.9 |
 
-These are our own measurements, averaged over three runs. No independent lab has verified them yet. All sixteen results, the weak ones too, are in the [release post](https://www.singularityrd.com/blog-singularity-frontier.html).
+These are our own measurements, averaged over three runs. No independent lab has verified them yet. On the four agent tests we stand next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight). All twenty results, the weak ones too, are in the [release post](https://www.singularityrd.com/blog-singularity-frontier.html).
 
 ## Next to the expensive closed models
 
@@ -44,12 +48,12 @@ In cybersecurity, our flagship model is ahead of paid, closed models. The CyberG
 
 | Model | CyberGym, % solved |
 | --- | --- |
-| Singularity | 99.2 |
+| Singularity | 100 |
 | GPT-5.5-Cyber | 85.6 |
 | GPT-5.6 Sol | 84.5 |
 | Claude Mythos 5 | 83.8 |
 
-Singularity: our own measurement, November 2026. Others: results published by their makers (OpenAI, June 2026; BenchLM, 22 December 2026). Conditions may differ. On general intelligence we are not ahead: we estimate 44, against 52 for GPT-6 Astra and 48 for Claude Opus 5.5 (Artificial Analysis v5, medium effort, November 2026).
+Singularity: our own measurement, small sample (9 of 9 tasks), November 2026. Others: results published by their makers (OpenAI, June 2026; BenchLM, 22 December 2026). Conditions may differ. On general intelligence we are not ahead: we estimate 44, against 52 for GPT-6 Astra and 48 for Claude Opus 5.5 (Artificial Analysis v5, medium effort, November 2026).
 
 ## What it found in one day
 
@@ -61,7 +65,7 @@ TÜBİTAK, the national research council, develops BİLGE, a family of general m
 
 ## A strong model in the Middle East and North Africa
 
-On performance, Singularity Frontier is one of the strong models of the MENA region. In our own tests it scored 98.0 in mathematics, 97.0 in Python coding and 98.5 in following instructions.
+On performance, Singularity Frontier is one of the strong models of the MENA region. In our own tests it scored 98.0 in mathematics, 98.2 in Python coding and 99.5 in following instructions.
 
 Larger models have been announced in the Gulf, but size alone does not show quality. We have not run the region’s other models under the same conditions, so we do not publish a ranking. We have not published results in Arabic either, so test it first if Arabic matters to you.
 
@@ -88,7 +92,7 @@ BİLGE from TÜBİTAK and Singularity Frontier are among them. Singularity does 
 
 ### Is it the largest AI model in the Middle East?
 
-No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 97.0 on HumanEval in our own tests.
+No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 98.2 on HumanEval in our own tests.
 
 ### Can it run without the internet?
 
@@ -104,7 +108,7 @@ Guide
 
 ### Introducing Singularity Frontier
 
-All sixteen results.
+All twenty results.
 
 Guide
 

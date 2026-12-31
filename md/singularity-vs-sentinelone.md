@@ -22,7 +22,7 @@ If you came for SentinelOne, its site is [sentinelone.com](https://www.sentinelo
 | --- | --- | --- |
 | What it is | A product line of SentinelOne, Inc. | A cyber AI company |
 | Known for | Endpoint protection and XDR | Its own cyber AI models and authorized offensive research |
-| AI | Its own models, plus Claude and GPT in Purple AI investigations | Models trained from scratch by us |
+| AI | Its own models, plus Claude and GPT in Purple AI investigations | Our own models |
 | On-premises and air-gapped | Yes for endpoint protection; ask about Purple AI | Yes, the AI model included |
 | Works with other vendors’ tools | Yes, it takes in third-party data | Yes, 2,000+ integrations in AutoSecOps |
 | Company | US, publicly listed | Offices in Delaware, İstanbul and Seoul |

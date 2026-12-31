@@ -29,14 +29,18 @@ Biz buna bilerek “deneme” diyoruz. Bildiğimiz kadarıyla Türkiye’den bu 
 | Ne | Değer |
 | --- | --- |
 | Siber güvenlik (BinaryAudit) | 100,0 |
-| Lisansüstü fen (GPQA Diamond) | 79,8 |
+| Lisansüstü fen (GPQA Diamond) | 93,9 |
 | Matematik (MATH-500) | 98,0 |
-| Python kodlama (HumanEval) | 97,0 |
+| Python kodlama (HumanEval) | 98,2 |
 | Türkçe okuduğunu anlama (Belebele) | 89,1 |
-| Türkçe uzmanlık bilgisi (MMLU-Pro) | 82,0 |
+| Türkçe uzmanlık bilgisi (MMLU-Pro) | 87,0 |
 | Türk hukuku (TRLawBench) | 77,3 |
+| Ajan testleri: Terminal-Bench 4.1 | 64,5 |
+| Terminal-Bench-Science 0.1 | 49,1 |
+| SWE-sweep | 13,8 |
+| OSWorld 2.1 | 87,9 |
 
-Puanlar kendi ölçümümüzdür ve üç çalıştırmanın ortalamasıdır. Bağımsız bir kurum henüz doğrulamadı. On altı testin tamamı, zayıf olanlar dahil, [duyuru yazısında](https://www.singularityrd.com/blog-singularity-frontier-tr.html).
+Puanlar kendi ölçümümüzdür ve üç çalıştırmanın ortalamasıdır. Bağımsız bir kurum henüz doğrulamadı. Dört ajan testinde yanımızda Aralık 2026’nın önde gelen iki modeli var: Claude Opus 5.6 (kapalı) ve Kimi K3.1 Pro (açık ağırlık). Yirmi testin tamamı, zayıf olanlar dahil, [duyuru yazısında](https://www.singularityrd.com/blog-singularity-frontier-tr.html).
 
 ## Pahalı kapalı modellerle kıyas
 
@@ -44,12 +48,12 @@ Siber güvenlikte ana modelimiz, ücretli ve kapalı modellerin önünde. CyberG
 
 | Model | CyberGym, çözülen yüzde |
 | --- | --- |
-| Singularity | 99,2 |
+| Singularity | 100 |
 | GPT-5.5-Cyber | 85,6 |
 | GPT-5.6 Sol | 84,5 |
 | Claude Mythos 5 | 83,8 |
 
-Singularity: kendi ölçümümüz, Kasım 2026. Diğerleri: üreticilerinin yayımladığı sonuçlar (OpenAI, Haziran 2026; BenchLM, 22 Aralık 2026). Koşullar birebir aynı olmayabilir. Genel zekâda ise önde değiliz: kendi tahminimiz 44, GPT-6 Astra 52, Claude Opus 5.5 48 (Artificial Analysis v5, orta düzey, Kasım 2026).
+Singularity: kendi ölçümümüz, küçük örneklem (9/9 görev), Kasım 2026. Diğerleri: üreticilerinin yayımladığı sonuçlar (OpenAI, Haziran 2026; BenchLM, 22 Aralık 2026). Koşullar birebir aynı olmayabilir. Genel zekâda ise önde değiliz: kendi tahminimiz 44, GPT-6 Astra 52, Claude Opus 5.5 48 (Artificial Analysis v5, orta düzey, Kasım 2026).
 
 ## Bir günde ne buldu?
 
@@ -61,7 +65,7 @@ TÜBİTAK’ın BİLGE’si Türkçe için geliştirilen genel amaçlı bir mode
 
 ## Orta Doğu ve Kuzey Afrika’da güçlü bir model
 
-Singularity Frontier, performansıyla bölgenin (MENA) güçlü modellerinden biridir. Kendi ölçümümüzde matematikte 98,0, Python kodlamada 97,0 ve talimata uymada 98,5 puan aldı.
+Singularity Frontier, performansıyla bölgenin (MENA) güçlü modellerinden biridir. Kendi ölçümümüzde matematikte 98,0, Python kodlamada 98,2 ve talimata uymada 99,5 puan aldı.
 
 Körfez’de daha büyük modeller duyuruldu, ama büyüklük tek başına kaliteyi göstermez. Bölgedeki diğer modelleri aynı koşullarda çalıştırmadığımız için sıralama vermiyoruz. Kararınızı kendi işinizle yapacağınız teste göre verin.
 
@@ -92,7 +96,7 @@ Singularity Frontier, bildiğimiz kadarıyla Türkiye’nin ilk sınır model de
 
 ### Singularity Frontier Orta Doğu ve Kuzey Afrika’da (MENA) nerede duruyor?
 
-Performansıyla bölgenin güçlü modellerinden biridir: kendi ölçümümüzde MATH-500’de 98,0, HumanEval’de 97,0. Körfez’de daha büyük modeller duyuruldu.
+Performansıyla bölgenin güçlü modellerinden biridir: kendi ölçümümüzde MATH-500’de 98,0, HumanEval’de 98,2. Körfez’de daha büyük modeller duyuruldu.
 
 ### Türkçe yapay zekâ kendi sunucumuzda çalışır mı?
 
@@ -108,7 +112,7 @@ Rehber
 
 ### Singularity Frontier duyurusu
 
-On altı testin bütün sonuçları.
+Yirmi testin bütün sonuçları.
 
 Rehber
 

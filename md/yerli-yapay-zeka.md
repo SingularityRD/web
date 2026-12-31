@@ -56,13 +56,13 @@ arasında TÜBİTAK’ın BİLGE’si gibi genel amaçlı Türkçe dil modelleri
 
 [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html)
 
-sıfırdan eğittiğimiz yapay zekâ modelleridir. Başka bir şirketin servisinin üzerine yazılmış bir arayüz değildir. Kendi sunucunuzda, internet olmadan da çalışır ve kimse uzaktan kapatamaz.
+kendi geliştirdiğimiz yapay zekâ modelleridir. Başka bir şirketin servisinin üzerine yazılmış bir arayüz değildir. Kendi sunucunuzda, internet olmadan da çalışır ve kimse uzaktan kapatamaz.
 
 - **Singularity Cyber:** kendi ağınızdaki açıkları bulur, iç sızma testi yapar, alarmları inceler.
 - **Singularity General:** belge, analiz ve kod işleri için kurum içi asistan.
 - **Frontier Cyber:** yalnızca onaylı kamu ve savunma kurumlarına, sözleşme ve tam denetim kaydıyla.
 
-Kendi ölçümümüze göre ana modelimiz siber güvenlik testi CyberGym’de 99,2 puan aldı. Bu, Temmuz 2026 itibarıyla GPT-5.6 Sol, GPT-5.5-Cyber ve Claude Mythos 5 için yayımlanan sonuçların üzerindedir. Bağımsız bir kurum bu ölçümü henüz doğrulamadı. Genel zekâda ise en üstte değiliz, gücümüz siber güvenlikte.
+Kendi ölçümümüze göre ana modelimiz siber güvenlik testi CyberGym’de 100 puan aldı (küçük örneklem: 9/9 görev). Bu, Temmuz 2026 itibarıyla GPT-5.6 Sol, GPT-5.5-Cyber ve Claude Mythos 5 için yayımlanan sonuçların üzerindedir. Bağımsız bir kurum bu ölçümü henüz doğrulamadı. Genel zekâda ise en üstte değiliz, gücümüz siber güvenlikte.
 
 Dört ürünümüz bu modelle çalışabilir: [AutoSecOps](https://www.singularityrd.com/autosecops.html), [AIDR](https://www.singularityrd.com/aidr.html), [IT Ops](https://www.singularityrd.com/it-ops.html) ve [Breakpoint](https://www.singularityrd.com/breakpoint.html). Singularity, [yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) geliştiren bir şirkettir. İstanbul ofisimizdeki şirketimiz Singularity Arge Siber Güvenlik ve Yapay Zeka Teknoloji A.Ş. Diğer ofislerimiz Delaware (ABD) ve Seul’de (Güney Kore).
 
@@ -76,9 +76,9 @@ Kurum içi yazışma, belge analizi, kod yazma ve siber güvenlik en yaygın kul
 
 Model kendi sunucunuza kurulursa çalışır. Singularity modelleri internete hiç bağlanmayan (air-gapped) ağlarda da çalışır.
 
-### Singularity modeli başka bir modelin üzerine mi kurulu?
+### Singularity modeli başka bir şirketin API’sine mi bağlı?
 
-Hayır. Singularity Foundation Models sıfırdan eğitildi ve başka bir şirketin API’sini çağırmaz.
+Hayır. Singularity Foundation Models kendi modellerimizdir ve başka bir şirketin API’sini çağırmaz.
 
 ### Yerli yapay zekâ KVKK’ya uyumu tek başına sağlar mı?
 

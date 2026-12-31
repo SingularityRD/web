@@ -111,7 +111,7 @@
      "name": "Is it the largest AI model in the Middle East?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 97.0 on HumanEval in our own tests."
+      "text": "No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 98.2 on HumanEval in our own tests."
      }
     },
     {
@@ -169,18 +169,18 @@
 <p>A frontier model is a large, general model that aims for the most advanced level of AI at the time. It reasons, solves mathematics, writes code and answers expert questions.</p>
 <p>We say “attempt” on purpose. To our knowledge, no other model of this scale has come from Türkiye. On general intelligence we are still behind the best models in the world, and we say so.</p>
 <h2>Singularity Frontier in numbers</h2>
-<div class="tw"><table><thead><tr><th scope="col">What</th><th scope="col">Value</th></tr></thead><tbody><tr><td>Cybersecurity (BinaryAudit)</td><td>100.0</td></tr><tr><td>Graduate-level science (GPQA Diamond)</td><td>79.8</td></tr><tr><td>Mathematics (MATH-500)</td><td>98.0</td></tr><tr><td>Python coding (HumanEval)</td><td>97.0</td></tr><tr><td>Reading in Turkish (Belebele)</td><td>89.1</td></tr><tr><td>Expert knowledge, English (MMLU-Pro)</td><td>82.7</td></tr><tr><td>Expert knowledge, Turkish (MMLU-Pro)</td><td>82.0</td></tr></tbody></table></div>
-<p>These are our own measurements, averaged over three runs. No independent lab has verified them yet. All sixteen results, the weak ones too, are in the <a href="blog-singularity-frontier.html">release post</a>.</p>
+<div class="tw"><table><thead><tr><th scope="col">What</th><th scope="col">Value</th></tr></thead><tbody><tr><td>Cybersecurity (BinaryAudit)</td><td>100.0</td></tr><tr><td>Graduate-level science (GPQA Diamond)</td><td>93.9</td></tr><tr><td>Mathematics (MATH-500)</td><td>98.0</td></tr><tr><td>Python coding (HumanEval)</td><td>98.2</td></tr><tr><td>Reading in Turkish (Belebele)</td><td>89.1</td></tr><tr><td>Expert knowledge, English (MMLU-Pro)</td><td>87.7</td></tr><tr><td>Expert knowledge, Turkish (MMLU-Pro)</td><td>87.0</td></tr><tr><td>Agent tests: Terminal-Bench 4.1</td><td>64.5</td></tr><tr><td>Terminal-Bench-Science 0.1</td><td>49.1</td></tr><tr><td>SWE-sweep</td><td>13.8</td></tr><tr><td>OSWorld 2.1</td><td>87.9</td></tr></tbody></table></div>
+<p>These are our own measurements, averaged over three runs. No independent lab has verified them yet. On the four agent tests we stand next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight). All twenty results, the weak ones too, are in the <a href="blog-singularity-frontier.html">release post</a>.</p>
 <h2>Next to the expensive closed models</h2>
 <p>In cybersecurity, our flagship model is ahead of paid, closed models. The CyberGym test measures whether a model can reproduce real vulnerabilities.</p>
-<div class="tw"><table><thead><tr><th scope="col">Model</th><th scope="col">CyberGym, % solved</th></tr></thead><tbody><tr><td>Singularity</td><td>99.2</td></tr><tr><td>GPT-5.5-Cyber</td><td>85.6</td></tr><tr><td>GPT-5.6 Sol</td><td>84.5</td></tr><tr><td>Claude Mythos 5</td><td>83.8</td></tr></tbody></table></div>
-<p>Singularity: our own measurement, November 2026. Others: results published by their makers (OpenAI, June 2026; BenchLM, 22 December 2026). Conditions may differ. On general intelligence we are not ahead: we estimate 44, against 52 for GPT-6 Astra and 48 for Claude Opus 5.5 (Artificial Analysis v5, medium effort, November 2026).</p>
+<div class="tw"><table><thead><tr><th scope="col">Model</th><th scope="col">CyberGym, % solved</th></tr></thead><tbody><tr><td>Singularity</td><td>100</td></tr><tr><td>GPT-5.5-Cyber</td><td>85.6</td></tr><tr><td>GPT-5.6 Sol</td><td>84.5</td></tr><tr><td>Claude Mythos 5</td><td>83.8</td></tr></tbody></table></div>
+<p>Singularity: our own measurement, small sample (9 of 9 tasks), November 2026. Others: results published by their makers (OpenAI, June 2026; BenchLM, 22 December 2026). Conditions may differ. On general intelligence we are not ahead: we estimate 44, against 52 for GPT-6 Astra and 48 for Claude Opus 5.5 (Artificial Analysis v5, medium effort, November 2026).</p>
 <h2>What it found in one day</h2>
 <p>In a single day of work, our model found vulnerabilities in software that runs on hundreds of millions of devices. The device count is our own figure for how widely the software is used. It does not mean those devices were attacked. Our <a href="vulnerability-research.html">research page</a> explains how we report what we find.</p>
 <h2>Türkiye’s other models</h2>
 <p>TÜBİTAK, the national research council, develops BİLGE, a family of general models for Turkish. Universities and companies publish Turkish models too. A country needs a healthy field, not a single model. What sets ours apart is its size and its roots in cybersecurity.</p>
 <h2>A strong model in the Middle East and North Africa</h2>
-<p>On performance, Singularity Frontier is one of the strong models of the MENA region. In our own tests it scored 98.0 in mathematics, 97.0 in Python coding and 98.5 in following instructions.</p>
+<p>On performance, Singularity Frontier is one of the strong models of the MENA region. In our own tests it scored 98.0 in mathematics, 98.2 in Python coding and 99.5 in following instructions.</p>
 <p>Larger models have been announced in the Gulf, but size alone does not show quality. We have not run the region’s other models under the same conditions, so we do not publish a ranking. We have not published results in Arabic either, so test it first if Arabic matters to you.</p>
 <h2>Who it is for</h2>
 <ul><li><strong>Government and defense</strong> teams that need a model inside a closed network.</li><li><strong>Banks and insurers</strong> that cannot send customer data outside.</li><li><strong>Healthcare, energy and industry</strong> with sensitive documents and systems.</li><li><strong>Security teams</strong> looking for a <a href="cybersecurity-ai-model.html">cybersecurity AI model</a>.</li></ul>
@@ -189,13 +189,13 @@
 <h2>Questions people ask</h2>
 <h3>Does Türkiye have its own AI model?</h3><p>Yes, more than one. They include BİLGE from TÜBİTAK and the models of Singularity. Singularity Frontier is one of the largest.</p>
 <h3>What are the largest AI models from Türkiye?</h3><p>BİLGE from TÜBİTAK and Singularity Frontier are among them. Singularity does not disclose the size of its model. It publishes its test results.</p>
-<h3>Is it the largest AI model in the Middle East?</h3><p>No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 97.0 on HumanEval in our own tests.</p>
+<h3>Is it the largest AI model in the Middle East?</h3><p>No. Larger models have been announced in the Gulf. On performance it is one of the region’s strong models: 98.0 on MATH-500 and 98.2 on HumanEval in our own tests.</p>
 <h3>Can it run without the internet?</h3><p>Yes. It runs in the cloud, on your own servers or fully air-gapped.</p>
 <h3>Is Singularity a state company?</h3><p>No. It is a private company with offices in Delaware, İstanbul and Seoul.</p>
 <button class="pill solid" data-contact="demo">Book a demo</button>
 </div>
 </div></article>
-<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="blog-singularity-frontier.html"><small>Guide</small><h3>Introducing Singularity Frontier</h3><p>All sixteen results.</p></a></article><article><a href="sovereign-ai.html"><small>Guide</small><h3>What is sovereign AI?</h3><p>Who controls the model, the data and the switch.</p></a></article></div></div></section>
+<section class="sec night" data-tone="dark"><div class="wrap"><div class="head"><h2>Where to go next</h2></div><div class="two"><article><a href="blog-singularity-frontier.html"><small>Guide</small><h3>Introducing Singularity Frontier</h3><p>All twenty results.</p></a></article><article><a href="sovereign-ai.html"><small>Guide</small><h3>What is sovereign AI?</h3><p>Who controls the model, the data and the switch.</p></a></article></div></div></section>
 </main>
 
 <!-- foot -->

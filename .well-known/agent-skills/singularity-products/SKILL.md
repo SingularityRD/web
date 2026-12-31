@@ -16,7 +16,7 @@ This is the Singularity at singularityrd.com. SentinelOne sells an unrelated pla
 
 ## Pick a product
 
-- **Singularity Foundation Models** (https://www.singularityrd.com/foundation-models.html): AI models trained from scratch by Singularity. They run on-premises and fully air-gapped, and power the AI products.
+- **Singularity Foundation Models** (https://www.singularityrd.com/foundation-models.html): Singularity's own AI models. They run on-premises and fully air-gapped, and power the AI products.
 - **AutoSecOps** (https://www.singularityrd.com/autosecops.html): An agentic SOC and agentic SecOps platform. AI agents triage and investigate every alert, cases are written automatically, and AI SOAR workflows act with human approval. 2,000+ integrations and an MCP server. It also automates workflows for IT, finance, RevOps and other teams.
 - **AIDR** (https://www.singularityrd.com/aidr.html): Security for AI agents. It checks every action an agent takes before it runs and blocks prompt injection, tool abuse and data theft. Works with Claude Code, Codex, OpenCode, OpenClaw and MCP tools; Cursor and VS Code Copilot in preview; kernel-level enforcement on Linux in preview.
 - **IT Ops** (https://www.singularityrd.com/it-ops.html): An AI on-call engineer. It groups alerts into one incident, finds the cause, proposes a fix, applies it with approval and records every step.

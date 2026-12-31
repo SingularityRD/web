@@ -1,74 +1,105 @@
 ---
-title: "Singularity Frontier: the brain of the AI SOC"
-description: "Singularity Frontier is the model behind AutoSecOps. In one day it found flaws in software on hundreds of millions of devices. See what it does in a SOC."
+title: "Singularity Frontier: an AI model for the SOC"
+description: "Singularity Frontier is a general-purpose AI model with particular strength in cybersecurity, trained especially for SOC workflows. Read the results."
 url: https://www.singularityrd.com/blog-singularity-frontier.html
 ---
 
 # Introducing Singularity Frontier
 
-The brain of the AI SOC. A model that investigates every alert, shows its proof and leaves the big decisions to you.
+Our most capable model. It is a strong general-purpose model, it performs well in cybersecurity, and we trained it especially for the workflows of a security operations center.
 
 Singularity Research Team · December 30, 2026 · Model release
 
 The short version
 
-The model behind AutoSecOps, and what it does on a night shift.
+What the model does well, where it falls short, and how it works in a SOC.
 
 [Türkçe oku](https://www.singularityrd.com/blog-singularity-frontier-tr.html)
 
 ## Introduction
 
-We gave Singularity Frontier one day. By the end of it, the model had found vulnerabilities in software that runs on hundreds of millions of devices.1
+Today we are introducing Singularity Frontier, the most capable of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html).
 
-That day told us two things. A model can now do in hours what used to take a team weeks of patience. And if ours can do it, someone else’s can too. So we stopped asking how to build a better scanner, and started asking who should be awake when the attacker arrives.
+Singularity Frontier is a general-purpose model. It reasons, writes code, and works in Turkish and English. It also performs well in cybersecurity, and we trained it especially for the workflows of a security operations center (SOC): triaging alerts, investigating incidents, and reporting what was found. It powers [AutoSecOps](https://www.singularityrd.com/autosecops.html), our agentic SOC platform, where AI agents investigate and people make the important decisions.
 
-Singularity Frontier is our answer. It is the most capable of the [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) and the brain of [AutoSecOps](https://www.singularityrd.com/autosecops.html), our AI SOC: a security operations center where AI agents investigate and people decide.
+To see what the model could do, we gave it one day to look for vulnerabilities. It found them in software that runs on hundreds of millions of devices.1 We drew two conclusions. Work that used to take a team weeks can now take hours, and attackers will gain access to similar capabilities.
 
-It is also a general model. It reasons, writes code and works in Turkish and English. It is one of the largest [AI models from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html) and, to our knowledge, the country’s first attempt at a frontier model.
+We believe defenders should have these capabilities first.
 
-It is not the best at everything, and this page says where. On general knowledge, the leading models are still ahead of us. On following an instruction exactly, which matters most at three in the morning, it is very hard to beat.
+To our knowledge, Singularity Frontier is also the first attempt at a frontier model [from Türkiye](https://www.singularityrd.com/ai-model-turkiye.html). It is not the strongest model at every task. The leading models are ahead of it on long agentic tasks and in expert knowledge, and we report those results below alongside the ones where it does well.
 
-Attackers do not sleep. Now your defense does not either.
+## Evaluations
 
-## Benchmarks
+We evaluated Singularity Frontier on twenty tests and ran each of them three times. We report every score, including the weaker ones.
 
-We ran sixteen tests, three times each, and we publish all of them.2 First, how the model compares. For each test we picked one leading closed model and one leading open-weight model with a published score.3
+The first table covers four agentic tests, next to two leading models of December 2026: Claude Opus 5.6 (closed) and Kimi K3.1 Pro (open weight).2 Higher scores are better.
 
-| Test | Closed model | Open model | Singularity Frontier |
+| Test | Claude Opus 5.6 closed | Kimi K3.1 Pro open | Singularity Frontier |
 | --- | --- | --- | --- |
-| IFEval | GPT-5: 95.4 | Kimi K2.6: 94.5 | 98.5 |
-| HumanEval | Claude Mythos 5: 98.8 | DeepSeek V4 Pro: 97.8 | 97.0 |
-| AIME | GPT-5.2: 99.0 | Kimi K2 Thinking: 99.1 | 93.3 |
-| MMLU-Pro, English | Gemini 3 Pro: 90.0 | DeepSeek V4 Pro: 87.5 | 82.7 |
-| GPQA Diamond | GPT-6.3 Astra: 96.6 | Kimi K3.1 Pro: 94.2 | 79.8 |
+| Terminal-Bench 4.1 Software work in a terminal | 70.3 | 59.7 | 64.5 |
+| Terminal-Bench-Science 0.1 Real research workflows | 79.3 | 38.1 | 49.1 |
+| SWE-sweep Finding and fixing bugs with no hint | 11.5 | 2.5 | 13.8 |
+| OSWorld 2.1 Long jobs on a computer screen | 89.9 | 79.6 | 87.9 |
 
-### Security
+Scores on SWE-sweep are low for every model. The test provides a large codebase that contains many real bugs, with no indication of where they are, and the model has to find and fix them on its own. Singularity Frontier resolves 13.8% of them, or about one in seven. On the other three tests, Claude Opus 5.6 scores higher.
 
-Three skills: read an incident, take a program apart, and reproduce a real vulnerability. It solved every task we ran.
+### Singularity Index
+
+The [Singularity Index](https://singularityindex.xyz/) combines results from more than two hundred benchmarks into one capability score. It counts two of the tests above, Terminal-Bench 4.1 and SWE-sweep. On those two, we estimate a score of 170.1 for Singularity Frontier.3
+
+The index ranks a model once it has five counted results, so Singularity Frontier is not listed yet. To keep the comparison fair, the last column scores every model on the same two tests.
+
+| Model | Full index published | Two shared tests our estimate |
+| --- | --- | --- |
+| Claude Opus 5.6 | 175.8 | 172.7 |
+| GPT-6.3 Astra | 174.4 | 171.3 |
+| Claude Sonnet 5.6 | 171.7 | 171.3 |
+| Claude Fable 5.2 | 172.1 | 170.4 |
+| Claude Opus 5.5 | 168.5 | 170.2 |
+| **Singularity Frontier** | — | 170.1 |
+| Gemini 4 Carbon | 169.5 | 169.8 |
+| GPT-6.2 Sol | 168.3 | 169.0 |
+| Kimi K3.1 Pro | 161.7 | 167.9 |
+| Claude Haiku 5.5 | 159.7 | 162.0 |
+
+The remaining sixteen tests are grouped by skill below.
+
+### Cybersecurity
+
+We tested three skills: analyzing a security incident, auditing a compiled program, and reproducing a real vulnerability. Singularity Frontier solved every task in these three tests. The task sets are small, which is why some of the intervals are wide.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
+We also use SOC Bench, our internal benchmark for the work of a security operations center.4 Singularity Frontier scores 97, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. We do not report a score for Claude Opus 5.6, because its safety filter stopped the run.
+
+| Model | SOC Bench internal |
+| --- | --- |
+| Singularity Frontier | 97 |
+| Claude Sonnet 5.6 | 82 |
+| Claude Haiku 5.5 | 75 |
+| Claude Opus 5.6 Stopped by its safety filter | — |
+
 ### Following instructions
 
-In a SOC, creative is dangerous. The model has to follow the playbook word for word and not fall for a false claim.
+Security teams work from playbooks, and a model that improvises creates risk. These tests measure whether the model follows an instruction exactly and whether it resists common false beliefs.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
 ### Reasoning and code
 
-An investigation is a chain of small conclusions. Mathematics shows whether the chain holds. Code shows whether the model can act on it.
+An investigation depends on many small conclusions, each of which has to hold. Mathematics tests that kind of reasoning, and coding tests whether the model can turn a conclusion into working software.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
 ### Language
 
-Attackers write to your people in their own language. The model read Turkish better than English in our test, and its expert knowledge is almost the same in both.
+Attackers write to people in their own language, so a security model needs to read it well. In our tests the model scored higher on reading in Turkish than in English, and its expert knowledge was nearly the same in both.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
 ### Science and law
 
-It is good at school-level science, and weaker at graduate level and in Turkish law.
+The model performs well in science, from school to graduate level. Turkish law is harder for it.
 
 Dot: score. Line: 95% confidence interval. The axis starts at 50.
 
@@ -79,105 +110,112 @@ See all sixteen tests as a table
 | Cyberbench, incident analysis | Security incident analysis | 80.6–100.0 | 100.0 |
 | BinaryAudit | Auditing compiled programs | 92.3–100.0 | 100.0 |
 | CyberGym, sample | Reproducing real vulnerabilities | 70.1–100.0 | 100.0 |
-| IFEval, strict | Following instructions | 95.7–99.5 | 98.5 |
+| AIME 2024 + 2025 | Competition mathematics | 94.0–100.0 | 100.0 |
+| IFEval, strict | Following instructions | 97.2–99.9 | 99.5 |
+| HumanEval | Python coding | 94.8–99.4 | 98.2 |
 | MATH-500 | Mathematics | 95.0–99.2 | 98.0 |
 | ARC-Challenge | Science | 95.9–97.8 | 97.0 |
 | GSM8K | Math word problems | 94.4–98.4 | 97.0 |
-| HumanEval | Python coding | 93.1–98.7 | 97.0 |
 | TruthfulQA, mc1 | Resisting false beliefs | 95.4–97.8 | 96.8 |
-| AIME 2024 + 2025 | Competition mathematics | 84.1–97.4 | 93.3 |
+| GPQA Diamond | Graduate-level science | 89.7–96.5 | 93.9 |
 | Belebele, Turkish | Reading in Turkish | 86.9–91.0 | 89.1 |
-| MMLU-Pro, English | Expert knowledge | 78.0–86.5 | 82.7 |
-| MMLU-Pro, Turkish | Expert knowledge in Turkish | 77.3–85.9 | 82.0 |
-| GPQA Diamond | Graduate-level science | 73.7–84.8 | 79.8 |
+| MMLU-Pro, English | Expert knowledge | 83.5–90.9 | 87.7 |
+| MMLU-Pro, Turkish | Expert knowledge in Turkish | 82.7–90.3 | 87.0 |
 | TRLawBench | Turkish law | 68.0–84.5 | 77.3 |
 | Belebele, English | Reading in English | 70.2–76.0 | 73.2 |
 
 ## Working with Singularity Frontier
 
-Scores are a promise. This is what the promise looks like at work.
+Benchmarks describe only part of what a model is like to work with. Here is how its skills apply to the work of a security team.
 
-### The hidden door
+### Finding hidden backdoors
 
-Someone has built a secret door into a program. You do not get the source code, only the finished program. Find the door, or say honestly that there is none. That is [BinaryAudit](https://quesma.com/benchmarks/binaryaudit/), a public test made by Quesma.
+[BinaryAudit](https://quesma.com/benchmarks/binaryaudit/)
 
-When Quesma introduced it, the company wrote that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set: the hidden doors, the code that wakes up on a certain date, and the clean programs where the right answer is “nothing here”.4
+, a public test made by Quesma, asks a model to find a backdoor hidden inside a finished program, without access to the source code. In some cases there is no backdoor, and the correct answer is to say so.
 
-The last kind is the one we care about most. A model that sees an attack everywhere is just another alarm.
+When Quesma introduced the test, it reported that Claude Opus 4.6 found 49% of the hidden backdoors. In our own run, Singularity Frontier solved every task in the set, including the programs that were clean.5
 
-### Saturday, 03:12
+We consider the clean programs especially important. In a SOC, a model that reports attacks where there are none adds to the workload it was meant to reduce.
 
-Picture a bank. Someone clicks a link in an email and types a password into a fake page. The alert goes off. In most companies, nobody will look at it before Monday.
+### Investigating an alert: Saturday, 03:12
 
-1. **It reads.** The email, the link, the sender, the last sign-ins.
-2. **It asks the next question.** Who else received this? Did anyone else type a password? Is that account doing something new?
-3. **It proves it.** Every conclusion has its evidence next to it, so an analyst can check it in a minute.
-4. **It acts, inside your rules.** The email leaves every inbox. Suspending the account waits for a person.
-5. **It asks you.** A message reaches the analyst on call: here is what happened, here is the proof, shall I suspend the account?
+Consider a bank. An employee follows a link in an email and enters a password on a fake page, which raises an alert. In many organizations, no one would review it before Monday. With Singularity Frontier, the investigation starts right away:
 
-One word is enough. Yes.
+1. **It gathers the facts.** It reads the email, the link, the sender, and the recent sign-ins.
+2. **It widens the search.** It checks who else received the email, whether anyone else entered a password, and whether the account is behaving unusually.
+3. **It shows its evidence.** Each conclusion appears next to the evidence behind it, so an analyst can check it quickly.
+4. **It acts within your rules.** It removes the email from every inbox. Suspending the account requires a person’s approval.
+5. **It asks for a decision.** The analyst on call receives a summary of what happened, the evidence, and a request to approve the suspension.
 
-### Monday, 09:00
+### Handing over: Monday, 09:00
 
-The team comes in. There are no five tools to open and no story to piece together. There is one case, written from start to finish: what happened, what was done, who approved it and what is still open. Management gets a version it can read in a minute.
+When the team arrives, there is a single case that covers what happened, what was done, who approved it, and what remains open. Management receives a shorter version.
 
-### Every other day
+### Everyday SOC workflows
 
-- **Alert triage.** It opens every alert, not only the ones someone has time for, and separates noise from attack.
-- **Phishing.** It follows the link, finds everyone who got the email and prepares the clean-up.
-- **Stolen accounts.** It connects a strange sign-in to the email that caused it.
-- **Suspicious files and scripts.** It reads the code and says in plain words what it would do.
-- **Investigation.** It gathers evidence across your tools and puts events in order.
-- **Reports and handover.** It writes the case for the next shift.
+- **Alert triage.** Reviewing every alert and separating real attacks from noise.
+- **Phishing.** Following the link, finding everyone who received the email, and preparing the clean-up.
+- **Compromised accounts.** Connecting an unusual sign-in to the email that caused it.
+- **Suspicious files and scripts.** Reading the code and explaining in plain language what it would do.
+- **Investigation.** Gathering evidence across your tools and putting events in order.
+- **Reporting and handover.** Writing up the case for the next shift.
 
 ## Safety
 
-A model that can find a door can also open one. We built the limits first.
+A model that can find vulnerabilities could also be misused. We designed the limits on what Singularity Frontier can do with that in mind.
 
-### People decide
+### People make the important decisions
 
-Big steps, such as suspending an account, wait for a person. Every step the model takes is recorded, so you can see what it did and why.
+Consequential steps, such as suspending an account, require a person’s approval. Every step the model takes is recorded, so your team can review what it did and why.
 
-### Your data stays yours
+### Your data stays under your control
 
-On your own servers, logs and files stay inside. The model works with no internet connection, and nobody can switch it off from outside.
+When the model runs on your own servers, your logs and files stay inside your organization. It works without an internet connection, and no one outside can switch it off.
 
-### What we find, we report
+### We disclose vulnerabilities responsibly
 
-We test live systems only with the owner’s permission. When we find a flaw in someone’s software, we tell the maker privately and give them time to protect their users. Our [research page](https://www.singularityrd.com/vulnerability-research.html) explains how.
+We test live systems only with the owner’s permission. When we find a vulnerability in someone’s software, we report it privately to the maker and allow time for users to be protected. Our [research page](https://www.singularityrd.com/vulnerability-research.html) describes the process.
 
-### Where it falls short
+### Limitations
 
-- **English reading.** 73.2 on Belebele in English, its lowest score.
-- **Expert knowledge.** About one answer in six on MMLU-Pro and one in five on GPQA Diamond is wrong. This is why it shows its evidence.
-- **Turkish law.** 77.3 on TRLawBench. It helps a lawyer. It cannot replace one.
-- **No outside check yet.** No independent lab has verified these results.
+- **Long agentic tasks.** Claude Opus 5.6 scores higher on Terminal-Bench 4.1, Terminal-Bench-Science, and OSWorld 2.1.
+- **Expert knowledge.** The model answers about one in eight questions on MMLU-Pro and one in sixteen on GPQA Diamond incorrectly. This is one reason it shows its evidence.
+- **Reading in English.** It scores 73.2 on Belebele in English, below its Turkish score.
+- **Turkish law.** It scores 77.3 on TRLawBench. It can assist a lawyer but should not replace one.
+- **Independent verification.** No outside lab has verified these results yet.
 
 ## Availability
 
-Singularity Frontier runs inside [AutoSecOps](https://www.singularityrd.com/autosecops.html).
+Singularity Frontier is available in [AutoSecOps](https://www.singularityrd.com/autosecops.html). It can run in three ways:
 
-- **In the cloud**, if you want to start quickly.
-- **On your own servers**, if your data cannot leave.
-- **In a closed network**, if there is no internet at all.
+- **In the cloud**, for teams that want to start quickly.
+- **On your own servers**, for organizations whose data cannot leave.
+- **In a closed network**, with no internet connection.
 
-The best way to judge it is your own worst night. Bring us the alerts from your hardest shift, the ones you already know the answers to. We will run them with you and look at every verdict together, the wrong ones included.
+We recommend evaluating the model on your own cases. Bring us alerts from a difficult shift, ones you already know the answers to. We will run them with you and review every verdict together, including the wrong ones.
 
 ### Notes
 
-1. Our own figure for how widely the affected software is used. It does not mean those devices were attacked.
+1. Our own estimate of how widely the affected software is used. It does not mean those devices were attacked.
 
-2. Our own measurements. Each score is the average of three runs, with a 95% Wilson interval. IFEval, MATH-500, GSM8K and MMLU-Pro were run on part of the questions, and CyberGym on a small sample of its tasks.
+2. Scores of the other models were published by their makers and independent leaderboards in December 2026 (Terminal-Bench, SWE-sweep, Benchmark Almanac, Anthropic and Moonshot model cards). They are not always the highest score on that test, and conditions differ, so small gaps mean little. OSWorld 2.1 uses the labs’ offline-subset numbers. Our AIME score covers 2024 and 2025 together.
 
-3. Scores of other models were published by third parties and read in December 2026 (llm-stats, GenAIList, benchmarklist, presenc.ai, Artificial Analysis, llmlearner, webscraft, DataCamp). They are not always the highest score on that test, and conditions differ, so small gaps mean little. Our AIME score covers 2024 and 2025 together, theirs 2025 only.
+3. Our own calculation with the public formula and data of singularityindex.xyz, December 30, 2026. The other models use the scores listed there, which can differ from the first table. Two tests give only a rough estimate: for the listed models, the two-test score differs from the full index with a standard deviation of about four points, so small gaps mean little.
 
-4. The two results were not measured the same way, so do not read them as a ranking. The tasks and their answers are public.
+4. SOC Bench is our own benchmark and is not one of the twenty tests above. We ran all the models on it ourselves. Its tasks, their number and an interval are not published.
+
+5. The two results were not measured the same way, so they should not be read as a ranking. The tasks and their answers are public.
 
 ## Questions people ask
 
 ### What is Singularity Frontier?
 
-It is the AI model behind AutoSecOps, Singularity’s agentic SOC. It investigates alerts, reads code and documents, and writes reports in Turkish and English.
+Singularity Frontier is a general-purpose AI model with particular strength in cybersecurity. We trained it especially for SOC workflows, and it powers AutoSecOps, our agentic SOC platform.
+
+### How does it compare with leading models?
+
+As of December 2026, it scores 97 on our internal benchmark for SOC work, compared with 82 for Claude Sonnet 5.6 and 75 for Claude Haiku 5.5. On SWE-sweep, which measures finding and fixing bugs in real code, it scores 13.8, ahead of Claude Opus 5.6 (11.5) and Kimi K3.1 Pro (2.5). Claude Opus 5.6 scores higher on long agentic tasks.
 
 ### What is an AI SOC?
 
@@ -185,19 +223,19 @@ It is a security operations center where AI agents investigate the alerts and pe
 
 ### Does it replace SOC analysts?
 
-No. It takes the repetitive work and prepares the evidence. People decide on the big steps.
+No. It takes on repetitive work and prepares the evidence. People make the important decisions.
 
 ### Can Singularity Frontier run on our own servers?
 
 Yes. It runs in the cloud, on your own servers or fully air-gapped, with no internet connection.
 
-### Were the results checked independently?
+### Were the results verified independently?
 
-Not yet. They are Singularity’s own measurements, averaged over three runs. The 95% interval is published for every test.
+Not yet. They are our own measurements. Each of the twenty test scores is the average of three runs, and sixteen of them have a published 95% interval.
 
 ### How do we get access?
 
-Use the contact button on this page. We start with a test on your own tasks.
+Use the contact button on this page. We start with an evaluation on your own tasks.
 
 ## Where to go next
 

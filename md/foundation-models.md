@@ -1,12 +1,12 @@
 ---
 title: "Cybersecurity AI model, air-gapped | Singularity Models"
-description: "Singularity Cyber is an AI model for cybersecurity, trained from scratch. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities."
+description: "Singularity Cyber is an AI model for cybersecurity, built by Singularity. It runs on your own hardware, fully air-gapped, and reproduces real vulnerabilities."
 url: https://www.singularityrd.com/foundation-models.html
 ---
 
 # Singularity Foundation Models: Our own cybersecurity AI model. Frontier AI that runs inside your walls.
 
-We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.
+We built the Singularity Foundation Models, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside.
 
 [Book a demo](https://calendly.com/anill-yagiz/singularity)[Watch it happen](https://www.singularityrd.com/foundation-models.html#story)
 
@@ -71,7 +71,7 @@ A model served from abroad can be cut off by its maker or by another government'
 Independence in detail
 
 - Cannot be shut off remotely by anyone
-- Trained from scratch, not another vendor's API underneath
+- Our own models, not another vendor's API underneath
 - Weights installed and auditable on site
 - Works with no internet connection at all
 
@@ -81,7 +81,7 @@ Attackers already use AI to find and exploit weaknesses. Singularity Cyber gives
 
 Singularity Cyber in detail
 
-- 99.2 on CyberGym, by our internal measurement
+- 100 on CyberGym (small sample), by our internal measurement
 - Internal penetration tests on your own network
 - Reproduces real vulnerabilities, not only detects them
 - Triage of security operations center (SOC) alerts
@@ -127,7 +127,7 @@ Frontier Cyber in detail
 | Where it runs | In the maker's cloud, often in another country | On your own hardware, even fully air-gapped |
 | Sensitive data | Kept away from AI, or sent abroad | Used with AI, never leaves your network |
 | Who can cut access | Another company or another government | Nobody outside your building |
-| Strongest cyber AI | Restricted to approved institutions elsewhere | 99.2 on CyberGym, inside your walls |
+| Strongest cyber AI | Restricted to approved institutions elsewhere | 100 on CyberGym (small sample), inside your walls |
 | What you can inspect | An API you cannot see into | Weights installed and auditable on site |
 
 ## From our lab to your building
@@ -156,7 +156,7 @@ On general intelligence we estimate 44, behind GPT-6 Astra (52) and Claude Opus 
 
 ### Claim outside verification yet
 
-99.2 on CyberGym is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model.
+100 on CyberGym (small sample) is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model.
 
 ### Sell Frontier Cyber to anyone
 
@@ -166,7 +166,7 @@ Frontier Cyber goes only to approved government and defense institutions, under 
 
 ### What are the Singularity Foundation Models, exactly?
 
-The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions.
+The Singularity Foundation Models are Singularity's own AI models, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions.
 
 ### Can they really run fully air-gapped, inside our own datacenter?
 
@@ -178,13 +178,13 @@ You do. The Singularity Foundation Models run in your building, retain no data, 
 
 ### How good is it next to the big cloud models?
 
-By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48).
+By Singularity's internal measurement, the flagship scores 100 on CyberGym (small sample: 9 of 9 tasks), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48).
 
 ### Why not sign a contract with a cloud AI provider instead?
 
 A cloud provider's model runs on its servers, so your data leaves the building, and access can be cut by that provider or by another government's rules. The Singularity Foundation Models run on your hardware, where nobody outside can switch them off.
 
-Read more: [Singularity Frontier: the brain of the AI SOC](https://www.singularityrd.com/blog-singularity-frontier.html) · [Türkiye’s AI model](https://www.singularityrd.com/ai-model-turkiye.html) · [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) · [What is sovereign AI?](https://www.singularityrd.com/sovereign-ai.html) · [Türkçe rehber](https://www.singularityrd.com/yerli-yapay-zeka.html) · [How to choose a cybersecurity AI model](https://www.singularityrd.com/cybersecurity-ai-model.html) · [Türkçe: yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) · [한국어 안내](https://www.singularityrd.com/ko-cyber-ai-model.html)
+Read more: [Singularity Frontier: an AI model for the SOC](https://www.singularityrd.com/blog-singularity-frontier.html) · [Türkiye’s AI model](https://www.singularityrd.com/ai-model-turkiye.html) · [Türkiye’nin yapay zekâsı](https://www.singularityrd.com/turkiyenin-yapay-zekasi.html) · [What is sovereign AI?](https://www.singularityrd.com/sovereign-ai.html) · [Türkçe rehber](https://www.singularityrd.com/yerli-yapay-zeka.html) · [How to choose a cybersecurity AI model](https://www.singularityrd.com/cybersecurity-ai-model.html) · [Türkçe: yerli siber yapay zekâ](https://www.singularityrd.com/yerli-siber-yapay-zeka.html) · [한국어 안내](https://www.singularityrd.com/ko-cyber-ai-model.html)
 
 ## Every feature of the models
 
@@ -243,7 +243,7 @@ For your evaluation team: 30 capabilities in 6 groups.
 - **Data**: Prompts, files and outputs stay on your network; zero data retention
 - **Powers**: AutoSecOps, AIDR, IT Ops and Breakpoint
 - **Frontier Cyber access**: Approved government and defense institutions only, under contract, with a full audit trail
-- **Measured**: 99.2 on CyberGym; about 44 on the Artificial Analysis Index v5 scale (internal)
+- **Measured**: 100 on CyberGym (small sample); about 44 on the Artificial Analysis Index v5 scale (internal)
 - **Built for**: Banks and finance, Government, Defense, Critical infrastructure, Security teams and MSSPs
 - **Works with**: AutoSecOps, AIDR, IT Ops, Breakpoint
 

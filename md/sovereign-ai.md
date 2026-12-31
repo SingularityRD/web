@@ -51,9 +51,9 @@ Sovereign AI needs hardware and someone to run it. The largest cloud models stil
 
 ## How Singularity does it
 
-The [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) are trained from scratch by us. They run on hardware you own, fully air-gapped if you need it, and nobody can shut them off remotely. Singularity Cyber works on security, Singularity General on documents, analysis and code. Frontier Cyber goes only to approved government and defense institutions.
+The [Singularity Foundation Models](https://www.singularityrd.com/foundation-models.html) are Singularity’s own models. They run on hardware you own, fully air-gapped if you need it, and nobody can shut them off remotely. Singularity Cyber works on security, Singularity General on documents, analysis and code. Frontier Cyber goes only to approved government and defense institutions.
 
-By our internal measurement the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. No outside body has verified that yet. On general intelligence we are not at the top. Our strength is cyber. Singularity has offices in Delaware, İstanbul and Seoul.
+By our internal measurement the flagship scores 100 on CyberGym (small sample: 9 of 9 tasks), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. No outside body has verified that yet. On general intelligence we are not at the top. Our strength is cyber. Singularity has offices in Delaware, İstanbul and Seoul.
 
 ## Questions people ask
 

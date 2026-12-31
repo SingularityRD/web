@@ -3,7 +3,7 @@
   "hook": {
     "kicker": "Our own cybersecurity AI model",
     "h1": "Frontier AI that runs inside your walls.",
-    "lede": "We trained the Singularity Foundation Models from scratch, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside."
+    "lede": "We built the Singularity Foundation Models, starting with Singularity Cyber, an AI model for security work. They run on your own hardware, fully air-gapped, so sensitive data never leaves and nobody can switch them off from outside."
   },
   "scene": {
     "title": "A critical flaw, announced on Monday",
@@ -68,7 +68,7 @@
       "p": "A model served from abroad can be cut off by its maker or by another government's rules, and every product built on it stops the same day. Ours runs in your building. Access depends on no other vendor or government.",
       "points": [
         "Cannot be shut off remotely by anyone",
-        "Trained from scratch, not another vendor's API underneath",
+        "Our own models, not another vendor's API underneath",
         "Weights installed and auditable on site",
         "Works with no internet connection at all"
       ]
@@ -78,7 +78,7 @@
       "h": "Find the holes in your network before attackers do",
       "p": "Attackers already use AI to find and exploit weaknesses. Singularity Cyber gives your team the same reach inside your own network. It runs internal penetration tests, authorized simulated attacks, and reproduces real vulnerabilities instead of only flagging them.",
       "points": [
-        "99.2 on CyberGym, by our internal measurement",
+        "100 on CyberGym (small sample), by our internal measurement",
         "Internal penetration tests on your own network",
         "Reproduces real vulnerabilities, not only detects them",
         "Triage of security operations center (SOC) alerts",
@@ -140,7 +140,7 @@
       {
         "k": "Strongest cyber AI",
         "before": "Restricted to approved institutions elsewhere",
-        "after": "99.2 on CyberGym, inside your walls"
+        "after": "100 on CyberGym (small sample), inside your walls"
       },
       {
         "k": "What you can inspect",
@@ -158,7 +158,7 @@
       },
       {
         "h": "Claim outside verification yet",
-        "p": "99.2 on CyberGym is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model."
+        "p": "100 on CyberGym (small sample) is our internal measurement. The 44 is our estimate; Artificial Analysis has not listed the model."
       },
       {
         "h": "Sell Frontier Cyber to anyone",
@@ -190,7 +190,7 @@
   "objections": [
     {
       "q": "What are the Singularity Foundation Models, exactly?",
-      "a": "The Singularity Foundation Models are AI models Singularity trained from scratch, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions."
+      "a": "The Singularity Foundation Models are Singularity's own AI models, not a wrapper around another vendor's API. The family has three members: Singularity Cyber for security work, Singularity General for documents, analysis and code, and Frontier Cyber for approved government and defense institutions."
     },
     {
       "q": "Can they really run fully air-gapped, inside our own datacenter?",
@@ -202,7 +202,7 @@
     },
     {
       "q": "How good is it next to the big cloud models?",
-      "a": "By Singularity's internal measurement, the flagship scores 99.2 on CyberGym, ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
+      "a": "By Singularity's internal measurement, the flagship scores 100 on CyberGym (small sample: 9 of 9 tasks), ahead of the results published for GPT-5.6 Sol, GPT-5.5-Cyber and Claude Mythos 5 as of July 2026. On general intelligence Singularity estimates 44 on the Artificial Analysis Index v5 scale: ahead of Claude Sonnet 5.5 (31) and GPT-6.1 Terra (38), behind GPT-6 Astra (52) and Claude Opus 5.5 (48)."
     },
     {
       "q": "Why not sign a contract with a cloud AI provider instead?",
